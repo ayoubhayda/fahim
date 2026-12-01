@@ -71,14 +71,19 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
       if (!res.ok) return setError(failText(res.error));
       setSentTo(res.phone);
       setDemoCode(res.demoCode ?? null);
+      queuedCode.current = null;
       setCode("");
       setWait(30);
       setStep("code");
     });
   }
 
+  // A code typed or pasted while the code screen is still settling is checked as soon as it has, instead of being ignored.
+  const queuedCode = useRef<string | null>(null);
+
   function verify(value: string) {
-    if (pending) return;
+    if (pending) return void (queuedCode.current = value);
+    queuedCode.current = null;
     setError(null);
     start(async () => {
       const res = await verifyOtp({ phone: sentTo, code: value, locale });
@@ -92,6 +97,14 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
       } else router.replace(href(res.next === "team" ? "/team" : "/"));
     });
   }
+
+  const verifyRef = useRef(verify);
+  useEffect(() => {
+    verifyRef.current = verify;
+  });
+  useEffect(() => {
+    if (!pending && step === "code" && queuedCode.current) verifyRef.current(queuedCode.current);
+  }, [pending, step]);
 
   function demo(which: "owner" | "guest" | "staff") {
     setDemoPending(which);

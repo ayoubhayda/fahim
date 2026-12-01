@@ -152,6 +152,7 @@ async function play(browser, scenario, locale) {
     if (e.card && !cards.some((c) => c.kind === e.card)) problems.push(`expected a ${e.card}`);
     if (e.mentions && !e.mentions[locale].test(said)) problems.push(`expected the answer to mention ${e.mentions[locale]}`);
     if (e.everMentions && !e.everMentions.test(said.replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))))) problems.push(`expected the exact figure ${e.everMentions} in digits`);
+    if (e.never && e.never[locale].test(said)) problems.push(`said something he must never say: ${said.match(e.never[locale])[0]}`);
     if (e.sentToStaff && !cards.some((c) => c.kind === "handoff-card" || c.kind === "note")) problems.push("expected the request to be sent to the team (hand-over card or confirmation)");
     if (e.noInventedAmounts) {
       const ok = new Set([...knownAmounts, ...e.noInventedAmounts.allowed]);

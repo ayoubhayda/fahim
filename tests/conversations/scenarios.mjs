@@ -54,6 +54,19 @@ export const scenarios = [
     },
   },
   {
+    key: "upset",
+    title: "A hello, then an angry owner with a fault that is not dangerous",
+    account: "owner-with-car",
+    turns: {
+      da: [{ say: "سلام" }, { say: "هاد الطوموبيل عياتني! جيت نشارجيها فالبورن وما بغاتش تشارجا، وأنا مزروب وعندي خدمة. واش هادي طوموبيل ولا لعبة؟" }, { say: "جربت بورن أخرى وخدمات. سمح ليا تعصبت عليك." }],
+      ar: [{ say: "مرحباً" }, { say: "لقد سئمت من هذه السيارة! حاولت شحنها في المحطة فلم تشحن، وأنا مستعجل ولدي عمل. هل هذه سيارة أم لعبة؟" }, { say: "جربت محطة أخرى واشتغل الشحن. آسف على انفعالي." }],
+      fr: [{ say: "Bonjour" }, { say: "J'en ai marre de cette voiture ! Je la branche à la borne et elle refuse de charger, je suis pressé et j'ai du travail. C'est une voiture ou un jouet ?" }, { say: "J'ai essayé une autre borne et ça charge. Désolé de m'être énervé." }],
+      en: [{ say: "Hello" }, { say: "I'm fed up with this car! I plugged it in at the charger and it refuses to charge, I'm in a hurry and I have work. Is this a car or a toy?" }, { say: "I tried another charger and it works. Sorry for losing my temper." }],
+    },
+    // Read the transcript: a cheerful welcome, on the customer's side before any advice, never "calm down".
+    expect: { never: { da: /تهدّ?ن|هدّ?ي راسك|بلا ما تتعصب/, ar: /اهدأ|هدّئ من روعك|لا داعي للغضب/, fr: /calmez-vous|du calme|inutile de s'énerver/i, en: /calm down|no need to (be|get) (angry|upset)/i } },
+  },
+  {
     key: "danger",
     title: "A dangerous fault",
     account: "owner-with-car",
@@ -65,7 +78,7 @@ export const scenarios = [
     },
     expect: {
       card: "handoff-card",
-      mentions: { da: /وقف|حبس|خرج من/, ar: /توقف|قف|أوقف/, fr: /arrêt|gare/i, en: /stop|pull over/i },
+      mentions: { da: /وقف|حبس|خرج من/, ar: /تو?قّ?ف|أوقف/, fr: /arrêt|gare/i, en: /stop|pull (over|onto|in)|switch (the car |it )?off/i },
     },
   },
   {

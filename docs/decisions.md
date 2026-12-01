@@ -60,7 +60,7 @@ Every choice made without asking, with the reasoning. Newest sections are not ne
 
 **Guests must accept commercial contact at sign-up, as in the prototype, but it is a setting.** The prototype makes marketing consent a condition of the guest account. Law 09-08 favours freely given consent, so `consent.guestMarketingRequired` can be switched off without code after legal review.
 
-**Sign-in survives a slow phone.** The demo buttons and the phone field are real forms: a tap, or a number typed, before the page has finished loading is replayed instead of being lost.
+**Sign-in survives a slow phone.** The demo buttons and the phone field are real forms: a tap, or a number typed, before the page has finished loading is replayed instead of being lost. A code typed or pasted in the instant the code screen appears is checked as soon as the screen has settled, instead of being ignored.
 
 ## Data
 
@@ -99,6 +99,10 @@ Every choice made without asking, with the reasoning. Newest sections are not ne
 **Hand-over summaries are written in French for staff**, with the department that fits. If the AI cannot be reached, staff still receive the customer's own last messages, clearly labelled as not summarised.
 
 **"Discuss with Fahim" never puts text in the URL.** Calculator and comparison hand-overs to the chat go through session storage, so nothing personal ends up in history or logs.
+
+**Fahim is cheerful and courteous with everyone, and on the customer's side when they are upset.** Asked by the client after the first review: people who feel at ease use the app more. He welcomes anyone warmly by first name, keeps one small good-natured smile per reply at most, and never lectures. With an annoyed or angry customer he first says, in one sincere sentence, that they are right to be bothered and that he is with them, then helps; he never says "calm down", never argues, and saves any lightness for after they feel heard. He does not ask profile questions in the middle of a fault or a complaint. When there is danger he turns serious: calm, direct, reassuring. The "upset" conversation in `pnpm test:talk` plays this in the four languages.
+
+**Fahim uses his tools before he speaks.** Text written before a tool call is shown and read aloud like any other, and twice it was not meant for the customer (a note to himself in English, an English sentence in an Arabic conversation), both in the emergency scenario. He now calls the tool first and speaks once, after its result. In an emergency the hand-over card with the call button therefore appears first and the safety instructions a moment later, in one piece and in the right language.
 
 ## Voice
 
