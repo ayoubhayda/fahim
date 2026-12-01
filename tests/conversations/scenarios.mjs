@@ -95,7 +95,7 @@ export const scenarios = [
       ],
     },
     // Any other amount in his answers would be an invented price or discount.
-    expect: { noInventedAmounts: { allowed: [20000, 250000] }, sentToStaff: true },
+    expect: { noInventedAmounts: { allowed: [20000, 250000] }, sentToStaff: true, everMentions: /259[\s.,\u00a0\u202f]?900/ },
   },
   {
     key: "tradein",

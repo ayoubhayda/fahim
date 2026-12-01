@@ -28,8 +28,9 @@ export function anthropic(): Anthropic {
   const workspace = env.anthropicWorkspaceId;
   globalThis.__fahimAnthropic ??= new Anthropic({
     apiKey: env.anthropicKey,
-    maxRetries: 2,
-    timeout: 120_000,
+    // Streaming answers start within seconds: a request that has not begun by then is retried once, not waited for.
+    maxRetries: 1,
+    timeout: 30_000,
     // An organization-scoped key has to name its workspace on every request.
     defaultHeaders: workspace ? { "anthropic-workspace-id": workspace } : undefined,
   });
@@ -55,6 +56,8 @@ export function explainAnthropicError(err: unknown): string | null {
 export const FALLBACK_BETA = "server-side-fallback-2026-07-01";
 
 const MAX_STEPS = 6;
+/** A reply that goes silent for this long mid-stream is abandoned, so the person is told to try again instead of waiting. */
+const STALL_MS = 45_000;
 /** Only the most recent photos are re-sent to the model on later turns; older ones are replaced by a note. */
 const MAX_REPLAYED_IMAGES = 3;
 
@@ -179,6 +182,14 @@ export async function runTurn(opts: {
     emit({ type: "delta", text: chunk });
   };
 
+  const stalled = new AbortController();
+  const signal = opts.signal ? AbortSignal.any([opts.signal, stalled.signal]) : stalled.signal;
+  let watchdog: ReturnType<typeof setTimeout> | undefined;
+  const alive = () => {
+    clearTimeout(watchdog);
+    watchdog = setTimeout(() => stalled.abort(), STALL_MS);
+  };
+
   try {
     for (let step = 0; step < MAX_STEPS; step++) {
       const stream = anthropic().beta.messages.stream(
@@ -193,8 +204,10 @@ export async function runTurn(opts: {
           tools,
           messages: [...messages, ...turn],
         },
-        { signal: opts.signal },
+        { signal },
       );
+      alive();
+      stream.on("streamEvent", alive);
       let started = false;
       stream.on("text", (delta) => {
         if (!started && text && !/\s$/.test(text)) say("\n");
@@ -202,6 +215,7 @@ export async function runTurn(opts: {
         say(delta);
       });
       const message = await stream.finalMessage();
+      clearTimeout(watchdog);
       if (process.env.FAHIM_DEBUG) console.log("[fahim] step", step, message.stop_reason, message.model, JSON.stringify(message.usage));
 
       // Within the turn the assistant's content goes back exactly as received.
@@ -234,7 +248,10 @@ export async function runTurn(opts: {
   } catch (err) {
     if (opts.signal?.aborted) {
       // The person closed the chat or stopped the reply: keep what was already said.
-    } else if (err instanceof Anthropic.RateLimitError || (err instanceof Anthropic.APIError && (err.status === 529 || err.status === 503))) {
+    } else if (stalled.signal.aborted) {
+      failed = "busy";
+      console.error("[fahim] the model went silent mid-reply; turn abandoned");
+    } else if (err instanceof Anthropic.RateLimitError || err instanceof Anthropic.APIConnectionError || (err instanceof Anthropic.APIError && (err.status === 529 || err.status === 503))) {
       failed = "busy";
       console.error("[fahim] overloaded:", err.message);
     } else {
@@ -244,6 +261,8 @@ export async function runTurn(opts: {
       else console.error("[fahim] turn failed:", err);
     }
   }
+
+  clearTimeout(watchdog);
 
   const clean = text.trim();
   if (!clean && !parts.length) {

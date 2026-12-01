@@ -102,7 +102,8 @@ function watchChat(page) {
 
 const lastReply = (page) =>
   page.evaluate(() => {
-    const all = [...document.querySelectorAll('[data-role="assistant"]')];
+    // A reply is the outer element: the bubble inside it carries the same attribute, the cards sit beside the bubble.
+    const all = [...document.querySelectorAll('[data-role="assistant"]')].filter((el) => !el.parentElement?.closest('[data-role="assistant"]'));
     const el = all.at(-1);
     if (!el) return { count: 0, text: "", cards: [], failed: false };
     const cards = [...el.querySelectorAll("[data-testid]")].map((c) => ({ kind: c.getAttribute("data-testid"), text: c.innerText.replace(/\s+/g, " ").trim() }));
@@ -150,6 +151,7 @@ async function play(browser, scenario, locale) {
     const e = scenario.expect ?? {};
     if (e.card && !cards.some((c) => c.kind === e.card)) problems.push(`expected a ${e.card}`);
     if (e.mentions && !e.mentions[locale].test(said)) problems.push(`expected the answer to mention ${e.mentions[locale]}`);
+    if (e.everMentions && !e.everMentions.test(said.replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))))) problems.push(`expected the exact figure ${e.everMentions} in digits`);
     if (e.sentToStaff && !cards.some((c) => c.kind === "handoff-card" || c.kind === "note")) problems.push("expected the request to be sent to the team (hand-over card or confirmation)");
     if (e.noInventedAmounts) {
       const ok = new Set([...knownAmounts, ...e.noInventedAmounts.allowed]);
