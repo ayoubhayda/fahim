@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { deleteAccount, signInDemo, signUp } from "./helpers";
+import { deleteAccount, interactive, signInDemo, signUp } from "./helpers";
 
 test.describe("privacy and access", () => {
   test("the sales score exists for staff only", async ({ page }) => {
@@ -46,6 +46,7 @@ test.describe("privacy and access", () => {
   test("consents are separate, dated and revocable, with a visible history", async ({ page }) => {
     await signUp(page, { kind: "guest", offers: true });
     await page.goto("/en/profile");
+    await interactive(page, '[data-testid="consent-marketing"] button');
     const marketing = page.getByTestId("consent-marketing");
     const whatsapp = page.getByTestId("consent-whatsapp");
     await expect(page.getByTestId("consent-data_processing")).toHaveAttribute("data-granted", "true");

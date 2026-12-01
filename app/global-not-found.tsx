@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import Link from "next/link";
+import { appBaseUrl } from "@/lib/env";
 import { FahimFace } from "@/components/brand/fahim-face";
 import "./globals.css";
 
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"], display: "swap" });
 
-export const metadata: Metadata = { title: "404 · Fahim", robots: { index: false } };
+export const metadata: Metadata = { metadataBase: new URL(appBaseUrl()), title: "404 · Fahim", robots: { index: false } };
 
 /** Shown for any URL that matches no page. Language-neutral: French and Arabic side by side. */
 export default function GlobalNotFound() {

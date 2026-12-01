@@ -95,8 +95,7 @@ export function CallOverlay({ state, reply, heard, error, orbRef, onOrb, onEnd, 
         {state === "nomic" ? (
           <form
             className="mx-auto mb-5 flex max-w-md items-center gap-2 rounded-full bg-paper/10 p-1.5 ps-5"
-            onSubmit={(e) => {
-              e.preventDefault();
+            action={() => {
               if (!typed.trim()) return;
               onType(typed.trim());
               setTyped("");

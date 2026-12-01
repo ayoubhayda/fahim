@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { expectFitsScreen, signInDemo, type Locale } from "./helpers";
+import { expectFitsScreen, interactive, signInDemo, type Locale } from "./helpers";
 
 const LOCALES: Array<{ locale: Locale; dir: "rtl" | "ltr" }> = [
   { locale: "da", dir: "rtl" },
@@ -30,6 +30,7 @@ for (const who of ["owner", "guest"] as const) {
 test("switching language keeps the page and flips the direction", async ({ page }) => {
   await signInDemo(page, "owner", "da");
   await page.goto("/da/cars");
+  await interactive(page, "button[aria-pressed]");
   await page.locator('a[hreflang="fr"]:visible, button[aria-haspopup="menu"]:visible').first().click();
   const fr = page.locator('a[hreflang="fr"]:visible').first();
   if (!page.url().includes("/fr/")) await fr.click();
@@ -41,6 +42,7 @@ test("switching language keeps the page and flips the direction", async ({ page 
 test("cars: two models can be compared side by side", async ({ page }) => {
   await signInDemo(page, "guest", "en");
   await page.goto("/en/cars");
+  await interactive(page, "button[aria-pressed]");
   const toggles = page.locator("button[aria-pressed]");
   await toggles.nth(0).click();
   await toggles.nth(1).click();

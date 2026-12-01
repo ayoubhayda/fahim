@@ -38,9 +38,18 @@ export async function signUp(page: Page, opts: { kind: "owner" | "guest"; locale
 /** Removes the signed-in test account for good (also proves "delete my account" works). */
 export async function deleteAccount(page: Page, locale: Locale = "en") {
   await page.goto(`/${locale}/profile`);
+  await interactive(page, '[data-testid="logout"]');
   await page.locator("button.text-signal").last().click();
   await page.getByRole("dialog").getByRole("button").last().click();
   await page.waitForURL((u) => u.pathname.endsWith("/welcome"));
+}
+
+/** Waits until React has taken over the element, so a scripted action is not faster than the page. */
+export async function interactive(page: Page, selector: string) {
+  await page.waitForFunction((sel) => {
+    const el = document.querySelector(sel);
+    return !!el && Object.keys(el).some((k) => k.startsWith("__reactProps"));
+  }, selector);
 }
 
 /** No horizontal scrolling: the page fits the screen. */

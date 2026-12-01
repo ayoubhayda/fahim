@@ -79,6 +79,7 @@ async function signUp(page, locale, account) {
 
 async function deleteAccount(page, locale) {
   await page.goto(`${base}/${locale}/profile`, { waitUntil: "networkidle" });
+  await page.waitForFunction(() => Object.keys(document.querySelector('[data-testid="logout"]') ?? {}).some((k) => k.startsWith("__reactProps")));
   await page.locator("button.text-signal").last().click();
   await page.getByRole("dialog").getByRole("button").last().click();
   await page.waitForURL((u) => u.pathname.endsWith("/welcome"), { timeout: 60000 });
@@ -118,6 +119,7 @@ async function play(browser, scenario, locale) {
     await signUp(page, locale, scenario.account);
     if (!page.url().includes("/fahim")) await page.goto(`${base}/${locale}/fahim`, { waitUntil: "networkidle" });
     await idle();
+    await page.waitForFunction(() => Object.keys(document.querySelector("textarea") ?? {}).some((k) => k.startsWith("__reactProps")));
     for (const turn of scenario.turns[locale]) {
       const before = await lastReply(page);
       let said = turn.say ?? "";

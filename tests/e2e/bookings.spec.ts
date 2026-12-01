@@ -1,9 +1,10 @@
 import { expect, test } from "@playwright/test";
-import { deleteAccount, signUp } from "./helpers";
+import { deleteAccount, interactive, signUp } from "./helpers";
 
 test("an owner books the first free service slot, sees it, and cancels it", async ({ page }) => {
   await signUp(page, { kind: "owner" });
   await page.goto("/en/bookings");
+  await interactive(page, '[data-testid="first-free"]');
   await expect(page.getByTestId("booking")).toHaveCount(0);
 
   await page.getByTestId("first-free").click();
@@ -29,6 +30,7 @@ test("an owner books the first free service slot, sees it, and cancels it", asyn
 test("a guest arriving from a car card gets the test-drive form with that model", async ({ page }) => {
   await signUp(page, { kind: "guest" });
   await page.goto("/en/cars");
+  await interactive(page, "button[aria-pressed]");
   await page.locator('a[href*="/bookings?type=test"]').first().click();
   await expect(page).toHaveURL(/type=test&model=/);
   await page.getByTestId("first-free").click();

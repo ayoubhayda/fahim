@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { chatStream, signInDemo } from "./helpers";
+import { chatStream, interactive, signInDemo } from "./helpers";
 
 /**
  * The chat screen against a scripted /api/chat, so these checks cost nothing and never depend on the
@@ -25,6 +25,7 @@ test.describe("chat screen", () => {
       });
     });
     await page.goto("/en/fahim");
+    await interactive(page, "textarea");
     await page.locator("textarea").fill("A yellow light came on");
     await page.getByTestId("send").click();
 
@@ -46,6 +47,7 @@ test.describe("chat screen", () => {
       route.fulfill({ status: 200, headers: { "content-type": "text/event-stream" }, body: chatStream([{ type: "start", userMessageId: "u1" }, { type: "error", code: "busy" }]) }),
     );
     await page.goto("/en/fahim");
+    await interactive(page, "textarea");
     await page.locator("textarea").fill("Hello?");
     await page.getByTestId("send").click();
     await expect(page.locator('[data-role="user"]').last()).toContainText("Hello?");
@@ -60,6 +62,7 @@ test.describe("chat screen", () => {
       await route.fulfill({ status: 200, headers: { "content-type": "text/event-stream" }, body: chatStream([{ type: "start", userMessageId: "u1" }, { type: "done", id: "a1", text: "I can see it.", parts: [] }]) });
     });
     await page.goto("/en/fahim");
+    await interactive(page, "textarea");
     await page.getByTestId("chat-photo").setInputFiles("tests/fixtures/dashboard-warning.jpg");
     await expect(page.getByTestId("attachment")).toHaveAttribute("data-ready", "true");
     await page.locator("textarea").fill("What is this light?");

@@ -3,7 +3,7 @@
 import { ArrowLeft, ArrowUp, Camera, Check, Headset, Mic, PhoneCall, SquarePen, Square, Volume2, VolumeX, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { FahimFace } from "@/components/brand/fahim-face";
 import { useHandoffSheet } from "@/components/handoff/handoff-sheet";
 import { useI18n } from "@/components/i18n-provider";
@@ -293,8 +293,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
   const uploading = attachments.some((a) => !a.id);
   const canSend = !busy && !uploading && (text.trim().length > 0 || attachments.length > 0);
 
-  const submit = (e?: FormEvent) => {
-    e?.preventDefault();
+  const submit = () => {
     if (!canSend) return;
     const imageIds = attachments.map((a) => a.id).filter((x): x is string => !!x);
     send({ text: text.trim() || t.photoQ, imageIds, via: "text" });
@@ -611,7 +610,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
               )}
             </div>
           ) : (
-            <form onSubmit={submit} className="flex items-end gap-2">
+            <form action={submit} className="flex items-end gap-2">
               <button type="button" onClick={() => fileRef.current?.click()} disabled={attachments.length >= 3} aria-label={t.attach} className="flex size-12 shrink-0 items-center justify-center rounded-full border border-fog bg-paper transition-colors hover:border-ash disabled:opacity-40">
                 <Camera className="size-5" aria-hidden />
               </button>

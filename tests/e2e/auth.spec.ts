@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { deleteAccount, signInDemo, signUp, testPhone } from "./helpers";
+import { deleteAccount, interactive, signInDemo, signUp, testPhone } from "./helpers";
 
 test.describe("sign-in", () => {
   test("opens in Darija, right to left, and sends signed-out visitors to the welcome screen", async ({ page }) => {
@@ -43,6 +43,7 @@ test.describe("sign-in", () => {
     await signInDemo(page, "owner");
     await expect(page).toHaveURL(/\/en$/);
     await page.goto("/en/profile");
+    await interactive(page, '[data-testid="logout"]');
     await page.getByTestId("logout").click();
     await expect(page).toHaveURL(/\/en\/welcome/);
   });
