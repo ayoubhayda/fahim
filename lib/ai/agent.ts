@@ -271,6 +271,11 @@ export async function summarizeForStaff(conversationId: string, userId: string):
     });
   if (!lines.some((l) => l.startsWith("Client"))) return null;
   void userId;
+  // If the model cannot be reached, the staff still get the customer's own last words rather than nothing.
+  const verbatim = () => {
+    const said = lines.filter((l) => l.startsWith("Client: ")).slice(-3).map((l) => `« ${l.slice(8).trim().slice(0, 220)} »`);
+    return { department: null, summary: `Derniers messages du client (non résumés) : ${said.join(" · ")}`.slice(0, 900) };
+  };
   try {
     const res = await anthropic().messages.create({
       model: env.fahimModel,
@@ -283,10 +288,10 @@ export async function summarizeForStaff(conversationId: string, userId: string):
     const out = res.content.map((b) => (b.type === "text" ? b.text : "")).join("");
     const dept = /SERVICE\s*:\s*(service|sales|assist|care)/i.exec(out)?.[1]?.toLowerCase() as "service" | "sales" | "assist" | "care" | undefined;
     const summary = /RESUME\s*:\s*([\s\S]+)/i.exec(out)?.[1]?.trim();
-    if (!summary) return null;
+    if (!summary) return verbatim();
     return { department: dept ?? null, summary: summary.slice(0, 900) };
   } catch (err) {
-    console.error("[fahim] summary failed:", (err as Error).message);
-    return null;
+    console.error("[fahim] summary failed:", explainAnthropicError(err) ?? (err as Error).message);
+    return verbatim();
   }
 }

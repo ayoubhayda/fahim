@@ -116,7 +116,7 @@ export function NoteChip({ part }: { part: Extract<MessagePart, { type: "note" }
   const template = (t as unknown as Record<string, unknown>)[part.key];
   if (typeof template !== "string") return null;
   return (
-    <p className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[0.8125rem] font-medium", part.tone === "danger" ? "bg-signal-soft text-signal" : "bg-mist text-graphite")}>
+    <p className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[0.8125rem] font-medium", part.tone === "danger" ? "bg-signal-soft text-signal" : "bg-mist text-graphite")} data-testid="note" data-key={part.key}>
       <CircleCheck className="size-4" aria-hidden />
       {part.vars ? f(template, part.vars) : template}
     </p>

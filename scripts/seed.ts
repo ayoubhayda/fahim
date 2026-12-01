@@ -11,7 +11,7 @@
 import { config } from "dotenv";
 config({ path: ".env.local", quiet: true });
 
-import { eq, inArray, notInArray, sql } from "drizzle-orm";
+import { eq, inArray, like, notInArray, sql } from "drizzle-orm";
 import chargers from "../data/chargers.json";
 import models from "../data/models.json";
 import showrooms from "../data/showrooms.json";
@@ -312,10 +312,19 @@ async function seedDemo() {
   console.log(`demo: Salma (owner), Youssef (guest), sales-team view, ${others.length} other fictional customers, ${busy.length + 2} bookings`);
 }
 
+/** Accounts left behind by interrupted test runs. The automated tests only ever use 06 99 0x xx xx. */
+async function removeTestAccounts() {
+  const db = getDb();
+  const gone = await db.delete(s.user).where(like(s.user.phoneNumber, "+2126990%")).returning({ id: s.user.id });
+  await db.delete(s.otpSends).where(like(s.otpSends.phone, "+2126990%"));
+  if (gone.length) console.log(`tests: removed ${gone.length} leftover test account(s)`);
+}
+
 async function main() {
   await seedCatalogue();
   await seedSettings();
   await seedDemo();
+  await removeTestAccounts();
   await closeDb();
   console.log("seed complete");
 }

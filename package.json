@@ -15,7 +15,7 @@
     "setup": "pnpm db:migrate && pnpm seed",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "test:ai": "tsx --conditions=react-server scripts/ai-eval.ts"
+    "test:talk": "node scripts/talk.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

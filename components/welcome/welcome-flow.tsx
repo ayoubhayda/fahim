@@ -291,6 +291,7 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
                   key={k}
                   type="button"
                   disabled={pending}
+                  data-testid={`quick-${k}`}
                   onClick={() => quick(k)}
                   className={cn("flex flex-col items-start gap-3 rounded-inner p-4 text-start transition-colors disabled:opacity-60", k === "owner" ? "bg-ink text-paper hover:bg-graphite" : "bg-mist hover:bg-fog")}
                 >
@@ -317,6 +318,7 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
                   key={k}
                   type="button"
                   className="flex h-11 items-center justify-between rounded-full px-3 text-sm font-medium text-graphite hover:bg-mist"
+                  data-testid={`manual-${k}`}
                   onClick={() => {
                     if (!checkChoices(k)) return;
                     setKind(k);

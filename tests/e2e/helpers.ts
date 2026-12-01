@@ -30,7 +30,7 @@ export async function signUp(page: Page, opts: { kind: "owner" | "guest"; locale
   await boxes.first().waitFor();
   await boxes.nth(0).check({ force: true });
   if (opts.offers ?? true) await boxes.nth(1).check({ force: true });
-  await page.locator("div.grid > button").nth(opts.kind === "owner" ? 0 : 1).click();
+  await page.getByTestId(`quick-${opts.kind}`).click();
   await page.waitForURL((u) => !u.pathname.endsWith("/welcome"));
   return phone;
 }
