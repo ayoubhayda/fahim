@@ -42,11 +42,12 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           <Hero name={viewer.name} kind="guest" />
           <QuickActions kind="guest" t={t} base={base} />
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5">
-            <div className="flex flex-col gap-4 lg:gap-5">
+            {/* Phone order follows the reference: range, finance, trade-in. On desktop finance sits beside the other two. */}
+            <div className="min-w-0">
               <RangeList models={models} t={t} locale={locale} base={base} />
-              {trade}
             </div>
-            {finance}
+            <div className="min-w-0 lg:row-span-2">{finance}</div>
+            <div className="min-w-0">{trade}</div>
           </div>
           {footer}
         </div>

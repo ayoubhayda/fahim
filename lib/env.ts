@@ -47,6 +47,13 @@ export const env = {
   get anthropicKey() {
     return required("ANTHROPIC_API_KEY");
   },
+  /**
+   * Only for an Anthropic key scoped to the whole organization: the workspace each request runs in (wrkspc_…).
+   * A key scoped to one workspace does not need it.
+   */
+  get anthropicWorkspaceId() {
+    return optional("ANTHROPIC_WORKSPACE_ID");
+  },
   get elevenLabsKey() {
     return optional("ELEVENLABS_API_KEY");
   },

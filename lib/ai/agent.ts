@@ -25,8 +25,30 @@ declare global {
 }
 
 export function anthropic(): Anthropic {
-  globalThis.__fahimAnthropic ??= new Anthropic({ apiKey: env.anthropicKey, maxRetries: 2, timeout: 120_000 });
+  const workspace = env.anthropicWorkspaceId;
+  globalThis.__fahimAnthropic ??= new Anthropic({
+    apiKey: env.anthropicKey,
+    maxRetries: 2,
+    timeout: 120_000,
+    // An organization-scoped key has to name its workspace on every request.
+    defaultHeaders: workspace ? { "anthropic-workspace-id": workspace } : undefined,
+  });
   return globalThis.__fahimAnthropic;
+}
+
+/** Turns the provider's configuration errors into one line that says what to fix. */
+export function explainAnthropicError(err: unknown): string | null {
+  if (!(err instanceof Anthropic.APIError)) return null;
+  const message = String(err.message);
+  if (/not scoped to a workspace/i.test(message)) {
+    return "ANTHROPIC_API_KEY is scoped to the whole organization, so Anthropic needs to know which workspace to use. Add ANTHROPIC_WORKSPACE_ID=wrkspc_… (Claude Console → Settings → Workspaces → ID), or use a key scoped to one workspace. See README.md → Environment variables.";
+  }
+  if (/valid workspace ID|Workspace `.*` not found/i.test(message)) {
+    return "ANTHROPIC_WORKSPACE_ID does not name a workspace this key can use. Copy the ID from Claude Console → Settings → Workspaces.";
+  }
+  if (err.status === 401) return "ANTHROPIC_API_KEY was refused (expired, disabled or mistyped). Create a new key in the Claude Console.";
+  if (err.status === 403) return "The account behind ANTHROPIC_API_KEY is not allowed to send messages in this workspace.";
+  return null;
 }
 
 /** Declined requests are retried once on Anthropic's default substitute model, server-side. */
@@ -217,7 +239,9 @@ export async function runTurn(opts: {
       console.error("[fahim] overloaded:", err.message);
     } else {
       failed = "failed";
-      console.error("[fahim] turn failed:", err);
+      const hint = explainAnthropicError(err);
+      if (hint) console.error(`[fahim] not configured: ${hint}`);
+      else console.error("[fahim] turn failed:", err);
     }
   }
 
