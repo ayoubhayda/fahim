@@ -12,7 +12,8 @@
     "db:migrate": "drizzle-kit migrate",
     "seed": "tsx --conditions=react-server scripts/seed.ts",
     "settings": "tsx --conditions=react-server scripts/settings.ts",
-    "setup": "pnpm db:migrate && pnpm seed",
+    "staff": "tsx --conditions=react-server scripts/staff.ts",
+    "db:setup": "pnpm db:migrate && pnpm seed",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "test:talk": "node scripts/talk.mjs"

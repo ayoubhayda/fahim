@@ -1,0 +1,135 @@
+# Decisions
+
+Every choice made without asking, with the reasoning. Newest sections are not newer decisions: the file is grouped by subject.
+
+## Product scope
+
+**Same app as the prototype, section for section.** The prototype in `docs/reference/prototype/` is the functional reference: welcome and sign-in, owner home, guest home, cars and comparison, Fahim chat and call mode, bookings, map, hand-over to a human, profile, finance simulator, trade-in, warranty, documents, service plan, charging savings, sales insight. Order and purpose are kept.
+
+**The "Rose driver" mode is left out**, as the brief asks. It is disabled in the prototype.
+
+**The sales insight moved from the guest's home to a staff-only screen (`/team`).** The prototype shows the buying score on the guest's own home screen as a demo device. The brief is explicit: "The sales score is never visible to customers. It exists only for Auto Nejma's team." So the score is computed on the server, never sent to a customer's browser, and shown only on `/team` to accounts with the staff role. A demo staff account ("Sales team view") makes it visible in demos.
+
+**The brief mentions a PDF in the source zip; there is none.** `docs/reference/fahim-source.zip` contains the prototype (one HTML file and a small server) and nothing else. Nothing was built from a document I could not read.
+
+**Extra tool for Fahim: `find_showroom`.** The prototype promises showrooms and chargers but only has a charger tool. Fahim now really finds both.
+
+## Design
+
+**Black, white and grey, plus one accent used only where it carries meaning.** Auto Nejma's identity is black and white. A single red (`signal`) marks safety and urgency: roadside assistance, a dangerous-fault hand-over, a "hot" prospect for staff, destructive actions. Nothing decorative uses it.
+
+**Type: Geist for Latin, IBM Plex Sans Arabic for Arabic and Darija.** Both are neutral, modern and read well at small sizes; Plex Arabic was designed to sit next to a geometric Latin. Large regular-weight headings, soft cards and pill controls take the feel of the Elle UI kit without its features or colours.
+
+**The signature is Fahim himself.** The mascot from the supplied logo, with a four-point sparkle, is the one recurring graphic element: on the welcome screen, as the raised centre tab on phones, as the call-mode orb.
+
+**Car silhouettes instead of photos.** BYD's press photos are not ours to redistribute. Each model shows a clean silhouette by body shape; every model row has an `imageUrl` field, so official photos can be added as data.
+
+**No dark mode.** The identity is already black on white with black hero surfaces; a second theme would double the visual testing for no brief requirement.
+
+**Phone first, desktop second.** Bottom tabs with a raised Fahim button on phones; a side rail and two-column pages on desktop. The chat takes the whole screen on phones, like a native messenger.
+
+**Right-to-left is real, not mirrored by hand.** All spacing uses logical properties, icons that imply direction flip, and Latin fragments (plates, phone numbers, prices) keep their own direction inside Arabic text.
+
+**Map labels are in Latin script only.** Arabic map labels need an extra text-shaping plugin that would have to be loaded as a script from a third party. The security policy stays strict instead; the app's own labels around the map are translated.
+
+## Languages
+
+**Darija is the default** (the root URL redirects to `/da`), then Arabic, French, English. Darija is written in Arabic script with the French loanwords Moroccans actually use (rendez-vous, kilométrage), and was written as Darija, not translated from Arabic.
+
+**The prototype's wording is kept where it was good** (its message files were imported), and new strings were written per language.
+
+**Messages to staff are always in French**: hand-over summaries, the WhatsApp booking confirmation and the roadside SOS text, because Auto Nejma's teams work in French.
+
+## Accounts and sign-in
+
+**Phone number + one-time code, with Better Auth.** Sessions are HTTP-only cookies. The auth library's own HTTP endpoints are not mounted: every sign-in step goes through a server action that applies bot protection and rate limits first, so there is no second, unguarded door.
+
+**Demo mode while there is no SMS provider.** The code is 6 digits, valid 5 minutes, 3 attempts, and it is shown on screen in a clearly labelled "Demo mode: no SMS is sent" box. Adding Twilio or Infobip keys switches to real SMS with no code change, and the box disappears.
+
+**Demo accounts are entered with one tap, and cannot be entered any other way.** Salma (owner), Youssef (guest) and the sales-team view have buttons on the welcome screen. Their phone numbers are refused by the code flow, so nobody can take over a demo account by typing its number. The buttons hide automatically once an SMS provider is configured (`FAHIM_DEMO_ACCOUNTS=on` keeps them).
+
+**Staff cannot sign in while codes are shown on screen.** Otherwise anyone who knew a staff number could read the code and see every prospect. Real staff sign-in starts working the moment SMS is real. The demo staff account only ever sees demo-flagged people.
+
+**Guests must accept commercial contact at sign-up, as in the prototype, but it is a setting.** The prototype makes marketing consent a condition of the guest account. Law 09-08 favours freely given consent, so `consent.guestMarketingRequired` can be switched off without code after legal review.
+
+**Sign-in survives a slow phone.** The demo buttons and the phone field are real forms: a tap, or a number typed, before the page has finished loading is replayed instead of being lost.
+
+## Data
+
+**Everything the prototype faked in the browser is in Postgres** (Neon): accounts, profiles, vehicles, bookings, leads, sales events, consents, conversations, hand-overs, photos, settings, usage counters.
+
+**Real-world data is real and dated.** Models and prices come from byd-maroc.com (Auto Nejma's official BYD site) cross-checked with Wandaloo; showrooms from byd-maroc.com and autonejma.ma; chargers only from operators that publish their own locations (FastVolt, Shell Recharge, a few OpenStreetMap entries); warranty and service interval from BYD Maroc and the Moroccan press. Each row keeps its source and verification date; `docs/sources.md` lists everything, including what could not be verified. A figure that could not be confirmed is left empty rather than guessed.
+
+**Only 64 charging stations, on purpose.** Listing unverified stations would send drivers to chargers that may not exist. For everything else, the map offers a live Google Maps search for the chosen city, as the prototype does.
+
+**What we do not have yet is a setting, flagged as a placeholder.** Department phone and WhatsApp numbers, the workshop calendar, the lender's rate and the service interval live in the `settings` table with `is_placeholder = true` and are changed with `pnpm settings set …`. The app says so where it matters: "official numbers will be added by Auto Nejma", "indicative availability", "rate not announced yet".
+
+**Public numbers are used as placeholders for contacts**, because a hand-over that calls nobody is useless: the BYD customer line and Assistance BYD Maroc, both published on byd-maroc.com, marked `confirmed: false`.
+
+**No financing rate is invented.** Until the lender's rate is set, the simulator asks the customer for a rate and labels the result as an estimate; Fahim refuses to quote one.
+
+**The service interval is 15,000 km**, from Auto Nejma's June 2026 announcement relayed by the press. The prototype used 20,000 km without a source.
+
+**Photos are stored in Postgres by default.** That works locally and on Vercel with no extra service, and photos are kept after the conversation. They are compressed in the browser first (longest side 1568 px, JPEG), checked by their bytes on the server, and only ever served through an authenticated route. If `BLOB_READ_WRITE_TOKEN` is set, they go to a private Vercel Blob store instead; nothing else changes.
+
+**Demo history is relative to the day the seed runs**, so bookings are always "next Friday" and never in the past. Re-run `pnpm seed` before a demo.
+
+## Fahim
+
+**Model: Claude Opus 5.5, low effort, adaptive thinking, streamed.** Fahim's answers are short and often spoken, so latency matters more than long reasoning; photos and tool use need the strongest model. `FAHIM_MODEL` and `FAHIM_EFFORT` change this without code. If the main model declines a request, Anthropic's server-side fallback answers instead of failing.
+
+**Every tool runs on the server for the signed-in person only.** The model never receives a user id as an argument, so it cannot be talked into acting on someone else's bookings, leads or profile. Tool inputs are validated against their schema before anything runs.
+
+**Rules that are never left to the model alone.** Prices come only from the catalogue given to him each turn; he has no rate and no trade-in grid, and is told to hand over instead of estimating. Lead qualification tools do not exist for him unless the guest has given marketing consent. A booking goes through the same server rules as the booking screen (opening days, free slots, a unique index against double booking).
+
+**Safety first.** Smoke, fire, a burning smell, brake or steering failure, a battery warning with heat, an accident: he tells the customer to stop safely and get out, and opens an urgent hand-over to roadside assistance in the same answer, before any question.
+
+**Troubleshooting is step by step with cards.** One instruction at a time, three answers (it worked, still not fixed, send a photo). He never states a diagnosis as certain; the chat carries a permanent note that his diagnosis is guidance, not a technician's check.
+
+**He sees photos.** Photos are sent to the model as images, with the last three re-sent on later turns so "and now?" works. In the prototype's standalone version they never reached the AI.
+
+**Hand-over summaries are written in French for staff**, with the department that fits. If the AI cannot be reached, staff still receive the customer's own last messages, clearly labelled as not summarised.
+
+**"Discuss with Fahim" never puts text in the URL.** Calculator and comparison hand-overs to the chat go through session storage, so nothing personal ends up in history or logs.
+
+## Voice
+
+**ElevenLabs for both directions, through our own server routes.** Scribe v2 for listening (it handles Darija well), Turbo v2.5 for speaking, streamed sentence by sentence so Fahim starts talking before he has finished writing. The key never reaches the browser.
+
+**Call mode releases the microphone while Fahim speaks.** On iPhones an open microphone forces audio through the earpiece and makes Fahim hear himself. He listens, thinks, speaks, then listens again; a tap interrupts him.
+
+**Using the mic turns spoken replies on**, as in the prototype; the speaker button turns them off.
+
+**Browser speech APIs are not used.** They do not understand Darija and behave differently on every phone.
+
+## Security and privacy
+
+**No key ever reaches the browser.** AI, voice and storage are only reachable through authenticated, same-origin server routes with per-user daily quotas (messages, photos, speech).
+
+**Bot and abuse protection with Arcjet**: bot detection, attack shielding and rate limits on sign-in (per network address), chat, voice, uploads and actions (per account). `ARCJET_MODE` is `LIVE` by default; automated tests set it to `OFF` because a scripted browser is, correctly, blocked.
+
+**Nobody can tamper with bookings, leads or scores.** All writes go through server actions that take the user from the session, never from the request. The score is not stored anywhere a customer can write: it is recomputed on the server from server-recorded events when staff open their view.
+
+**Consents follow law 09-08 as an append-only journal.** Data processing, commercial contact and WhatsApp are separate; each change is a new dated row with the exact wording shown, the policy version, the language and where it was given. The profile shows the current state, the date, and the full history; withdrawing is one tap. Withdrawing marketing consent removes the person from the staff view at once.
+
+**Delete my account deletes everything**: profile, vehicle, bookings, conversations, photos, leads, consents.
+
+**A strict Content-Security-Policy.** No third-party scripts; the map library's worker is self-hosted for that reason.
+
+**Search engines are told not to index the app**, and the privacy notice is readable without an account.
+
+## Technical
+
+**Next.js 16 with cached components and partial prerendering.** Every screen has an instant static shell and its own loading skeleton; personal data streams in. This version's documentation in `node_modules/next/dist/docs/` was followed, not memory.
+
+**Drizzle + `pg` on Neon's pooled connection.** Node's connection-attempt timeout is raised from 250 ms to 2.5 s, because the default gives up before a distant database answers on a slow network.
+
+**The server should run near the database.** The Neon database is in Ohio (`us-east-2`). Vercel's default function region (Washington, `iad1`) is close to it, so nothing is pinned in the repository. If the database is later moved closer to Morocco, move the function region with it: this is the main lever on response time.
+
+**MapLibre with OpenFreeMap tiles.** No API key, no usage bill, and a quiet grey style that fits the identity.
+
+**Tests at three levels.** Pure rules and database behaviour in Vitest against an in-memory Postgres (never the real database); the critical flows in a real browser with Playwright; Fahim's real answers with `pnpm test:talk`, which plays seven situations in the four languages through the app and writes transcripts for a person to read.
+
+## Found during the build
+
+**The Anthropic key supplied in `.env.local` is scoped to the whole organization.** Anthropic then requires every request to name a workspace (`anthropic-workspace-id`), and the workspace ID is not in `.env.local` and cannot be looked up with the key itself. The app reads `ANTHROPIC_WORKSPACE_ID` for this. Until it is set, Fahim answers "busy, try again", and everything else works. See the README.
