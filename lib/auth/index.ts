@@ -19,7 +19,13 @@ export const OTP_TTL_SECONDS = 300;
  * Carries per-request context into Better Auth's `sendOTP` callback:
  * the wording of the SMS, and (demo mode only) a slot to hand the code back to the caller.
  */
-export const otpContext = new AsyncLocalStorage<{ message: (code: string) => string; demoCode?: string }>();
+type OtpStore = { message: (code: string) => string; demoCode?: string };
+declare global {
+  var __fahimOtpContext: AsyncLocalStorage<OtpStore> | undefined;
+}
+// Kept on globalThis like the auth instance below: the two must always be the same pair, even when
+// this module is evaluated more than once in a process (separate server bundles, hot reload).
+export const otpContext = (globalThis.__fahimOtpContext ??= new AsyncLocalStorage<OtpStore>());
 
 /**
  * Server-only endpoint that opens a session for a seeded demo account.

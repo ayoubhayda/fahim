@@ -558,7 +558,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
           {attachments.length > 0 && (
             <div className="mb-2 flex gap-2">
               {attachments.map((a) => (
-                <div key={a.key} className="relative size-16 overflow-hidden rounded-2xl bg-mist">
+                <div key={a.key} className="relative size-16 overflow-hidden rounded-2xl bg-mist" data-testid="attachment" data-ready={!!a.id}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={a.url} alt="" className="size-full object-cover" />
                   {!a.id ? (

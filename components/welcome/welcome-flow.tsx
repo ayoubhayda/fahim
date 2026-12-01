@@ -60,11 +60,14 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
 
   const failText = (e: string) => (e === "invalid_phone" ? t.phoneInvalid : e === "rate_limited" ? t.rateLimited : e === "staff_needs_sms" ? t.staffNeedsSms : e === "bad_code" ? t.badCode : e === "expired" ? t.codeExpired : t.actionFailed);
 
-  function send(e?: FormEvent) {
-    e?.preventDefault();
+  /** `form` is given when the phone form is submitted: its field is the source of truth, even if it was typed before the page finished loading. */
+  function send(form?: FormData) {
+    const number = form ? String(form.get("phone") ?? "") : phone;
+    if (form) setPhone(number);
+    if (number.replace(/\D/g, "").length < 9) return setError(t.phoneInvalid);
     setError(null);
     start(async () => {
-      const res = await requestOtp({ phone, locale });
+      const res = await requestOtp({ phone: number, locale });
       if (!res.ok) return setError(failText(res.error));
       setSentTo(res.phone);
       setDemoCode(res.demoCode ?? null);
@@ -158,31 +161,32 @@ export function WelcomeFlow({ signedInPhone, demoAccounts, smsDemo, guestMarketi
                     ["staff", t.demoTeam, Users],
                   ] as const
                 ).map(([which, label, Icon]) => (
-                  <button
-                    key={which}
-                    type="button"
-                    onClick={() => demo(which)}
-                    disabled={pending}
-                    className="flex h-14 items-center gap-3 rounded-inner bg-mist px-3 text-start text-[0.9375rem] font-medium transition-colors hover:bg-fog disabled:opacity-50"
-                  >
-                    <span className="flex size-9 items-center justify-center rounded-full bg-paper">
-                      <Icon className="size-[1.125rem]" aria-hidden />
-                    </span>
-                    <span className="min-w-0 flex-1">{label}</span>
-                    {demoPending === which ? <span className="size-4 animate-spin rounded-full border-2 border-ink border-e-transparent" /> : <ChevronRight className="flip-rtl size-4 text-stone" aria-hidden />}
-                  </button>
+                  // A form, so a tap made before the page has finished loading is replayed instead of lost.
+                  <form key={which} action={() => demo(which)} className="contents">
+                    <button
+                      type="submit"
+                      disabled={pending}
+                      className="flex h-14 items-center gap-3 rounded-inner bg-mist px-3 text-start text-[0.9375rem] font-medium transition-colors hover:bg-fog disabled:opacity-50"
+                    >
+                      <span className="flex size-9 items-center justify-center rounded-full bg-paper">
+                        <Icon className="size-[1.125rem]" aria-hidden />
+                      </span>
+                      <span className="min-w-0 flex-1">{label}</span>
+                      {demoPending === which ? <span className="size-4 animate-spin rounded-full border-2 border-ink border-e-transparent" /> : <ChevronRight className="flip-rtl size-4 text-stone" aria-hidden />}
+                    </button>
+                  </form>
                 ))}
               </div>
             </Card>
           )}
 
           <Card className="animate-rise">
-            <form onSubmit={send} className="flex flex-col gap-4" noValidate>
+            <form action={send} className="flex flex-col gap-4" noValidate>
               <h2 className="text-xl font-medium">{t.loginT}</h2>
               <Field label={t.fPhone} htmlFor="phone" error={error}>
                 <Input id="phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" placeholder="06 12 34 56 78" value={phone} onChange={(e) => setPhone(e.target.value)} className="text-start text-lg tracking-wide" required aria-invalid={!!error} />
               </Field>
-              <Button type="submit" size="lg" loading={pending && !demoPending} disabled={phone.replace(/\D/g, "").length < 9}>
+              <Button type="submit" size="lg" loading={pending && !demoPending}>
                 {t.sendCode}
               </Button>
               {smsDemo && (

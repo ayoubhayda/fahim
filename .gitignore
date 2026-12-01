@@ -54,3 +54,7 @@ next-env.d.ts
 
 # local debugging helpers
 /scripts/.*.tmp.mjs
+
+# test output
+/test-results/
+/playwright-report/
