@@ -67,6 +67,9 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
   ];
   const labelOf = { data_processing: t.cData, marketing: t.cMarketing, whatsapp: t.cWhatsapp };
 
+  const stack = "flex min-w-0 flex-col gap-4 lg:gap-5";
+  const owner = data.kind === "owner";
+
   return (
     <div className="flex flex-col gap-4 lg:gap-5">
       <header className="flex items-center gap-4">
@@ -86,9 +89,10 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
         </div>
       </header>
 
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5">
-        <div className="flex min-w-0 flex-col gap-4 lg:gap-5">
-          <Card>
+      {/* Two stacks up to xl. From 3xl: three columns, with an owner's car in the middle one. */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5 3xl:grid-cols-3 3xl:grid-rows-[auto_1fr]">
+        <div className={cn(stack, owner && "3xl:contents")}>
+          <Card className={cn(owner && "3xl:col-start-1 3xl:row-start-1")}>
             <CardTitle icon={<UserRound className="size-[1.125rem]" aria-hidden />}>{t.infoT}</CardTitle>
             <form onSubmit={save("info")} className="mt-4 grid gap-4 sm:grid-cols-2">
               <Field label={t.fName} htmlFor="p-name">
@@ -109,8 +113,8 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
             </form>
           </Card>
 
-          {data.kind === "owner" && (
-            <Card>
+          {owner && (
+            <Card className="3xl:col-start-2 3xl:row-span-2 3xl:row-start-1">
               <CardTitle icon={<CarFront className="size-[1.125rem]" aria-hidden />}>{t.carT}</CardTitle>
               <form onSubmit={save("car")} className="mt-4 grid gap-4 sm:grid-cols-2">
                 <Field label={t.fModel} htmlFor="p-model">
@@ -152,7 +156,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
             </Card>
           )}
 
-          <Card>
+          <Card className={cn(owner && "3xl:col-start-1 3xl:row-start-2")}>
             <CardTitle>{t.langLabel}</CardTitle>
             <div className="mt-3">
               <LocaleSwitch variant="pills" />
@@ -160,7 +164,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
           </Card>
         </div>
 
-        <div className="flex min-w-0 flex-col gap-4 lg:gap-5">
+        <div className={cn(stack, owner ? "3xl:col-start-3 3xl:row-span-2 3xl:row-start-1" : "3xl:col-span-2 3xl:grid 3xl:grid-cols-2 3xl:items-start")}>
           <Card>
             <CardTitle icon={<ShieldCheck className="size-[1.125rem]" aria-hidden />}>{t.consentsT}</CardTitle>
             <ul className="mt-2 flex flex-col divide-y divide-fog">
@@ -214,6 +218,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
             </Link>
           </Card>
 
+          <div className={stack}>
           <Card className="!p-2">
             <ul className="flex flex-col">
               {data.isStaff ? (
@@ -255,6 +260,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
             </ul>
           </Card>
           <p className="px-2 text-center text-xs text-ash">{t.credit}</p>
+          </div>
         </div>
       </div>
 

@@ -38,23 +38,22 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   if (viewer.kind === "guest") {
     return (
       <HandoffProvider kind="guest">
-        <div className="flex flex-col gap-4 lg:gap-5">
-          <Hero name={viewer.name} kind="guest" />
-          <QuickActions kind="guest" t={t} base={base} />
-          <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5">
-            {/* Phone order follows the reference: range, finance, trade-in. On desktop finance sits beside the other two. */}
-            <div className="min-w-0">
-              <RangeList models={models} t={t} locale={locale} base={base} />
-            </div>
-            <div className="min-w-0 lg:row-span-2">{finance}</div>
-            <div className="min-w-0">{trade}</div>
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:grid-rows-[auto_auto_auto_1fr] lg:items-start lg:gap-5 3xl:grid-cols-3 3xl:grid-rows-none">
+          {/* Phone order follows the reference: range, finance, trade-in. Wider screens set them side by side. */}
+          <Hero name={viewer.name} kind="guest" className="lg:col-span-2 3xl:self-stretch" />
+          <QuickActions kind="guest" t={t} base={base} className="lg:col-span-2 3xl:col-span-1 3xl:h-full 3xl:auto-rows-fr 3xl:grid-cols-2" />
+          <div className="min-w-0">
+            <RangeList models={models} t={t} locale={locale} base={base} />
           </div>
-          {footer}
+          <div className="min-w-0 lg:row-span-2 3xl:row-span-1">{finance}</div>
+          <div className="min-w-0">{trade}</div>
+          <div className="col-span-full">{footer}</div>
         </div>
       </HandoffProvider>
     );
   }
 
+  const stack = "flex min-w-0 flex-col gap-4 lg:gap-5";
   const v = viewer.vehicle;
   const model = models.find((m) => m.id === v?.modelId) ?? null;
   const carName = model?.name ?? v?.modelLabel ?? null;
@@ -70,27 +69,33 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
 
   return (
     <HandoffProvider kind="owner">
-      <div className="flex flex-col gap-4 lg:gap-5">
-        <Hero name={viewer.name} kind="owner" />
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5">
-          <div className="flex min-w-0 flex-col gap-4 lg:gap-5">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5 3xl:grid-cols-3 3xl:grid-rows-[auto_auto_auto_1fr]">
+        <Hero name={viewer.name} kind="owner" className="lg:col-span-2 3xl:col-start-1 3xl:row-start-1 3xl:self-stretch" />
+        {/* Two stacks up to xl; from 3xl their cards are placed one by one on three columns. */}
+        <div className={`${stack} 3xl:contents`}>
+          <div className={`${stack} 3xl:contents`}>
             <MyCarCard
+              className="3xl:col-start-3 3xl:row-start-1 3xl:self-stretch"
               car={v ? { name: carName, shape: model?.shape ?? "hatch", imageUrl: model?.imageUrl ?? null, plate: v.plate, km: v.km, sinceYear: v.purchaseDate ? formatDate(v.purchaseDate, localeMeta[locale].intl, { month: "long", year: "numeric" }) : null } : null}
               sos={{ phone: assist.phone, whatsapp: assist.whatsapp ?? assist.phone, confirmed: assist.confirmed, waText }}
             />
-            <QuickActions kind="owner" t={t} base={base} />
+            <QuickActions kind="owner" t={t} base={base} className="lg:grid-cols-2 xl:grid-cols-4 3xl:col-span-2 3xl:col-start-1 3xl:row-start-2" />
+          </div>
+          <div className={`${stack} 3xl:col-start-1 3xl:row-span-2 3xl:row-start-3`}>
             <ServicePlanCard t={t} locale={locale} base={base} status={v ? serviceStatus(v.km, v.lastServiceKm, settings.service.intervalKm) : null} intervalKm={settings.service.intervalKm} />
             <DocumentsCard t={t} locale={locale} base={base} docs={docs} />
             <WarrantyCard t={t} locale={locale} base={base} status={v ? warrantyStatus(settings.warranty, v.purchaseDate, v.km, today) : null} terms={settings.warranty} />
             <HistoryCard t={t} locale={locale} items={history} />
           </div>
-          <div className="flex min-w-0 flex-col gap-4 lg:gap-5">
-            <SavingsCalculator defaults={settings.calculator} />
-            {finance}
-            {trade}
-          </div>
         </div>
-        {footer}
+        <div className={`${stack} 3xl:contents`}>
+          <div className="min-w-0 3xl:col-start-2 3xl:row-start-3">
+            <SavingsCalculator defaults={settings.calculator} />
+          </div>
+          <div className="min-w-0 3xl:col-start-3 3xl:row-span-3 3xl:row-start-2">{finance}</div>
+          <div className="min-w-0 3xl:col-start-2 3xl:row-start-4">{trade}</div>
+        </div>
+        <div className="col-span-full">{footer}</div>
       </div>
     </HandoffProvider>
   );

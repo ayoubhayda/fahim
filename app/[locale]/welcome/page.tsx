@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { FahimFace, Sparkle } from "@/components/brand/fahim-face";
-import { BrandLockup } from "@/components/shell/app-shell";
 import { LocaleSwitch } from "@/components/shell/locale-switch";
 import { Skeleton } from "@/components/ui/primitives";
 import { WelcomeFlow } from "@/components/welcome/welcome-flow";
@@ -25,29 +24,26 @@ export default async function WelcomePage({ params }: PageProps<"/[locale]/welco
   const locale = raw as Locale;
   const t = getMessages(locale);
   return (
-    <div className="min-h-dvh bg-ink lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,34rem)] lg:bg-snow">
+    <div className="min-h-dvh bg-ink lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,34rem)] lg:bg-snow 2xl:grid-cols-[minmax(0,1fr)_minmax(0,40rem)]">
       {/* Fahim introduces himself */}
-      <div className="on-ink relative flex flex-col overflow-hidden bg-ink px-6 pb-10 pt-[max(1rem,env(safe-area-inset-top))] text-paper lg:min-h-dvh lg:justify-between lg:p-12">
-        <div className="flex items-center justify-between gap-3">
-          <span className="rounded-full bg-paper px-3.5 py-2">
-            <BrandLockup />
-          </span>
+      <div className="on-ink relative flex flex-col overflow-hidden bg-ink px-6 pb-10 pt-[max(1rem,env(safe-area-inset-top))] text-paper lg:min-h-dvh lg:justify-between lg:p-12 2xl:p-16">
+        <div className="flex items-center justify-end">
           <LocaleSwitch tone="dark" />
         </div>
         <div className="mt-8 flex flex-col items-start gap-5 lg:mt-0">
           <div className="relative">
-            <FahimFace className="size-24 lg:size-40" title={t.appName} />
+            <FahimFace className="size-24 lg:size-40 2xl:size-48" title={t.appName} />
           </div>
           <div>
-            <h1 className="text-[2rem] font-normal leading-tight lg:text-5xl lg:leading-[1.1]">{t.wT}</h1>
-            <p className="mt-2 text-lg text-paper/70 lg:text-xl">{t.wS}</p>
+            <h1 className="text-[2rem] font-normal leading-tight lg:text-5xl lg:leading-[1.1] 2xl:text-6xl 2xl:leading-[1.08]">{t.wT}</h1>
+            <p className="mt-2 text-lg text-paper/70 lg:text-xl 2xl:mt-3 2xl:text-2xl">{t.wS}</p>
           </div>
         </div>
         <p className="mt-6 hidden items-center gap-2 text-sm text-paper/50 lg:flex">
           <Sparkle className="size-3" />
           {t.fQuote}
         </p>
-        <Sparkle className="pointer-events-none absolute -end-6 top-24 size-28 text-paper/[0.06] lg:end-10 lg:top-40 lg:size-56" />
+        <Sparkle className="pointer-events-none absolute -end-6 top-24 size-28 text-paper/[0.06] lg:end-10 lg:top-40 lg:size-56 2xl:end-16 2xl:size-72" />
       </div>
 
       {/* Sign-in */}

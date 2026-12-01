@@ -86,7 +86,7 @@ pnpm staff remove 0612345678
 
 ```bash
 pnpm test         # 170 unit and database tests (in-memory Postgres, no network)
-pnpm test:e2e     # 38 browser tests, phone and desktop (starts the app if it is not running)
+pnpm test:e2e     # 49 browser tests: phone, desktop and wide desktop (starts the app if it is not running)
 pnpm test:talk    # real conversations with Fahim, through the app (uses the AI and voice keys)
 pnpm typecheck && pnpm lint
 ```

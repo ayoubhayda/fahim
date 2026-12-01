@@ -5,6 +5,11 @@
  * Auto Nejma's identity is black and white: ink, paper and four greys carry the whole interface.
  * The single accent, signal red, is reserved for safety and urgency (roadside help, danger, expired documents).
  */
+/* Wide desktop: where three comfortable columns fit beside the side rail. */
+@theme {
+  --breakpoint-3xl: 105rem;
+}
+
 @theme inline {
   /* Plex Arabic only carries Arabic glyphs, so it goes first; Latin letters and digits fall through to Geist. */
   --font-sans: var(--font-plex-arabic), var(--font-geist), ui-sans-serif, system-ui, sans-serif;

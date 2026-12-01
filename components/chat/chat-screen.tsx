@@ -414,7 +414,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
     <div className="flex h-dvh flex-col bg-snow">
       {/* Header */}
       <header className="z-10 border-b border-fog/70 bg-snow/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 w-full max-w-3xl items-center gap-2 px-3 pt-safe lg:px-6">
+        <div className="mx-auto flex h-16 w-full max-w-3xl xl:max-w-4xl min-[112.5rem]:max-w-5xl items-center gap-2 px-3 pt-safe lg:px-6">
           <Link href={href("/")} aria-label={t.back} className="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-mist lg:hidden">
             <ArrowLeft className="flip-rtl size-5" aria-hidden />
           </Link>
@@ -452,7 +452,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
         }}
         className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
       >
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 px-3 py-4 lg:px-6" role="log" aria-live="polite" aria-relevant="additions">
+        <div className="mx-auto flex w-full max-w-3xl xl:max-w-4xl min-[112.5rem]:max-w-5xl flex-col gap-3 px-3 py-4 lg:px-6" role="log" aria-live="polite" aria-relevant="additions">
           {!onboarding && (
             <Bubble role="assistant">
               <p className="whitespace-pre-wrap">{f(t.hello, { n: name || t.guest })}</p>
@@ -543,7 +543,7 @@ export function ChatScreen({ initial, kind, name, bookings: initialBookings, pla
 
       {/* Composer */}
       <div className="border-t border-fog/70 bg-snow">
-        <div className="mx-auto w-full max-w-3xl px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2 lg:px-6">
+        <div className="mx-auto w-full max-w-3xl xl:max-w-4xl min-[112.5rem]:max-w-5xl px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2 lg:px-6">
           {mic === "off" && !text && !attachments.length && !busy ? (
             <div className="no-scrollbar -mx-3 mb-2 flex gap-2 overflow-x-auto px-3 lg:-mx-6 lg:px-6">
               {chips.map((c) => (

@@ -128,7 +128,7 @@ export function MapCanvas({ points, origin, selected, onSelect, className }: { p
 
   return (
     <div className={cn("relative overflow-hidden rounded-card border border-fog bg-mist", className)}>
-      <div ref={box} className="absolute inset-0" dir="ltr" />
+      <div ref={box} className="absolute inset-0 size-full" dir="ltr" />
       {state === "loading" ? <div className="skeleton absolute inset-0" aria-hidden /> : null}
       {state === "failed" ? <p className="absolute inset-0 flex items-center justify-center px-6 text-center text-sm text-stone">{t.mapDown}</p> : null}
     </div>

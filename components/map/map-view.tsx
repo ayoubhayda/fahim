@@ -115,7 +115,7 @@ export function MapView({ places, city: initialCity, filter: initialFilter }: { 
         <span className="ms-auto hidden items-center text-sm text-stone sm:flex">{f(t.placesCount, { n: list.length })}</span>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start lg:gap-5">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] xl:grid-cols-[minmax(0,27rem)_minmax(0,1fr)] 2xl:grid-cols-[minmax(0,30rem)_minmax(0,1fr)] lg:items-start lg:gap-5">
         <MapCanvas points={points} origin={origin} selected={selected} onSelect={(id) => setSelected(id)} className="h-72 lg:sticky lg:top-6 lg:order-2 lg:h-[calc(100dvh-3rem)]" />
 
         <div className="flex min-w-0 flex-col gap-3 lg:order-1">

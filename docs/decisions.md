@@ -26,7 +26,9 @@ Every choice made without asking, with the reasoning. Newest sections are not ne
 
 **No dark mode.** The identity is already black on white with black hero surfaces; a second theme would double the visual testing for no brief requirement.
 
-**Phone first, desktop second.** Bottom tabs with a raised Fahim button on phones; a side rail and two-column pages on desktop. The chat takes the whole screen on phones, like a native messenger.
+**Phone first, and a real desktop layout, not a stretched phone.** Bottom tabs with a raised Fahim button on phones. On desktop a side rail, and the content uses the width of the screen (up to 1600 px): two columns from 1024 px, three from 1680 px, where the hero sits beside the owner's car and the three calculators stand side by side. Cards are never narrower than they are on a phone, so a third column only appears when it is comfortable; labels and buttons that do not fit on one line stack instead of wrapping inside a pill. The reading order in the page stays the phone order. The chat takes the whole screen on phones, like a native messenger.
+
+**One logo: Fahim's.** The BYD + Auto Nejma lockup was removed from the interface at the client's request (it cluttered the header). The logo is Fahim's mark with his name, in the text colour; on the welcome screen the large mark is the only logo. BYD and Auto Nejma remain named in the text.
 
 **Right-to-left is real, not mirrored by hand.** All spacing uses logical properties, icons that imply direction flip, and Latin fragments (plates, phone numbers, prices) keep their own direction inside Arabic text.
 

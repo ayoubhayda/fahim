@@ -84,7 +84,7 @@ export function CarsView({ models, warrantyText, canTest }: { models: CarModel[]
         <p className="mt-1 text-stone">{t.cmpHint}</p>
       </header>
 
-      <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:gap-4">
+      <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:gap-4 3xl:grid-cols-3">
         {models.map((m) => {
           const on = picked.includes(m.id);
           const expanded = open === m.id;

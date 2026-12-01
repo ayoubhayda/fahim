@@ -6,17 +6,18 @@ import { CarVisual } from "@/components/brand/car-shape";
 import { useI18n } from "@/components/i18n-provider";
 import { Button, ButtonAnchor, ButtonLink } from "@/components/ui/button";
 import { Card, Note } from "@/components/ui/primitives";
+import { cn } from "@/lib/cn";
 import { formatPhone, waDigits } from "@/lib/phone";
 
 export type CarInfo = { name: string | null; shape: string; imageUrl: string | null; plate: string | null; km: number | null; sinceYear: string | null };
 export type SosInfo = { phone: string | null; whatsapp: string | null; confirmed: boolean; waText: string };
 
 /** "My car" with the 24/7 roadside help button. Red is used here and nowhere decorative. */
-export function MyCarCard({ car, sos }: { car: CarInfo | null; sos: SosInfo }) {
+export function MyCarCard({ car, sos, className }: { car: CarInfo | null; sos: SosInfo; className?: string }) {
   const { t, f, n, href } = useI18n();
   const [open, setOpen] = useState(false);
   return (
-    <Card>
+    <Card className={cn("flex flex-col", className)}>
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <p className="text-[0.8125rem] font-medium text-stone">{t.myCar}</p>
@@ -24,7 +25,7 @@ export function MyCarCard({ car, sos }: { car: CarInfo | null; sos: SosInfo }) {
             <>
               <h2 className="mt-0.5 text-2xl font-medium leading-tight">BYD {car.name}</h2>
               <div className="mt-2 flex flex-wrap items-center gap-2">
-                {car.plate ? <bdo dir="ltr" className="rounded-lg border border-ink px-2 py-0.5 font-mono text-sm font-medium tracking-wide">{car.plate}</bdo> : null}
+                {car.plate ? <bdo dir="ltr" className="whitespace-nowrap rounded-lg border border-ink px-2 py-0.5 font-mono text-sm font-medium tracking-wide">{car.plate}</bdo> : null}
                 {car.km !== null ? <span className="text-sm text-stone">{car.sinceYear ? f(t.kmL, { k: n(car.km), y: car.sinceYear }) : `${n(car.km)} ${t.unitKm}`}</span> : null}
               </div>
             </>
@@ -43,10 +44,10 @@ export function MyCarCard({ car, sos }: { car: CarInfo | null; sos: SosInfo }) {
             </>
           )}
         </div>
-        {car?.name ? <CarVisual shape={car.shape} imageUrl={car.imageUrl} name={car.name} className="h-16 w-36 shrink-0 sm:h-20 sm:w-48" /> : null}
+        {car?.name ? <CarVisual shape={car.shape} imageUrl={car.imageUrl} name={car.name} className="h-16 w-36 shrink-0 sm:h-20 sm:w-48 lg:h-16 lg:w-36 xl:h-20 xl:w-48" /> : null}
       </div>
 
-      <div className="mt-5">
+      <div className="mt-auto pt-5">
         <Button variant={open ? "danger" : "outline"} className={open ? "w-full" : "w-full border-signal/40 text-signal hover:border-signal hover:bg-signal-soft"} onClick={() => setOpen((v) => !v)} aria-expanded={open} icon={<LifeBuoy className="size-[1.125rem]" aria-hidden />}>
           {t.sos}
         </Button>

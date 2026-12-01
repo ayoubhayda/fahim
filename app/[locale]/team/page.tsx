@@ -1,6 +1,6 @@
 import { ArrowLeftRight, Headset, Landmark, PhoneCall, Tag, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
-import { BrandLockup } from "@/components/shell/app-shell";
+import { FahimLogo } from "@/components/brand/fahim-logo";
 import { LocaleSwitch } from "@/components/shell/locale-switch";
 import { SignOutButton } from "@/components/shell/sign-out-button";
 import { Badge, Card, EmptyState, Note, Progress } from "@/components/ui/primitives";
@@ -50,8 +50,8 @@ export default async function TeamPage({ params }: PageProps<"/[locale]/team">) 
   return (
     <div className="min-h-dvh">
       <header className="sticky top-0 z-10 border-b border-fog/70 bg-snow/90 backdrop-blur-md">
-        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-3 px-4 lg:px-8">
-          <BrandLockup />
+        <div className="mx-auto flex h-14 max-w-[100rem] items-center justify-between gap-3 px-4 lg:h-16 lg:px-8 xl:px-10 2xl:px-12">
+          <FahimLogo name={t.appName} />
           <div className="flex items-center gap-2">
             <LocaleSwitch />
             <SignOutButton />
@@ -59,7 +59,7 @@ export default async function TeamPage({ params }: PageProps<"/[locale]/team">) 
         </div>
       </header>
 
-      <main id="main" className="mx-auto flex max-w-5xl flex-col gap-6 px-4 pb-16 pt-6 lg:px-8 lg:pt-10">
+      <main id="main" className="mx-auto flex max-w-[100rem] flex-col gap-6 px-4 pb-16 pt-6 lg:px-8 lg:pt-10 xl:px-10 2xl:px-12">
         <div>
           <h1 className="text-[1.75rem] font-normal leading-tight lg:text-4xl">{t.teamT}</h1>
           <p className="mt-1 max-w-2xl text-stone">{t.teamSub}</p>
@@ -75,7 +75,7 @@ export default async function TeamPage({ params }: PageProps<"/[locale]/team">) 
               <EmptyState title={t.noProspects} />
             </Card>
           ) : (
-            <ul className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+            <ul className="grid grid-cols-1 gap-4 lg:grid-cols-2 2xl:grid-cols-3">
               {view.prospects.map((p) => {
                 const s = p.score;
                 const hot = s.tier === "hot";

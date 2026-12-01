@@ -2,7 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FahimFace } from "@/components/brand/fahim-face";
-import { BrandLockup } from "@/components/shell/app-shell";
+import { FahimLogo } from "@/components/brand/fahim-logo";
 import { LocaleSwitch } from "@/components/shell/locale-switch";
 import { getMessages } from "@/lib/i18n";
 import { isLocale, type Locale } from "@/lib/i18n/config";
@@ -31,7 +31,7 @@ export default async function PrivacyPage({ params }: PageProps<"/[locale]/priva
           <Link href={`/${locale}`} aria-label={t.back} className="-ms-2 flex size-10 items-center justify-center rounded-full hover:bg-mist">
             <ArrowLeft className="flip-rtl size-5" aria-hidden />
           </Link>
-          <BrandLockup />
+          <FahimLogo name={t.appName} />
           <LocaleSwitch />
         </div>
       </header>

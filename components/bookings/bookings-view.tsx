@@ -171,7 +171,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
         </Button>
       </header>
 
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] 2xl:grid-cols-[minmax(0,1fr)_minmax(0,32rem)]">
         {/* My bookings */}
         <div ref={listRef} className="flex min-w-0 scroll-mt-20 flex-col gap-3">
           {upcoming.length === 0 ? (
@@ -189,6 +189,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
           ) : (
             <>
               <h2 className="px-1 text-[0.8125rem] font-medium text-stone">{t.upcoming}</h2>
+              <div className="grid grid-cols-1 gap-3 min-[112.5rem]:grid-cols-2">
               {upcoming.map((b) => {
                 const Icon = ICONS[b.type];
                 const c = centreOf(b.placeId);
@@ -211,8 +212,8 @@ export function BookingsView({ bookings, centres, models, availability: initialA
                       </div>
                       {b.source === "fahim" ? <Badge>{t.byFahim}</Badge> : null}
                     </div>
-                    <div className="mt-3 grid grid-cols-[1fr_auto_auto] gap-2">
-                      <ButtonAnchor href={waHref(b)} target="_blank" rel="noopener" size="sm" icon={<MessageCircle className="size-4" aria-hidden />}>
+                    <div className="mt-3 grid grid-cols-[1fr_auto_auto] gap-2 lg:flex lg:flex-wrap lg:whitespace-nowrap">
+                      <ButtonAnchor href={waHref(b)} target="_blank" rel="noopener" size="sm" className="lg:flex-1" icon={<MessageCircle className="size-4" aria-hidden />}>
                         {t.waConfirm}
                       </ButtonAnchor>
                       <Button size="sm" variant="secondary" onClick={() => saveReminder(b)} icon={<CalendarClock className="size-4" aria-hidden />}>
@@ -225,6 +226,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
                   </Card>
                 );
               })}
+              </div>
             </>
           )}
 

@@ -24,7 +24,7 @@ function NumberField({ label, state, step, min = 0, max, suffix }: { label: stri
   return (
     <Field label={label} htmlFor={id}>
       <div className="relative">
-        <Input id={id} type="number" inputMode="decimal" dir="ltr" min={min} max={max} step={step ?? "any"} value={state.raw} onChange={(e) => state.setRaw(e.target.value)} className={suffix ? "pe-12 text-start" : "text-start"} />
+        <Input id={id} type="number" inputMode="decimal" dir="ltr" min={min} max={max} step={step ?? "any"} value={state.raw} onChange={(e) => state.setRaw(e.target.value)} className={suffix ? "pe-12 text-start rtl:pe-4 rtl:ps-12 rtl:text-right" : "text-start rtl:text-right"} />
         {suffix ? <span className="pointer-events-none absolute end-4 top-1/2 -translate-y-1/2 text-sm text-stone">{suffix}</span> : null}
       </div>
     </Field>
@@ -43,7 +43,7 @@ export function SavingsCalculator({ defaults }: { defaults: { kmPerMonth: number
   return (
     <Card id="savings">
       <CardTitle icon={<BatteryCharging className="size-[1.125rem]" aria-hidden />}>{t.chargeT}</CardTitle>
-      <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <div className="mt-5 grid grid-cols-2 items-end gap-3 sm:grid-cols-3">
         <NumberField label={t.cKm} state={km} step={50} />
         <NumberField label={t.cCons} state={cons} step={0.5} />
         <NumberField label={t.cElec} state={elec} step={0.05} />
@@ -114,7 +114,7 @@ export function FinanceCalculator({ models, officialRatePct, defaultDownPct, def
   return (
     <Card id="finance" className="scroll-mt-20">
       <CardTitle icon={<Landmark className="size-[1.125rem]" aria-hidden />}>{t.finT}</CardTitle>
-      <div className="mt-5 grid gap-3 sm:grid-cols-2">
+      <div className="mt-5 grid items-end gap-3 sm:grid-cols-2">
         <Field label={t.fCar} htmlFor={ids.car} className="sm:col-span-2">
           <Select
             id={ids.car}
@@ -176,7 +176,7 @@ export function FinanceCalculator({ models, officialRatePct, defaultDownPct, def
         </dl>
       </div>
 
-      <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
+      <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:flex lg:flex-wrap lg:whitespace-nowrap lg:[&>*]:flex-1 lg:[&>*]:basis-44">
         <Button onClick={send} loading={pending} icon={<Send className="flip-rtl size-4" aria-hidden />}>
           {t.fSend}
         </Button>
@@ -309,7 +309,7 @@ export function TradeInCard({ models }: { models: ModelOption[] }) {
         <input ref={fileRef} type="file" accept="image/*" multiple hidden onChange={(e) => void addFiles(e.target.files)} data-testid="trade-photos" />
       </div>
 
-      <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
+      <div className="mt-5 grid gap-2.5 sm:grid-cols-2 lg:flex lg:flex-wrap lg:whitespace-nowrap lg:[&>*]:flex-1 lg:[&>*]:basis-44">
         <Button onClick={send} loading={pending} disabled={uploading} icon={<Send className="flip-rtl size-4" aria-hidden />}>
           {t.tSend}
         </Button>

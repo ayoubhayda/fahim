@@ -55,6 +55,10 @@ test("map: showrooms and chargers are listed and can be filtered", async ({ page
   await page.goto("/en/map");
   const all = await page.getByTestId("place").count();
   expect(all).toBeGreaterThan(3);
+  // The map itself fills its frame (it once collapsed to nothing beside the list).
+  const canvas = page.locator("canvas.maplibregl-canvas");
+  await expect(canvas).toBeVisible();
+  expect((await canvas.boundingBox())?.height ?? 0).toBeGreaterThan(200);
   await page.goto("/en/map?filter=show");
   await expect(page.getByTestId("place").first()).toBeVisible();
   await expect(page.getByTestId("place").first().locator('a[href*="google.com/maps"], a[href*="maps"]').first()).toBeVisible();
