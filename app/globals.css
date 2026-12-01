@@ -1,26 +1,230 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/*
+ * Fahim design tokens.
+ * Auto Nejma's identity is black and white: ink, paper and four greys carry the whole interface.
+ * The single accent, signal red, is reserved for safety and urgency (roadside help, danger, expired documents).
+ */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Plex Arabic only carries Arabic glyphs, so it goes first; Latin letters and digits fall through to Geist. */
+  --font-sans: var(--font-plex-arabic), var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --color-ink: #0a0a0a;
+  --color-graphite: #27272a;
+  --color-stone: #6b6b74;
+  --color-ash: #a1a1aa;
+  --color-fog: #e4e4e7;
+  --color-mist: #f4f4f5;
+  --color-snow: #fafafa;
+  --color-paper: #ffffff;
+  --color-signal: #d92d20;
+  --color-signal-soft: #fef1f0;
+
+  --radius-card: 1.5rem;
+  --radius-inner: 1rem;
+
+  --shadow-float: 0 10px 30px -12px rgb(10 10 10 / 0.28), 0 2px 6px -2px rgb(10 10 10 / 0.12);
+  --shadow-sheet: 0 -12px 40px -12px rgb(10 10 10 / 0.25);
+
+  --animate-rise: rise 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-fade: fade 0.2s ease-out both;
+  --animate-sheet: sheet 0.34s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-pop: pop 0.24s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-blink: blink 4.6s infinite;
+  --animate-twinkle: twinkle 2.8s ease-in-out infinite;
+  --animate-breathe: breathe 3.2s ease-in-out infinite;
+  --animate-ring: ring 1.8s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  --animate-dot: dot 1.2s ease-in-out infinite;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes sheet {
+    from { transform: translateY(100%); }
+    to { transform: none; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: translateY(6px) scale(0.98); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.12); }
+  }
+  @keyframes twinkle {
+    0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    50% { transform: scale(0.82) rotate(-8deg); opacity: 0.7; }
+  }
+  @keyframes breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.035); }
+  }
+  @keyframes ring {
+    from { transform: scale(0.9); opacity: 0.5; }
+    to { transform: scale(1.55); opacity: 0; }
+  }
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+  @keyframes dot {
+    0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+    40% { opacity: 1; transform: translateY(-2px); }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    background: var(--color-snow);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+  body {
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: none;
+  }
+  /* Arabic script needs more vertical room and no negative tracking. */
+  :lang(ar) body,
+  [dir="rtl"] body {
+    line-height: 1.7;
+  }
+  [dir="ltr"] h1,
+  [dir="ltr"] h2,
+  [dir="ltr"] h3 {
+    letter-spacing: -0.015em;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  button, [role="button"], a, summary, label[for], select {
+    touch-action: manipulation;
+  }
+  button:not(:disabled), [role="button"], summary, select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  .on-ink :focus-visible {
+    outline-color: var(--color-paper);
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  input, select, textarea {
+    font-size: 1rem; /* 16px keeps iOS from zooming on focus */
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer utilities {
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+  .pt-safe { padding-top: env(safe-area-inset-top); }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .num { font-variant-numeric: tabular-nums; }
+  /* Latin snippets (plates, phone numbers, prices) keep their direction inside Arabic text. */
+  .ltr-inline { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+  .skeleton {
+    background: linear-gradient(90deg, var(--color-mist) 25%, var(--color-fog) 37%, var(--color-mist) 63%);
+    background-size: 400% 100%;
+    animation: var(--animate-shimmer);
+    border-radius: 0.75rem;
+  }
+  .flip-rtl:dir(rtl) { transform: scaleX(-1); }
+}
+
+.maplibregl-map { font-family: var(--font-sans); }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+fieldset { min-inline-size: 0; }
+
+/* ── Map pins ── */
+.fahim-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgb(10 10 10 / 0.22);
+  transition:
+    width 0.15s,
+    height 0.15s,
+    box-shadow 0.15s;
+}
+.fahim-pin-showroom {
+  width: 34px;
+  height: 34px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  border: 2px solid var(--color-paper);
+  z-index: 2;
+}
+.fahim-pin-dc {
+  width: 26px;
+  height: 26px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+  z-index: 1;
+}
+.fahim-pin-ac {
+  width: 20px;
+  height: 20px;
+  background: var(--color-paper);
+  color: var(--color-stone);
+  border: 1.5px solid var(--color-ash);
+}
+.fahim-pin.is-selected {
+  width: 42px;
+  height: 42px;
+  z-index: 5;
+  box-shadow:
+    0 0 0 4px rgb(10 10 10 / 0.18),
+    0 4px 14px rgb(10 10 10 / 0.3);
+}
+.maplibregl-ctrl-group {
+  border-radius: 9999px !important;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgb(10 10 10 / 0.12) !important;
+}
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
 }
