@@ -1,0 +1,507 @@
+BYD Seagull 2025 — specification sheet (Chinese-market versions 305KM Vitality, 305KM Liberty, 405KM Flying; source: Dongchedi spec page provided by the user; Moroccan versions/equipment may differ — Auto Nejma confirms). Columns: Vitality | Liberty | Flying.
+ | Seagull 2025 305KM | Seagull 2025 305KM | Seagull 2025 405KM
+ | Vitality Edition | Liberty Edition | Flying Edition
+Basic Information
+Manufacturers | BYD | BYD | BYD
+level | Small cars | Small cars | Small cars
+Type of energy | Electric | Electric | Electric
+Availability | 2024.08 | 2024.08 | 2024.08
+motor | Pure electric 75 hp | Pure electric 75 hp | Pure electric 75 hp
+Pure electric range (km)
+Ministry of Industry and | 305 | 305 | 405
+Information Technology
+Pure electric range (km):
+ | 305 | 305 | 405
+CLTC
+ | Fast charge for 0.5 hours | Fast charge for 0.5 hours
+ | Fast charge for 0.5 hours
+Charging time (hours) | Slow charging for 4.3 | Slow charging for 4.3
+ | Slow charge for 5.6 hours
+ | hours | hours
+Fast Charge (%) | 30-80 | 30-80 | 30-80
+Maximum power (kW) | 55(75Ps) | 55(75Ps) | 55(75Ps)
+Maximum torque(N·m) | 135 | 135 | 135
+ | Single-speed gearbox | Single-speed gearbox for | Single-speed gearbox for
+Gearbox
+ | for electric vehicles | electric vehicles | electric vehicles
+LxWxH(mm) | 3780x1715x1540 | 3780x1715x1540 | 3780x1715x1540
+ | 5-door, 4-seater | 5-door, 4-seater | 5-door, 4-seater
+Body structure
+ | hatchback | hatchback | hatchback
+Maximum speed(km/h) | 130 | 130 | 130
+Official 0-50Km/h
+ | 4.9 | 4.9 | 4.9
+acceleration time (s)
+Official acceleration time
+to 100 km/h (s)
+Power consumption per
+ | 9.9kWh | 9.9kWh | 10.1kWh
+100 km (kWh/100km)
+Fuel consumption of
+electric energy equivalent | 1.12 | 1.12 | 1.14
+(L/100km)
+The warranty period of
+ | 6 years or 150,000 km | 6 years or 150,000 km | 6 years or 150,000 km
+the whole vehicle
+bodywork
+Length (mm) | 3780 | 3780 | 3780
+Width (mm) | 1715 | 1715 | 1715
+Height (mm) | 1540 | 1540 | 1540
+Wheelbase (mm) | 2500 | 2500 | 2500
+Front track(mm) | 1500 | 1500 | 1500
+Rear track(mm) | 1500 | 1500 | 1500
+Minimum ground
+clearance (mm)
+Body structure | Hatchbacks | Hatchbacks | Hatchbacks
+Number of doors | 5 | 5 | 5
+How the doors open | Swing doors | Swing doors | Swing doors
+Number of seats | 4 | 4 | 4
+Curb weight (kg) | 1160 | 1160 | 1240
+Full load weight (kg) | 1460 | 1460 | 1540
+Baggage compartment
+ | 930 | 930 | 930
+volume (L)
+Minimum turning radius | 4.95m | 4.95m | 4.95m
+motor
+Motor description | Pure electric 75 hp | Pure electric 75 hp | Pure electric 75 hp
+ | Permanent | Permanent | Permanent
+Motor type
+ | magnet/synchronous | magnet/synchronous | magnet/synchronous
+Total motor power (kW) | 55 | 55 | 55
+Total motor horsepower
+ | 75 | 75 | 75
+(Ps)
+Total torque of electric
+ | 135 | 135 | 135
+motor(N·m)
+Maximum power of front
+ | 55 | 55 | 55
+motor (kW)
+Maximum torque of front
+ | 135 | 135 | 135
+motor (N·m)
+Number of drive motors | Single motor | Single motor | Single motor
+Motor layout | Front-loaded | Front-loaded | Front-loaded
+Battery/Charging
+ | Lithium iron phosphate | Lithium iron phosphate | Lithium iron phosphate
+Battery type
+ | battery | battery | battery
+Battery-specific
+ | Blade battery | Blade battery | Blade battery
+technology
+Cell brand | Fodi | Fodi | Fodi
+ | The first owner has no | The first owner has no | The first owner has no
+ | limit on the number of | limit on the number of | limit on the number of
+Three-electric system
+ | years/mileage (the liability | years/mileage (the liability | years/mileage (the liability
+warranty
+ | exemption clause is | exemption clause is | exemption clause is
+ | subject to the official one) | subject to the official one) | subject to the official one)
+Battery capacity (kWh) | 30.08 | 30.08 | 38.88
+Battery energy
+density(Wh/kg)
+Battery charge rate
+ | Fast charge for 0.5 hours | Fast charge for 0.5 hours
+ | Fast charge for 0.5 hours
+ | Slow charging for 4.3 | Slow charging for 4.3
+ | Slow charge for 5.6 hours
+Battery charging | hours | hours
+ | ● | Fast charging interface | ● | Fast charging interface | ● | Fast charging interface
+Maximum fast charging
+ | 30 | 30 | 40
+power (kW)
+The location of the fast | Right fender | Right fender | Right fender
+charging interface
+The location of the slow | Right fender | Right fender | Right fender
+charging interface
+Battery temperature
+ | Heat at low | Heat at low | Heat at low
+management system | ● | ● | ●
+ | temperatures | temperatures | temperatures
+ | ● | Liquid cooling
+One-pedal mode
+VTOL mobile power
+ | ● | Standard | ● | Standard | ● | Standard
+station function
+The maximum external
+ | 3.3kW | 3.3kW | 3.3kW
+discharge power of VTOL
+The maximum external
+discharge power of VTOV
+Gearbox
+ | Single-speed gearbox | Single-speed gearbox for | Single-speed gearbox for
+Gearbox description
+ | for electric vehicles | electric vehicles | electric vehicles
+Number of gears | 1 | 1 | 1
+Gearbox type | Fixed gearbox | Fixed gearbox | Fixed gearbox
+Chassis/steering
+Drive mode | Pre-precursor | Pre-precursor | Pre-precursor
+ | MacPherson
+ | MacPherson independent | MacPherson independent
+Front suspension form | independent
+ | suspension | suspension
+ | suspension
+ | Trailing arm torsion
+ | Trailing arm torsion beam | Trailing arm torsion beam
+ | beam type non-
+Rear suspension form | type non-independent | type non-independent
+ | independent
+ | suspension | suspension
+ | suspension
+Steering type | Electric power assist | Electric power assist | Electric power assist
+Body structure | Load-bearing | Load-bearing | Load-bearing
+Wheels/brakes
+Front brake type | Ventilated disc type | Ventilated disc type | Ventilated disc type
+Rear brake type | Solid disc | Solid disc | Solid disc
+Type of parking brake | Electronic parking | Electronic parking | Electronic parking
+Front tire size | 165/65 R15 | 175/55 R16 | 175/55 R16
+Rear tire size and size | 165/65 R15 | 175/55 R16 | 175/55 R16
+Spare tire specifications
+Active safety | ● | Standard | ○ | Optional | not
+ABS anti-lock braking | ● | Standard | ● | Standard | ● | Standard
+Braking force distribution
+ | ● | Standard | ● | Standard | ● | Standard
+(EBD/CBC, etc.)
+Brake assist (EBA/BA, etc.) | ● | Standard | ● | Standard | ● | Standard
+Traction control (TCS/ASR,
+ | ● | Standard | ● | Standard | ● | Standard
+etc.)
+Body stability systems
+ | ● | Standard | ● | Standard | ● | Standard
+(ESP/DSC, etc.)
+Active safety warning
+system
+Active braking
+Parallel Assist
+Lane Keeping Assist
+Lane centering keep
+Drowsy driving tips
+Active DMS fatigue
+detection
+In-vehicle vital signs
+detection
+Road traffic sign
+recognition
+Signal light identification
+Night vision system
+Passive safety | ● | Standard | ○ | Optional | not
+ | ● | Main driver's seat | ● | Main driver's seat | ● | Main driver's seat
+Front airbags
+ | ● | Passenger seat | ● | Passenger seat | ● | Passenger seat
+Side airbags | ● | front row
+side air curtains | ● | Standard | ● | Standard | ● | Standard
+Front knee airbags
+Central airbags
+Seat belt is not fastened | ● | Standard | ● | Standard | ● | Standard
+Tire pressure monitoring
+ | ● | Tire pressure alarm | ● | Tire pressure alarm | ● | Tire pressure alarm
+system
+Child Seat Interface
+ | ● | Standard | ● | Standard | ● | Standard
+(ISOFIX)
+Passive pedestrian
+protection
+Safety tires
+Assist/control configuration | ● | Standard | ○ | Optional | not
+Parking radar | ● | after | ● | after | ● | after
+Reminder of the
+departure of the vehicle
+in front
+Driver assistance images | ● | Reversing video | ● | Reversing video | ● | Reversing video
+Cruise system | ● | Cruise control | ● | Cruise control | ● | Cruise control
+Automatic lane change
+assist
+Automatic ramp exit
+(entry)
+Navigational assistance
+for driving
+Driver assistance level
+Automatic parking into
+place
+Follow the trail and
+reverse
+Memory Parking
+AUTOHOLD | ● | Standard | ● | Standard | ● | Standard
+Hill Assist (HAC) | ● | Standard | ● | Standard | ● | Standard
+Descent (HDC)
+Variable suspension
+adjustment
+Air suspension
+Electromagnetic induction
+suspension
+Variable steering ratio
+system
+Front axle limited slip
+mode
+Rear axle limited slip
+mode
+Center differential locking
+function
+Integral active steering
+ | ● | motion | ● | motion | ● | motion
+ | ● | snowfield | ● | snowfield | ● | snowfield
+Drive mode selection
+ | ● | ECO/Economy | ● | ECO/Economy | ● | ECO/Economy
+ | ● | Standard comfort | ● | Standard comfort | ● | Standard comfort
+Brake energy
+ | ● | Standard | ● | Standard | ● | Standard
+recuperation system
+Low-speed driving
+ | ● | Standard | ● | Standard | ● | Standard
+warning sound
+External configuration | ● | Standard | ○ | Optional | not
+Sunroof type
+Light-sensitive canopy
+Roof racks
+Sporty look package
+Electric spoiler
+Actively closed grille
+Alloy wheels | ● | Standard | ● | Standard
+Frameless design of the
+doors
+Concealed doorknobs
+Drag hook
+Internal configuration | ● | Standard | ○ | Optional | not
+ | ● | plastics
+Steering wheel material
+ | ● | cortex | ● | cortex
+Steering wheel | Up and down + front
+ | ● | Up and down | ● | Up and down | ●
+adjustment | and back
+The steering wheel is
+electrically adjustable
+Steering wheel function | ● | Multi-function control | ● | Multi-function control | ● | Multi-function control
+Gear shift form | ● | Electronic knobs | ● | Electronic knobs | ● | Electronic knobs
+Trip computer screen | ● | colored | ● | colored | ● | colored
+LCD gauge style | ● | Full LCD | ● | Full LCD | ● | Full LCD
+LCD meter size (inches) | ● | 7 | ● | 7 | ● | 7
+Comfort/anti-theft configuration | ● | Standard | ○ | Optional | not
+Motorized suction door
+Electric rear tailgate
+Inductive rear tailgate
+Electric rear tailgate
+position memory
+Central locking in the car | ● | Standard | ● | Standard | ● | Standard
+ | ● | Smart key fob | ● | Smart key fob | ● | Smart key fob
+Type of key fob
+ | Bluetooth key for | Bluetooth key for | Bluetooth key for
+ | ● | ● | ●
+ | mobile phones | mobile phones | mobile phones
+ | ● | NFC/RFID key | ● | NFC/RFID key | ● | NFC/RFID key
+Keyless entry | ● | Main driver's seat | ● | Main driver's seat | ● | Main driver's seat
+Keyless start | ● | Standard | ● | Standard | ● | Standard
+Remote start | ● | Standard | ● | Standard | ● | Standard
+Remotely controlled
+mobile vehicles
+Vehicle summoning
+function
+Head-up display (HUD)
+Built-in dash cam
+Active Noise Cancellation
+Wireless charging of your
+ | ● | Standard | ● | Standard
+phone
+110V/220V/230V power
+socket
+12V power port in the
+baggage compartment
+Seat configuration | ● | Standard | ○ | Optional | not
+Seat material | ● | Imitation leather | ● | Imitation leather | ● | Imitation leather
+Sporty seats | ● | Standard | ● | Standard | ● | Standard
+Separate seats in the
+second row
+The seat is electrically | ● | Main driver's seat | ● | Main driver's seat
+adjustable
+ | ● | Move back and forth | ● | Move back and forth | ● | Move back and forth
+The driver's seat is fully | ● | Backrest angle | ● | Backrest angle | ● | Backrest angle
+adjustable
+ | High and low | High and low
+ | ● | ●
+ | adjustment | adjustment
+The driver's seat is
+partially adjusted
+ | ● | Move back and forth | ● | Move back and forth | ● | Move back and forth
+The passenger seat is
+adjusted as a whole | ● | Backrest angle | ● | Backrest angle | ● | Backrest angle
+The passenger seat is
+partially adjusted
+The second-row seats are
+fully adjustable
+The second-row seats are
+partially adjustable
+Front seat features | ● | heating | ● | heating
+Second-row seat function
+Boss key
+Front/rear armrests | ● | front row | ● | front row | ● | front row
+Rear cup holders
+Heatable/cooled cup
+holders
+Rear seat reclining ratio | ● | Whole row poured | ● | Whole row poured | ● | Whole row poured
+Second row of small
+tables
+Smart connectivity | ● | Standard | ○ | Optional | not
+Center display size
+ | ● | 10.1 | ● | 10.1 | ● | 10.1
+(inches)
+The material of the
+central control screen
+The center control screen
+ | ● | Standard | ● | Standard | ● | Standard
+can be rotated/moved
+Satellite navigation
+ | ● | Standard | ● | Standard | ● | Standard
+system
+AR real-world navigation
+Navigation traffic
+ | ● | Standard | ● | Standard | ● | Standard
+information display
+Roadside assistance
+services
+Bluetooth/car phone | ● | Standard | ● | Standard | ● | Standard
+Mobile phone
+interconnection mapping
+Internet of Vehicles | ● | Standard | ● | Standard | ● | Standard
+4G/5G network | ● | 4G | ● | 4G | ● | 4G
+OTA upgrades | ● | Standard | ● | Standard | ● | Standard
+Facial recognition
+Fingerprint recognition
+Voiceprint recognition
+Emotion recognition
+Speech recognition
+ | ● | Standard | ● | Standard | ● | Standard
+control system
+Voice wake-up free
+ | ● | Standard | ● | Standard | ● | Standard
+function
+Voice wake-up | ● | Main driver | ● | Main driver | ● | Main driver
+recognition function in
+different regions
+Continuous speech
+recognition
+Visible is spoken
+Voice assistant wake
+ | Hello Xiaodi | Hello Xiaodi | Hello Xiaodi
+words
+Gesture control function
+Wi-Fi hotspot | ● | Standard | ● | Standard | ● | Standard
+Audio-visual entertainment | ● | Standard | ○ | Optional | not
+Multi-finger flying
+App Store | ● | Standard | ● | Standard | ● | Standard
+Multimedia interface | ● | USB/Type-C | ● | USB/Type-C | ● | USB/Type-C
+Number of USB/Type-C | ● | 2 in the front row | ● | 2 in the front row | ● | 2 in the front row
+ports
+USB/Type-C maximum | 60W in the front | 60W in the front | 60W in the front
+charging power
+Car TV
+Rear LCD screen
+Simulate sound
+Audio brands
+Number of speakers | ● | 4 | ● | 4 | ● | 4
+Rear multimedia control
+Lighting configuration | ● | Standard | ○ | Optional | not
+Low beam | ● | halogen | ● | LED | ● | LED
+High beams | ● | halogen | ● | LED | ● | LED
+Daytime running lights | ● | Standard | ● | Standard
+Adaptive high and low
+beams
+Automatic headlights | ● | Standard | ● | Standard | ● | Standard
+Turn assist lights
+Front fog lights
+Headlight Steering Servo
+(AFS)
+Headlight height
+ | ● | Standard | ● | Standard | ● | Standard
+adjustment
+Headlight cleaning
+function
+Ambient lighting in the
+car
+Active ambient lighting
+Lighting features
+Light projection
+technology
+The headlights are turned
+ | ● | Standard | ● | Standard | ● | Standard
+off for a delayed time
+Headlight rain and fog
+mode
+Glass/mirrors | ● | Standard | ○ | Optional | not
+ | ● | front row | ● | front row | ● | front row
+Power windows
+ | ● | Back | ● | Back | ● | Back
+One-key window lifting | ● | Main driver's seat | ● | Main driver's seat
+Anti-pinch function on
+ | ● | Standard | ● | Standard
+the windows
+ | ● | Electrically adjustable | ● | Electrically adjustable | ● | Electrically adjustable
+Exterior mirror function
+ | ● | heating | ● | heating | ● | heating
+Interior mirror function
+ | Main driver's seat + | Main driver's seat + | Main driver's seat +
+ | ● | ● | ●
+ | with lighting | with lighting | with lighting
+Make-up mirror in the car
+ | Passenger seat + with | Passenger seat + with | Passenger seat + with
+ | ● | ● | ●
+ | lighting | lighting | lighting
+Rear privacy glass
+Sunshades in the car
+Rain-sensing wipers
+rear wipers
+Multi-layer soundproof
+glass
+Electrically heated front
+windshield
+Heated water nozzles
+Air conditioning/fridge | ● | Standard | ○ | Optional | not
+ | Air conditioning control
+ | ● | Manual | ● | Manual | ● | Manual
+ | mode
+ | Individual air conditioning
+ | in the rear
+ | Rear exhaust air vents
+ | Temperature zoning
+ | control
+ | Car air purifiers
+ | PM2.5 filter device in the
+ | car
+ | Ionizer
+ | In-car fragrance device
+ | AQS Air Quality
+ | Management System
+ | Car refrigerators
+ | Car refrigerator function
+ | Intelligent configuration
+ | In-vehicle intelligent | ● | DiLink | ● | DiLink | ● | DiLink
+ | systems
+ | ● | Digital key | ● | Digital key | ● | Digital key
+ | ● | Vehicle monitoring | ● | Vehicle monitoring | ● | Vehicle monitoring
+ | Mobile App remote
+ | ● | Remote control | ● | Remote control | ● | Remote control
+ | control
+ | ● | Charge management | ● | Charge management | ● | Charge management
+ | ● | Service Appointments | ● | Service Appointments | ● | Service Appointments
+ | Heat pump management
+ | system
+ | Number of exterior
+ | ● | 1 | ● | 1 | ● | 1
+ | cameras
+ | Exterior camera pixel in
+ | the car
+ | Interior camera pixel in
+ | the car
+ | Number of ultrasonic
+ | ● | 3 | ● | 3 | ● | 3
+ | radars
+ | Sub-meter high-precision
+ | positioning system
+ | High-precision maps
+ | Sentinel (clairvoyant)
+ | mode
+ | V2X communication
+ | Optional package | ● | Standard | ○ | Optional | not
+ | Exterior, interior, wheels, | Exterior, interior, wheels, | Exterior, interior, wheels,
+ | Customized options
+ | brakes are available | brakes are available | brakes are available
+*The above parameter configuration information is for reference only, please refer to the actual vehicle for details
+

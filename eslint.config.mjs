@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Copied or archived files that are not ours to lint.
+    "public/vendor/**",
+    "docs/**",
+    "scripts/.*.tmp.mjs",
   ]),
 ]);
 

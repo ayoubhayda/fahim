@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# source archives (kept locally, never committed)
+*.zip
+*.fig
+
+# local test output
+/test-results/
+/playwright-report/
+/.playwright-mcp/
+
+# copied from node_modules by scripts/copy-vendor.mjs
+/public/vendor/
+
+# local debugging helpers
+/scripts/.*.tmp.mjs

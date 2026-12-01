@@ -1,0 +1,10 @@
+{
+  "name": "fahim-byd-maroc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fahim — assistant for BYD Maroc (Auto Nejma). Developed by AMX Tech.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
