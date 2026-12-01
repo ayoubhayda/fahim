@@ -306,7 +306,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
 
             <fieldset className="min-w-0">
               <legend className="text-[0.8125rem] font-medium text-stone">{t.when}</legend>
-              <div className="no-scrollbar -mx-5 mt-1.5 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-6 sm:px-6 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
+              <div className="no-scrollbar -mx-5 mt-1.5 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible min-[90rem]:grid-cols-6 lg:px-0">
                 {avail.days.map((day) => {
                   const full = !(free[day]?.length > 0);
                   const selected = day === date;
