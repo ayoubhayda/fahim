@@ -17,7 +17,7 @@ import { smsDemoMode } from "@/lib/sms";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/welcome">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").wT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").wT };
 }
 
 export default async function WelcomePage({ params }: PageProps<"/[locale]/welcome">) {

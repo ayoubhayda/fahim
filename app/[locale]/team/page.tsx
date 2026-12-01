@@ -19,7 +19,7 @@ import { DEPARTMENT_FR } from "@/lib/services/handoffs";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/team">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").teamT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").teamT };
 }
 
 const LEAD_ICONS: Record<LeadKind, LucideIcon> = { finance: Landmark, trade_in: ArrowLeftRight, price: Tag, callback: PhoneCall };

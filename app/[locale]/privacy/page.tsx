@@ -9,7 +9,7 @@ import { isLocale, type Locale } from "@/lib/i18n/config";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/privacy">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").pvT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").pvT };
 }
 
 /** How personal data is used (law 09-08), readable before signing in. */

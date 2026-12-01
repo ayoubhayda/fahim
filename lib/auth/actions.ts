@@ -84,7 +84,7 @@ export async function verifyOtp(input: { phone: string; code: string; locale: st
     return { ok: false, error: "failed" };
   }
   if (!userId) return { ok: false, error: "failed" };
-  const locale: Locale = isLocale(input.locale) ? input.locale : "da";
+  const locale: Locale = isLocale(input.locale) ? input.locale : "en";
   await ensureProfile(userId, locale);
   const [p] = await getDb().select({ kind: profiles.kind, role: profiles.role }).from(profiles).where(eq(profiles.userId, userId)).limit(1);
   return { ok: true, next: p?.role === "staff" ? "team" : p?.kind ? "home" : "setup" };
@@ -95,7 +95,7 @@ const DEMO_IDS = { owner: "demo-sanaa", guest: "demo-youssef", staff: "demo-sana
 
 /** One-tap demo accounts. Disabled by default as soon as a real SMS provider is configured. */
 export async function signInDemo(which: "owner" | "guest" | "staff", locale: string): Promise<{ ok: false; error: "disabled" | "rate_limited" | "missing" }> {
-  const loc: Locale = isLocale(locale) ? locale : "da";
+  const loc: Locale = isLocale(locale) ? locale : "en";
   if (!env.demoAccountsEnabled || !(which in DEMO_IDS)) return { ok: false, error: "disabled" };
   const gate = await guard("auth", null);
   if (!gate.ok) return { ok: false, error: "rate_limited" };
@@ -107,7 +107,7 @@ export async function signInDemo(which: "owner" | "guest" | "staff", locale: str
 }
 
 export async function signOut(locale: string): Promise<void> {
-  const loc: Locale = isLocale(locale) ? locale : "da";
+  const loc: Locale = isLocale(locale) ? locale : "en";
   try {
     await getAuth().api.signOut({ headers: await headers() });
   } catch {

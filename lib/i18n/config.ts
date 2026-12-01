@@ -1,8 +1,8 @@
 export const locales = ["da", "ar", "fr", "en"] as const;
 export type Locale = (typeof locales)[number];
 
-/** Moroccan Darija is the default language, as in the reference. */
-export const defaultLocale: Locale = "da";
+/** English is the default language, at the client's request. A visitor's own choice is remembered and wins. */
+export const defaultLocale: Locale = "en";
 
 export const LOCALE_COOKIE = "fahim_locale";
 

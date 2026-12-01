@@ -3,7 +3,7 @@ import { defaultLocale, isLocale, LOCALE_COOKIE } from "@/lib/i18n/config";
 
 /**
  * Every page lives under a language prefix (/da, /ar, /fr, /en).
- * A URL without one is sent to the visitor's last language, or to Darija, the default.
+ * A URL without one is sent to the visitor's last language, or to English, the default.
  */
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;

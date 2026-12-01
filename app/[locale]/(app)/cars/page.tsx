@@ -9,7 +9,7 @@ import { isLocale, localeMeta, type Locale } from "@/lib/i18n/config";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/cars">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").carsT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").carsT };
 }
 
 export default async function CarsPage({ params }: PageProps<"/[locale]/cars">) {

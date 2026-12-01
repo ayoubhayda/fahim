@@ -19,7 +19,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
-  const t = getMessages(isLocale(locale) ? locale : "da");
+  const t = getMessages(isLocale(locale) ? locale : "en");
   return {
     metadataBase: new URL(appBaseUrl()),
     title: { default: `${t.appName} · BYD Maroc`, template: `%s · ${t.appName}` },

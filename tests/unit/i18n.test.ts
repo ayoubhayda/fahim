@@ -6,9 +6,9 @@ const dict = (l: (typeof locales)[number]) => getMessages(l) as unknown as Recor
 const placeholders = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
 
 describe("languages", () => {
-  it("offers Darija, Arabic, French and English, Darija first", () => {
+  it("offers Darija, Arabic, French and English, and opens in English", () => {
     expect([...locales]).toEqual(["da", "ar", "fr", "en"]);
-    expect(defaultLocale).toBe("da");
+    expect(defaultLocale).toBe("en");
   });
 
   it("lays Arabic and Darija out right-to-left, French and English left-to-right", () => {

@@ -9,7 +9,7 @@ import { consentHistory } from "@/lib/services/consents";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/profile">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").profileT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").profileT };
 }
 
 export default async function ProfilePage({ params }: PageProps<"/[locale]/profile">) {

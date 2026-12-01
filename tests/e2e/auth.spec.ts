@@ -2,10 +2,10 @@ import { expect, test } from "@playwright/test";
 import { deleteAccount, interactive, signInDemo, signUp, testPhone } from "./helpers";
 
 test.describe("sign-in", () => {
-  test("opens in Darija, right to left, and sends signed-out visitors to the welcome screen", async ({ page }) => {
+  test("opens in English, left to right, and sends signed-out visitors to the welcome screen", async ({ page }) => {
     await page.goto("/");
-    await expect(page).toHaveURL(/\/da\/welcome$/);
-    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+    await expect(page).toHaveURL(/\/en\/welcome$/);
+    await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
     await page.goto("/da/bookings");
     await expect(page).toHaveURL(/\/da\/welcome/);
   });

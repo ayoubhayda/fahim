@@ -50,7 +50,7 @@ export async function completeSignup(input: unknown): Promise<Fail<"need_consent
   const parsed = signupSchema.safeParse(input);
   if (!parsed.success) return { ok: false, error: "invalid" };
   const data = parsed.data;
-  const locale: Locale = isLocale(data.locale) ? data.locale : "da";
+  const locale: Locale = isLocale(data.locale) ? data.locale : "en";
   const settings = await loadSettings();
   if (data.kind === "guest" && settings.consent.guestMarketingRequired && !data.offers) return { ok: false, error: "need_offers" };
 
@@ -130,5 +130,5 @@ export async function deleteMyAccount(locale: string): Promise<Fail<"demo">> {
     // The session disappears with the account anyway.
   }
   await deleteAccount(a.viewer.userId);
-  redirect(`/${isLocale(locale) ? locale : "da"}/welcome`);
+  redirect(`/${isLocale(locale) ? locale : "en"}/welcome`);
 }

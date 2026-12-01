@@ -14,7 +14,7 @@ import { bookingTypesFor, getAvailability, listBookings } from "@/lib/services/b
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/bookings">): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(isLocale(locale) ? locale : "da").bookT };
+  return { title: getMessages(isLocale(locale) ? locale : "en").bookT };
 }
 
 export default async function BookingsPage({ params, searchParams }: PageProps<"/[locale]/bookings">) {

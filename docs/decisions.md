@@ -40,7 +40,7 @@ Every choice made without asking, with the reasoning. Newest sections are not ne
 
 ## Languages
 
-**Darija is the default** (the root URL redirects to `/da`), then Arabic, French, English. Darija is written in Arabic script with the French loanwords Moroccans actually use (rendez-vous, kilométrage), and was written as Darija, not translated from Arabic.
+**English is the default** (the root URL redirects to `/en`), at the client's request after the first review; the brief had Darija. Darija, Arabic and French are one tap away, and a visitor's choice is remembered for the next visit and saved on their profile. Darija is written in Arabic script with the French loanwords Moroccans actually use (rendez-vous, kilométrage), and was written as Darija, not translated from Arabic.
 
 **The prototype's wording is kept where it was good** (its message files were imported), and new strings were written per language.
 
