@@ -45,7 +45,7 @@ export function Hero({ name, kind, className }: { name: string | null; kind: "ow
             <span className="truncate text-xs font-normal text-stone">{t.talkSub}</span>
           </span>
         </Link>
-        <div className="grid grid-cols-2 gap-2.5 xl:grid-cols-[auto_minmax(0,1fr)] xl:whitespace-nowrap">
+        <div className="grid grid-cols-2 gap-2.5">
           <Link href={href("/fahim")} className={buttonClass("inverse-ghost", "md")}>
             <Keyboard className="size-[1.125rem]" aria-hidden />
             {t.typeIt}

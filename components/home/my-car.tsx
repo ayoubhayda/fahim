@@ -44,7 +44,7 @@ export function MyCarCard({ car, sos, className }: { car: CarInfo | null; sos: S
             </>
           )}
         </div>
-        {car?.name ? <CarVisual shape={car.shape} imageUrl={car.imageUrl} name={car.name} className="h-16 w-36 shrink-0 sm:h-20 sm:w-48 lg:h-16 lg:w-36 xl:h-20 xl:w-48" /> : null}
+        {car?.name ? <CarVisual shape={car.shape} imageUrl={car.imageUrl} name={car.name} className="w-36 shrink-0 sm:w-48 lg:w-40 xl:w-52" sizes="208px" priority /> : null}
       </div>
 
       <div className="mt-auto pt-5">

@@ -84,47 +84,52 @@ export function CarsView({ models, warrantyText, canTest }: { models: CarModel[]
         <p className="mt-1 text-stone">{t.cmpHint}</p>
       </header>
 
-      <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:gap-4 3xl:grid-cols-3">
-        {models.map((m) => {
+      <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:gap-4 min-[90rem]:grid-cols-3 min-[112.5rem]:grid-cols-4">
+        {models.map((m, i) => {
           const on = picked.includes(m.id);
           const expanded = open === m.id;
           const facts = rows.slice(3).map((r) => [r.label, r.value(m)] as const).filter(([, v]) => v);
           return (
             <li key={m.id} id={m.id} className="scroll-mt-20">
-              <Card as="article" className={cn("flex h-full flex-col !p-4 transition-colors sm:!p-5", on && "border-ink")}>
-                <div className="flex items-start gap-3">
-                  <div className="min-w-0 flex-1">
-                    <Badge tone={m.powertrain === "EV" ? "ink" : "outline"}>{t.pt[m.powertrain]}</Badge>
-                    <h2 className="mt-2 text-xl font-medium leading-tight">BYD {m.name}</h2>
-                    <p className="text-sm text-stone">{pick(m.bodyClass, locale)}</p>
-                  </div>
-                  <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="h-14 w-32 shrink-0 sm:h-16 sm:w-40" />
+              <Card as="article" className={cn("flex h-full flex-col !p-2 transition-colors", on && "border-ink")}>
+                <div className="car-stage relative rounded-[1.375rem] px-6 pb-2 pt-9 sm:px-8">
+                  <Badge tone={m.powertrain === "EV" ? "ink" : "outline"} className={cn("absolute start-3 top-3", m.powertrain !== "EV" && "bg-paper")}>
+                    {t.pt[m.powertrain]}
+                  </Badge>
+                  <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="mx-auto w-full max-w-[26rem]" priority={i < 2} />
                 </div>
-                <p className="mt-3">
-                  <span className="text-sm text-stone">{t.from} </span>
-                  <span className="num text-xl font-medium">{price(m.priceFromMad)}</span>
-                </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-graphite">{pick(m.highlight, locale)}</p>
+                <div className="flex flex-1 flex-col px-2.5 pb-2 pt-3.5 sm:px-3.5 sm:pb-3">
+                <div className="flex items-end justify-between gap-3">
+                  <div className="min-w-0">
+                    <h2 className="text-xl font-medium leading-tight">BYD {m.name}</h2>
+                    <p className="mt-0.5 text-sm text-stone">{pick(m.bodyClass, locale)}</p>
+                  </div>
+                  <p className="shrink-0 text-end leading-tight">
+                    <span className="block text-xs text-stone">{t.from}</span>
+                    <span className="num block whitespace-nowrap text-lg font-medium">{price(m.priceFromMad)}</span>
+                  </p>
+                </div>
+                <p className="mt-2.5 text-sm leading-relaxed text-graphite">{pick(m.highlight, locale)}</p>
 
-                <div className="mt-auto grid grid-cols-3 gap-2 pt-4">
+                <div className="mt-auto flex gap-2 pt-4 [&>*]:flex-auto">
                   <button type="button" onClick={() => toggle(m.id)} aria-pressed={on} className={buttonClass(on ? "primary" : "secondary", "sm", "px-2")}>
                     {on ? <Check className="size-4" aria-hidden /> : <Plus className="size-4" aria-hidden />}
-                    <span className="truncate">{on ? t.cmpOn : t.cmpAdd}</span>
+                    {on ? t.cmpOn.replace(/^✓\s*/, "") : t.cmpAdd}
                   </button>
                   {canTest ? (
                     <Link href={href(`/bookings?type=test&model=${m.id}`)} className={buttonClass("secondary", "sm", "px-2")}>
                       <KeyRound className="size-4" aria-hidden />
-                      <span className="truncate">{t.test}</span>
+                      {t.test}
                     </Link>
                   ) : (
                     <Link href={href(`/bookings?type=visit`)} className={buttonClass("secondary", "sm", "px-2")}>
                       <KeyRound className="size-4" aria-hidden />
-                      <span className="truncate">{t.types.visit}</span>
+                      {t.typesShort.visit}
                     </Link>
                   )}
                   <Link href={href(`/?fin=${m.id}#finance`)} className={buttonClass("secondary", "sm", "px-2")}>
                     <Tag className="size-4" aria-hidden />
-                    <span className="truncate">{t.deal}</span>
+                    {t.deal}
                   </Link>
                 </div>
 
@@ -170,6 +175,7 @@ export function CarsView({ models, warrantyText, canTest }: { models: CarModel[]
                     <Note className="mt-2">{t.specNote}</Note>
                   </div>
                 )}
+                </div>
               </Card>
             </li>
           );
@@ -194,7 +200,7 @@ export function CarsView({ models, warrantyText, canTest }: { models: CarModel[]
                     <th className="w-[30%]" />
                     {[a, b].map((m) => (
                       <th key={m.id} scope="col" className="w-[35%] px-2 pb-3 text-start align-bottom font-medium">
-                        <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="h-9 w-24" />
+                        <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="w-28 sm:w-40" sizes="160px" />
                         <span className="mt-1 block text-base leading-tight">{m.name}</span>
                       </th>
                     ))}

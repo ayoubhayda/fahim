@@ -1,8 +1,10 @@
 import { ArrowLeftRight, Headset, Landmark, PhoneCall, Tag, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
+import { FahimFace } from "@/components/brand/fahim-face";
 import { FahimLogo } from "@/components/brand/fahim-logo";
 import { LocaleSwitch } from "@/components/shell/locale-switch";
 import { SignOutButton } from "@/components/shell/sign-out-button";
+import { ButtonLink } from "@/components/ui/button";
 import { Badge, Card, EmptyState, Note, Progress } from "@/components/ui/primitives";
 import { requireStaff } from "@/lib/auth/session";
 import { getModels } from "@/lib/data/catalog";
@@ -60,11 +62,46 @@ export default async function TeamPage({ params }: PageProps<"/[locale]/team">) 
       </header>
 
       <main id="main" className="mx-auto flex max-w-[100rem] flex-col gap-6 px-4 pb-16 pt-6 lg:px-8 lg:pt-10 xl:px-10 2xl:px-12">
-        <div>
-          <h1 className="text-[1.75rem] font-normal leading-tight lg:text-4xl">{t.teamT}</h1>
-          <p className="mt-1 max-w-2xl text-stone">{t.teamSub}</p>
-          {viewer.isDemo ? <Note className="mt-2">{t.teamDemo}</Note> : null}
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            {viewer.name ? (
+              <div className="mb-5 flex items-center gap-3.5">
+                <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-ink text-lg font-medium text-paper" aria-hidden>
+                  {viewer.name.trim().charAt(0)}
+                </span>
+                <div className="min-w-0">
+                  <p className="text-lg font-medium leading-tight">{fmt(t.hi, { n: viewer.name })}</p>
+                  {viewer.title ? <p className="text-sm leading-snug text-stone">{viewer.title}</p> : null}
+                </div>
+              </div>
+            ) : null}
+            <h1 className="text-[1.75rem] font-normal leading-tight lg:text-4xl">{t.teamT}</h1>
+            <p className="mt-1 max-w-2xl text-stone">{t.teamSub}</p>
+            {viewer.isDemo ? <Note className="mt-2">{t.teamDemo}</Note> : null}
+          </div>
+          {viewer.kind ? (
+            <ButtonLink href={`/${locale}`} variant="primary" className="self-start lg:self-auto" icon={<FahimFace className="size-5" mood="still" />}>
+              {t.teamApp}
+            </ButtonLink>
+          ) : null}
         </div>
+
+        {/* The day at a glance */}
+        <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+          {(
+            [
+              [t.prospects, view.prospects.length, false],
+              [tierLabel.hot, view.prospects.filter((p) => p.score.tier === "hot").length, true],
+              [t.requestsT, view.leads.length, false],
+              [t.transfersT, view.handoffs.length, false],
+            ] as const
+          ).map(([label, value, accent]) => (
+            <div key={label} className="rounded-card border border-fog bg-paper p-4 lg:p-5">
+              <dt className="text-sm text-stone">{label}</dt>
+              <dd className={`num mt-1 text-4xl font-normal leading-none lg:text-5xl ${accent && value > 0 ? "text-signal" : ""}`}>{n(value)}</dd>
+            </div>
+          ))}
+        </dl>
 
         <section aria-labelledby="prospects">
           <h2 id="prospects" className="mb-3 flex items-center gap-2 text-lg font-medium">

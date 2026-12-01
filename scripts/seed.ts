@@ -53,8 +53,9 @@ async function seedCatalogue() {
       sourceUrl: m.sourceUrl,
       verifiedAt: m.verifiedAt,
     };
-    // imageUrl is left alone on update so photos added later survive a re-seed.
-    await db.insert(s.carModels).values(row).onConflictDoUpdate({ target: s.carModels.id, set: row });
+    // The catalogue's own photo is applied; a model without one keeps whatever photo was set in the database.
+    const photo = m.imageUrl ? { imageUrl: m.imageUrl } : {};
+    await db.insert(s.carModels).values({ ...row, ...photo }).onConflictDoUpdate({ target: s.carModels.id, set: { ...row, ...photo } });
   }
   await db.update(s.carModels).set({ active: false }).where(notInArray(s.carModels.id, models.map((m) => m.id)));
 
@@ -137,13 +138,15 @@ type Person = {
   joinedDaysAgo: number;
   consents: s.ConsentType[];
   locale?: Locale;
+  title?: string;
+  about?: string;
 };
 
 async function addPerson(p: Person) {
   const db = getDb();
   const created = daysAgo(p.joinedDaysAgo);
   await db.insert(s.user).values({ id: p.id, name: p.name, email: `${p.phone.replace(/\D/g, "")}@phone.fahim.invalid`, phoneNumber: p.phone, phoneNumberVerified: true, createdAt: created, updatedAt: created });
-  await db.insert(s.profiles).values({ userId: p.id, role: p.role ?? "customer", kind: p.kind, name: p.name, city: p.city, locale: p.locale ?? "da", isDemo: true, createdAt: created, updatedAt: created });
+  await db.insert(s.profiles).values({ userId: p.id, role: p.role ?? "customer", kind: p.kind, name: p.name, city: p.city, locale: p.locale ?? "da", title: p.title ?? null, about: p.about ?? null, isDemo: true, createdAt: created, updatedAt: created });
   const locale = p.locale ?? "da";
   const m = getMessages(locale);
   const wording: Record<s.ConsentType, string> = { data_processing: m.consent, marketing: m.offersOpt, whatsapp: m.waOpt };
@@ -234,8 +237,27 @@ async function seedDemo() {
     { role: "assistant", text: "مزيان، بهاد الميزانية Atto 2 DM-i داخلة مرتاحة. تقدر تجرب الحاسبة ديال التمويل ف الصفحة الرئيسية باش تشوف الشهرية، وإلا بغيتي نحجز ليك تجربة قيادة باش تحكم بيديك ماشي غير بعينيك." },
   ]);
 
-  /* ── Sales team demo view ── */
-  await addPerson({ id: DEMO.staff.id, phone: DEMO.staff.phone, name: "Équipe commerciale (démo)", city: "casa", kind: null, role: "staff", joinedDaysAgo: 30, consents: ["data_processing"], locale: "fr" });
+  /* ── The brand director's own demo account: the sales view, and the owner's app with a car to try everything ──
+     Who she is comes from the press (docs/sources.md): nothing private. The car and its history are fictional, like every demo account's. */
+  await addPerson({
+    id: DEMO.staff.id,
+    phone: DEMO.staff.phone,
+    name: "Sanaâ Zagouri",
+    city: "casa",
+    kind: "owner",
+    role: "staff",
+    joinedDaysAgo: 365,
+    consents: ["data_processing"],
+    locale: "fr",
+    title: "Directrice de la marque BYD Maroc · Auto Nejma",
+    about:
+      "Sanaâ Zagouri has led the BYD brand in Morocco at Auto Nejma, BYD's exclusive importer and distributor, since 1 December 2025. She is an engineer, a graduate of the École Mohammadia d'Ingénieurs. She joined the Auto Hall group in 2008 (spare parts manager, head of after-sales, then sales and marketing director for Ford Morocco) and from April 2021 led the launch of Autocaz, Auto Hall's used-car label, which she built on a digital customer journey, including its virtual assistant Loccazia. Her mission at BYD Morocco: strengthen the distribution network, accelerate sales, and bring the group's other brands, Denza and Fangchengbao, to Morocco. She is discovering Fahim through this demo account: its car, bookings and prospects are demo data.",
+  });
+  const [directorCar] = await db
+    .insert(s.vehicles)
+    .values({ userId: DEMO.staff.id, modelId: "sealion-7", plate: "2025-أ-1", km: 12_400, purchaseDate: addDays(today, -365), lastServiceKm: 0, insuranceEnd: addDays(today, 45), techInspectionEnd: addDays(today, 730), vignetteEnd: addDays(today, 60) })
+    .returning({ id: s.vehicles.id });
+  await db.insert(s.serviceHistory).values([{ vehicleId: directorCar.id, date: addDays(today, -350), km: 150, city: "casa", label: { ar: "تسليم السيارة وشرح التشغيل", fr: "Livraison et prise en main", en: "Delivery and handover" } }]);
 
   /* ── Other fictional customers: they fill the calendar and the sales team's list ── */
   const others: Array<Person & { events?: Array<[number, s.SalesEventType, string | null]>; qual?: Partial<typeof s.leadQualifications.$inferInsert> }> = [
@@ -309,7 +331,7 @@ async function seedDemo() {
   await db.delete(s.calendarBlocks);
   await db.insert(s.calendarBlocks).values({ placeId: "casablanca-lissasfa", date: days[0], time: null, reason: "Inventaire atelier (exemple)" });
 
-  console.log(`demo: Salma (owner), Youssef (guest), sales-team view, ${others.length} other fictional customers, ${busy.length + 2} bookings`);
+  console.log(`demo: Salma (owner), Youssef (guest), Sanaâ Zagouri (brand director: sales view and owner app), ${others.length} other fictional customers, ${busy.length + 2} bookings`);
 }
 
 /** Accounts left behind by interrupted test runs. The automated tests only ever use 06 99 0x xx xx. */

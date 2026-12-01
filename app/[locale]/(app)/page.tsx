@@ -6,7 +6,7 @@ import { QuickActions } from "@/components/home/quick-actions";
 import { RangeList } from "@/components/home/range-list";
 import { HandoffProvider } from "@/components/handoff/handoff-sheet";
 import { Note } from "@/components/ui/primitives";
-import { requireViewer } from "@/lib/auth/session";
+import { firstName, requireViewer } from "@/lib/auth/session";
 import { getModels } from "@/lib/data/catalog";
 import { listServiceHistory } from "@/lib/data/owner";
 import { getSettings } from "@/lib/data/settings";
@@ -40,7 +40,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       <HandoffProvider kind="guest">
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:grid-rows-[auto_auto_auto_1fr] lg:items-start lg:gap-5 3xl:grid-cols-3 3xl:grid-rows-none">
           {/* Phone order follows the reference: range, finance, trade-in. Wider screens set them side by side. */}
-          <Hero name={viewer.name} kind="guest" className="lg:col-span-2 3xl:self-stretch" />
+          <Hero name={firstName(viewer.name)} kind="guest" className="lg:col-span-2 3xl:self-stretch" />
           <QuickActions kind="guest" t={t} base={base} className="lg:col-span-2 3xl:col-span-1 3xl:h-full 3xl:auto-rows-fr 3xl:grid-cols-2" />
           <div className="min-w-0">
             <RangeList models={models} t={t} locale={locale} base={base} />
@@ -70,7 +70,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   return (
     <HandoffProvider kind="owner">
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5 3xl:grid-cols-3 3xl:grid-rows-[auto_auto_auto_1fr]">
-        <Hero name={viewer.name} kind="owner" className="lg:col-span-2 3xl:col-start-1 3xl:row-start-1 3xl:self-stretch" />
+        <Hero name={firstName(viewer.name)} kind="owner" className="lg:col-span-2 3xl:col-start-1 3xl:row-start-1 3xl:self-stretch" />
         {/* Two stacks up to xl; from 3xl their cards are placed one by one on three columns. */}
         <div className={`${stack} 3xl:contents`}>
           <div className={`${stack} 3xl:contents`}>

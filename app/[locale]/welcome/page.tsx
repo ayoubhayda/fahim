@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
+import { CarVisual } from "@/components/brand/car-shape";
 import { FahimFace, Sparkle } from "@/components/brand/fahim-face";
 import { LocaleSwitch } from "@/components/shell/locale-switch";
 import { Skeleton } from "@/components/ui/primitives";
@@ -39,10 +40,14 @@ export default async function WelcomePage({ params }: PageProps<"/[locale]/welco
             <p className="mt-2 text-lg text-paper/70 lg:text-xl 2xl:mt-3 2xl:text-2xl">{t.wS}</p>
           </div>
         </div>
-        <p className="mt-6 hidden items-center gap-2 text-sm text-paper/50 lg:flex">
-          <Sparkle className="size-3" />
-          {t.fQuote}
-        </p>
+        <div className="mt-6 hidden items-end justify-between gap-8 lg:flex">
+          <p className="flex max-w-[15rem] items-start gap-2 pb-3 text-sm leading-relaxed text-paper/50 xl:max-w-xs">
+            <Sparkle className="mt-1 size-3 shrink-0" />
+            {t.fQuote}
+          </p>
+          {/* A brand picture, not catalogue data: the page shell stays static. */}
+          <CarVisual shape="coupe" imageUrl="/cars/sealion-7.webp" name="Sealion 7" className="-me-4 hidden w-[58%] max-w-[46rem] shrink-0 xl:block 2xl:-me-6" sizes="(min-width: 1280px) 45vw, 1px" />
+        </div>
         <Sparkle className="pointer-events-none absolute -end-6 top-24 size-28 text-paper/[0.06] lg:end-10 lg:top-40 lg:size-56 2xl:end-16 2xl:size-72" />
       </div>
 

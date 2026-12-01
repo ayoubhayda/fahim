@@ -41,7 +41,7 @@ Open http://localhost:3000. The welcome screen has three one-tap demo accounts:
 | --- | --- |
 | **Salma** (owner, BYD Seagull) | Owner home: car, service due soon, documents to renew, warranty, service history, an upcoming service booking, a past conversation |
 | **Youssef** (guest, Casablanca) | Guest home: range, finance, trade-in, with a browsing history that gives him a "warm" score on the sales view |
-| **Sales team view** | `/team`: prospects with their score, tier, reasons and next action, requests with photos, transfers. Demo data only |
+| **Sales team view** | `/team`: prospects with their score, tier, reasons and next action, requests with photos, transfers, and the day's figures. The demo button opens it as the brand director's own demo account (demo data only) |
 
 To try sign-up as a new person, type any Moroccan mobile number. There is no SMS provider yet, so the code is shown on screen in a box labelled "Demo mode".
 
@@ -85,8 +85,8 @@ pnpm staff remove 0612345678
 ## Testing
 
 ```bash
-pnpm test         # 170 unit and database tests (in-memory Postgres, no network)
-pnpm test:e2e     # 49 browser tests: phone, desktop and wide desktop (starts the app if it is not running)
+pnpm test         # 172 unit and database tests (in-memory Postgres, no network)
+pnpm test:e2e     # 64 browser tests: phone, desktop and wide desktop (starts the app if it is not running)
 pnpm test:talk    # real conversations with Fahim, through the app (uses the AI and voice keys)
 pnpm typecheck && pnpm lint
 ```
@@ -144,7 +144,7 @@ Each item needs a key or a setting, never a code change.
 | **Workshop calendar** | Indicative slots (Monday to Saturday, eight slots a day), flagged as indicative on the booking screen. Double booking is already impossible | `pnpm settings set calendar '{…}'` for real opening slots. Connecting a live workshop system is the one item that would need development |
 | **Financing rate** | Not invented: the simulator asks for a rate and Fahim refuses to quote one | `pnpm settings set finance '{"annualRatePct":…,"defaultDownPct":20,"defaultMonths":60}'` |
 | **Service interval** | 15,000 km (Auto Nejma announcement, press) | `pnpm settings set service '{"intervalKm":…,"intervalMonths":12}'` |
-| **Official car photos** | Silhouettes by body shape | Put an image URL in `imageUrl` for each model in `data/models.json`, then `pnpm seed` |
+| **Car photos** | Official BYD pictures, cut out, in `public/cars` (sources in `docs/sources.md`). Auto Nejma should confirm or replace them | Drop a transparent 2:1 WebP in `public/cars`, set `imageUrl` for the model in `data/models.json`, then `pnpm seed` |
 | **Sales team accounts** | A demo view with demo prospects | `pnpm staff add <phone> "Name"` once SMS is connected |
 | **Guest marketing consent** | Required at sign-up, as in the prototype | After legal review: `pnpm settings set consent '{"policyVersion":"2026-12","guestMarketingRequired":false}'` |
 | **WhatsApp** | Works through `wa.me` links, as in the prototype | Nothing to add |

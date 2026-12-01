@@ -173,7 +173,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start lg:gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] 2xl:grid-cols-[minmax(0,1fr)_minmax(0,32rem)]">
         {/* My bookings */}
-        <div ref={listRef} className="flex min-w-0 scroll-mt-20 flex-col gap-3">
+        <div ref={listRef} className="flex min-w-0 scroll-mt-20 flex-col gap-3 lg:order-2">
           {upcoming.length === 0 ? (
             <Card>
               <EmptyState
@@ -181,7 +181,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
                 title={t.noBook}
                 action={
                   <ButtonLink href={href("/fahim")} variant="secondary" size="sm" icon={<FahimFace className="size-4" mood="still" />}>
-                    {t.typeIt}
+                    {t.appName}
                   </ButtonLink>
                 }
               />
@@ -189,7 +189,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
           ) : (
             <>
               <h2 className="px-1 text-[0.8125rem] font-medium text-stone">{t.upcoming}</h2>
-              <div className="grid grid-cols-1 gap-3 min-[112.5rem]:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3">
               {upcoming.map((b) => {
                 const Icon = ICONS[b.type];
                 const c = centreOf(b.placeId);
@@ -247,7 +247,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
         </div>
 
         {/* New booking */}
-        <div ref={formRef} id="new" className="min-w-0 scroll-mt-20">
+        <div ref={formRef} id="new" className="min-w-0 scroll-mt-20 lg:order-1">
         <Card>
           <CardTitle icon={<CalendarPlus className="size-[1.125rem]" aria-hidden />}>{t.newBook}</CardTitle>
 
@@ -264,7 +264,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
                 }}
                 className={cn("h-10 truncate rounded-full px-2 text-sm font-medium transition-colors", type === k ? "bg-ink text-paper" : "text-graphite hover:text-ink")}
               >
-                {t.types[k]}
+                {t.typesShort[k]}
               </button>
             ))}
           </div>
@@ -306,7 +306,7 @@ export function BookingsView({ bookings, centres, models, availability: initialA
 
             <fieldset className="min-w-0">
               <legend className="text-[0.8125rem] font-medium text-stone">{t.when}</legend>
-              <div className="no-scrollbar -mx-5 mt-1.5 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-6 sm:px-6">
+              <div className="no-scrollbar -mx-5 mt-1.5 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-6 sm:px-6 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
                 {avail.days.map((day) => {
                   const full = !(free[day]?.length > 0);
                   const selected = day === date;

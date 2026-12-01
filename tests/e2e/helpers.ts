@@ -7,7 +7,7 @@ export function testPhone(): string {
   return `06990${String(Math.floor(Math.random() * 100000)).padStart(5, "0")}`;
 }
 
-const DEMO = { owner: /Salma|سلمى/, guest: /Youssef|يوسف/, staff: /Auto Nejma|أوتو نجمة/ } as const;
+const DEMO = { owner: /Salma|سلمى/, guest: /Youssef|يوسف/, staff: /Zagouri/ } as const;
 
 /** One-tap demo account from the welcome screen. */
 export async function signInDemo(page: Page, who: keyof typeof DEMO, locale: Locale = "en") {

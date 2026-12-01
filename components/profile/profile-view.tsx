@@ -22,6 +22,7 @@ export type ProfileData = {
   kind: "owner" | "guest";
   isDemo: boolean;
   isStaff: boolean;
+  title: string | null;
   vehicle: { model: string; plate: string | null; km: number | null; purchaseDate: string | null; lastServiceKm: number | null; insuranceEnd: string | null; techInspectionEnd: string | null; vignetteEnd: string | null } | null;
   consents: { data_processing: Consent; marketing: Consent; whatsapp: Consent };
   history: Array<{ id: string; type: "data_processing" | "marketing" | "whatsapp"; granted: boolean; at: string }>;
@@ -78,6 +79,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
         </span>
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-[1.75rem] font-normal leading-tight">{data.name || t.profileT}</h1>
+          {data.title ? <p className="text-[0.9375rem] leading-snug text-graphite">{data.title}</p> : null}
           <p className="text-sm text-stone">
             {f(t.phoneL, { p: "" })}
             <span className="ltr-inline">{data.phone}</span>
@@ -107,7 +109,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
                   ))}
                 </Select>
               </Field>
-              <Button type="submit" className="sm:col-span-2" loading={busy === "info"} disabled={pending}>
+              <Button type="submit" className="sm:col-span-2 lg:w-fit lg:px-10" loading={busy === "info"} disabled={pending}>
                 {t.saveChanges}
               </Button>
             </form>
@@ -149,7 +151,7 @@ export function ProfileView({ data, models }: { data: ProfileData; models: Array
                 <Field label={t.dVig} htmlFor="p-vig">
                   <Input id="p-vig" name="vignetteEnd" type="date" dir="ltr" defaultValue={v?.vignetteEnd ?? ""} />
                 </Field>
-                <Button type="submit" className="sm:col-span-2" loading={busy === "car"} disabled={pending}>
+                <Button type="submit" className="sm:col-span-2 lg:w-fit lg:px-10" loading={busy === "car"} disabled={pending}>
                   {t.saveChanges}
                 </Button>
               </form>

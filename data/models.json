@@ -43,7 +43,7 @@
       "fr": "Citadine 100 % électrique, modèle le moins cher de la gamme BYD au Maroc.",
       "en": "100% electric city car, the most affordable BYD in Morocco."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/seagull.webp",
     "sort": 0,
     "sourceUrl": "https://byd-maroc.com/seagull",
     "sources": [
@@ -104,7 +104,7 @@
       "fr": "SUV compact hybride rechargeable, au même prix d'entrée que la Seal 5 (259 900 DH) ; jusqu'à 1 000 km d'autonomie combinée en finition Design.",
       "en": "Plug-in hybrid compact SUV at the same entry price as the Seal 5; up to 1,000 km combined range in Design trim."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/atto-2-dm-i.webp",
     "sort": 1,
     "sourceUrl": "https://byd-maroc.com/byd-atto-2-dm-i",
     "sources": [
@@ -164,7 +164,7 @@
       "fr": "Berline hybride rechargeable de 212 ch, 100 km en électrique (WLTP) et 1 050 km d'autonomie combinée ; coffre de 508 litres.",
       "en": "212 hp plug-in hybrid saloon: 100 km electric (WLTP), 1,050 km combined range and a 508-litre boot."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/seal-5-dm-i.webp",
     "sort": 2,
     "sourceUrl": "https://byd-maroc.com/byd-seal-5-dm-i",
     "sources": [
@@ -226,7 +226,7 @@
       "fr": "SUV familial hybride rechargeable de 212 ch, 4,74 m de long, jusqu'à 1 016 km d'autonomie combinée (finition Design).",
       "en": "212 hp plug-in hybrid family SUV, 4.74 m long, up to 1,016 km combined range (Design trim)."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/sealion-5-dm-i.webp",
     "sort": 3,
     "sourceUrl": "https://byd-maroc.com/byd-sealion-5-dm-i",
     "sources": [
@@ -287,7 +287,7 @@
       "fr": "SUV compact électrique, 420 km WLTP ; l'Atto 3 EVO plus récent est vendu en parallèle.",
       "en": "Electric compact SUV with 420 km WLTP range; sold alongside the newer Atto 3 EVO."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/atto-3.webp",
     "sort": 4,
     "sourceUrl": "https://byd-maroc.com/atto3",
     "sources": [
@@ -348,7 +348,7 @@
       "fr": "Évolution de l'Atto 3 : batterie 74,88 kWh, propulsion 313 ch ou intégrale 449 ch, jusqu'à 510 km WLTP.",
       "en": "The evolved Atto 3: 74.88 kWh battery, 313 hp rear-wheel drive or 449 hp all-wheel drive, up to 510 km WLTP."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/atto-3-evo.webp",
     "sort": 5,
     "sourceUrl": "https://byd-maroc.com/byd-atto-3-evo",
     "sources": [
@@ -410,7 +410,7 @@
       "fr": "SUV familial hybride rechargeable : traction 217 ch avec 1 080 km d'autonomie combinée, ou intégrale 323 ch.",
       "en": "Plug-in hybrid family SUV: 217 hp front-wheel drive with 1,080 km combined range, or 323 hp all-wheel drive."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/seal-u-dm-i.webp",
     "sort": 6,
     "sourceUrl": "https://byd-maroc.com/seal-u-dm-i",
     "sources": [
@@ -471,7 +471,7 @@
       "fr": "Grand SUV hybride rechargeable à transmission intégrale, 5 places, 5,02 m de long, 130 km en électrique (WLTP).",
       "en": "Large all-wheel-drive plug-in hybrid SUV, 5 seats, 5.02 m long, 130 km electric range (WLTP)."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/ti7.webp",
     "sort": 7,
     "sourceUrl": "https://byd-maroc.com/byd-ti7",
     "sources": [
@@ -532,7 +532,7 @@
       "fr": "Berline 100 % électrique, batterie 82,5 kWh, jusqu'à 570 km WLTP ; version Sport AWD de 530 ch.",
       "en": "100% electric saloon with an 82.5 kWh battery and up to 570 km WLTP; 530 hp Sport AWD version."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/seal.webp",
     "sort": 8,
     "sourceUrl": "https://byd-maroc.com/seal",
     "sources": [
@@ -594,7 +594,7 @@
       "fr": "SUV coupé 100 % électrique, batterie 82,5 kWh, vitesse maximale 215 km/h, propulsion ou transmission intégrale.",
       "en": "100% electric coupé SUV, 82.5 kWh battery, 215 km/h top speed, rear- or all-wheel drive."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/sealion-7.webp",
     "sort": 9,
     "sourceUrl": "https://byd-maroc.com/sealion-7",
     "sources": [
@@ -652,7 +652,7 @@
       "fr": "Grande berline 100 % électrique, 516 ch en transmission intégrale, 0-100 km/h en 3,9 s ; modèle le plus cher de la gamme.",
       "en": "Large 100% electric saloon, 516 hp all-wheel drive, 0–100 km/h in 3.9 s; the flagship of the range."
     },
-    "imageUrl": null,
+    "imageUrl": "/cars/han.webp",
     "sort": 10,
     "sourceUrl": "https://byd-maroc.com/han",
     "sources": [

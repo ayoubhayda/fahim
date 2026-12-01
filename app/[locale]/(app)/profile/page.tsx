@@ -27,6 +27,7 @@ export default async function ProfilePage({ params }: PageProps<"/[locale]/profi
         name: viewer.name,
         phone: formatPhone(viewer.phone) || "—",
         city: viewer.city,
+        title: viewer.title,
         kind: viewer.kind,
         isDemo: viewer.isDemo,
         isStaff: viewer.role === "staff",

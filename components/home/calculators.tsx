@@ -43,7 +43,7 @@ export function SavingsCalculator({ defaults }: { defaults: { kmPerMonth: number
   return (
     <Card id="savings">
       <CardTitle icon={<BatteryCharging className="size-[1.125rem]" aria-hidden />}>{t.chargeT}</CardTitle>
-      <div className="mt-5 grid grid-cols-2 items-end gap-3 sm:grid-cols-3">
+      <div className="mt-5 grid grid-cols-2 items-end gap-3 sm:grid-cols-3 lg:grid-cols-2 min-[90rem]:grid-cols-3">
         <NumberField label={t.cKm} state={km} step={50} />
         <NumberField label={t.cCons} state={cons} step={0.5} />
         <NumberField label={t.cElec} state={elec} step={0.05} />

@@ -110,6 +110,9 @@ export function buildContext(input: {
     const v = viewer.vehicle;
     who = `The user is a BYD OWNER: name ${viewer.name ?? "?"}, city ${viewer.city ? cityName(viewer.city, "en") : "?"}, car BYD ${modelName(v?.modelId) ?? v?.modelLabel ?? "?"}, plate ${v?.plate ?? "?"}, ${v?.km ?? "?"} km, bought ${v?.purchaseDate ?? "?"}, last service at ${v?.lastServiceKm ?? "?"} km. Documents: insurance ends ${v?.insuranceEnd ?? "?"}, technical inspection ${v?.techInspectionEnd ?? "?"}, vignette ${v?.vignetteEnd ?? "?"}.`;
   }
+  if (viewer.title || viewer.about) {
+    who += `\nAuto Nejma tells you who this person is: ${[viewer.title, viewer.about].filter(Boolean).join(". ")} Address them with the respect that calls for, by name. You may acknowledge who they are once, briefly and warmly; never recite this back unless they ask what you know about them.`;
+  }
   const gaps = profileGaps(viewer);
   const upcoming = bookings.filter((b) => b.date >= today);
   const centres = (["service", "visit", "test"] as const)

@@ -40,7 +40,7 @@ export function DocumentsCard({ t, locale, base, docs }: Common & { docs: DocRow
   const date = (iso: string) => formatDate(iso, localeMeta[locale].intl, { day: "numeric", month: "long", year: "numeric" });
   const allEmpty = docs.every((d) => d.state.state === "none");
   return (
-    <Disclosure title={t.docsT} icon={<FileText className="size-[1.125rem]" aria-hidden />} aside={alerts ? <Badge tone="signal">{fmt(t.docsAlert, { n: alerts })}</Badge> : null} defaultOpen={alerts > 0}>
+    <Disclosure desktopOpen title={t.docsT} icon={<FileText className="size-[1.125rem]" aria-hidden />} aside={alerts ? <Badge tone="signal">{fmt(t.docsAlert, { n: alerts })}</Badge> : null} defaultOpen={alerts > 0}>
       <ul className="flex flex-col divide-y divide-fog">
         {docs.map((d) => {
           const s = d.state;
@@ -91,7 +91,7 @@ export function WarrantyCard({ t, locale, base, status, terms }: Common & { stat
       ] as const)
     : [];
   return (
-    <Disclosure title={t.warrT} icon={<ShieldCheck className="size-[1.125rem]" aria-hidden />} aside={status && !status.vehicle.expired ? <BadgeCheck className="size-5 text-ink" aria-hidden /> : null}>
+    <Disclosure desktopOpen title={t.warrT} icon={<ShieldCheck className="size-[1.125rem]" aria-hidden />} aside={status && !status.vehicle.expired ? <BadgeCheck className="size-5 text-ink" aria-hidden /> : null}>
       {status ? (
         <ul className="flex flex-col gap-4">
           {rows.map(([label, line]) => (
@@ -122,7 +122,7 @@ export function WarrantyCard({ t, locale, base, status, terms }: Common & { stat
 export function HistoryCard({ t, locale, items }: Omit<Common, "base"> & { items: Array<{ id: string; date: string; km: number; label: Localized }> }) {
   const n = (v: number) => formatNumber(v, localeMeta[locale].intl);
   return (
-    <Disclosure title={t.histT} icon={<History className="size-[1.125rem]" aria-hidden />} aside={items.length ? <Badge>{items.length}</Badge> : null}>
+    <Disclosure desktopOpen title={t.histT} icon={<History className="size-[1.125rem]" aria-hidden />} aside={items.length ? <Badge>{items.length}</Badge> : null}>
       {items.length ? (
         <ol className="relative flex flex-col gap-4 ps-5 before:absolute before:inset-y-1.5 before:start-[0.3125rem] before:w-px before:bg-fog">
           {items.map((h) => (

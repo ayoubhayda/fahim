@@ -5,7 +5,7 @@ import { Card, CardTitle } from "@/components/ui/primitives";
 import type { CarModel } from "@/lib/data/catalog";
 import { formatNumber } from "@/lib/domain/dates";
 import type { Messages } from "@/lib/i18n";
-import { localeMeta, pick, type Locale } from "@/lib/i18n/config";
+import { localeMeta, type Locale } from "@/lib/i18n/config";
 
 /** Guests: the first models of the range, with the way to the full list. */
 export function RangeList({ models, t, locale, base }: { models: CarModel[]; t: Messages; locale: Locale; base: string }) {
@@ -15,17 +15,13 @@ export function RangeList({ models, t, locale, base }: { models: CarModel[]; t: 
       <ul className="mt-3 flex flex-col divide-y divide-fog">
         {models.slice(0, 3).map((m) => (
           <li key={m.id}>
-            <Link href={`${base}/cars#${m.id}`} className="flex items-center gap-4 py-3.5">
-              <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="h-11 w-28 shrink-0" />
+            <Link href={`${base}/cars#${m.id}`} className="flex items-center gap-3.5 py-3 sm:gap-4">
+              <CarVisual shape={m.shape} imageUrl={m.imageUrl} name={m.name} className="w-24 shrink-0 sm:w-32 lg:w-24 xl:w-32" sizes="128px" />
               <span className="min-w-0 flex-1">
-                <span className="block font-medium leading-snug">BYD {m.name}</span>
-                <span className="block truncate text-sm text-stone">
-                  {t.pt[m.powertrain]} · {pick(m.bodyClass, locale)}
-                </span>
-              </span>
-              <span className="shrink-0 text-end">
-                <span className="block text-xs text-stone">{t.from}</span>
-                <span className="num block font-medium">
+                <span className="block whitespace-nowrap font-medium leading-snug">BYD {m.name}</span>
+                <span className="block whitespace-nowrap text-sm leading-snug text-stone">{t.pt[m.powertrain]}</span>
+                <span className="num mt-0.5 block whitespace-nowrap text-sm font-medium">
+                  <span className="font-normal text-stone">{t.from} </span>
                   {m.priceFromMad ? `${formatNumber(m.priceFromMad, localeMeta[locale].intl)} ${t.dh}` : t.priceAsk}
                 </span>
               </span>

@@ -2,8 +2,8 @@ import Image from "next/image";
 import { cn } from "@/lib/cn";
 
 /**
- * Side-profile silhouettes by body type, used until Auto Nejma supplies official photos.
- * Set `imageUrl` on a model in the database and the photo is shown instead: no code change.
+ * Side-profile silhouettes by body type: the fallback for a model that has no photo.
+ * Every model in the catalogue has an official photo (`imageUrl`, files in public/cars).
  */
 const SHAPES: Record<string, string> = {
   // viewBox 0 0 240 90, ground at y = 74, wheels at x = 58 and 182
@@ -42,12 +42,17 @@ export function CarShape({ shape, className, tone = "ink" }: { shape: string; cl
   );
 }
 
-/** A model's picture: the official photo when there is one, otherwise the silhouette. */
-export function CarVisual({ shape, imageUrl, name, className, tone }: { shape: string; imageUrl?: string | null; name: string; className?: string; tone?: "ink" | "paper" }) {
+/**
+ * A model's picture: the official photo when there is one, otherwise the silhouette.
+ * Photos are transparent cut-outs on a 2:1 canvas with the wheels on a common line, so give the box
+ * a 2:1 size (or just a width: the height follows) and nothing is ever cropped.
+ */
+export function CarVisual({ shape, imageUrl, name, className, tone, sizes = "(min-width: 1024px) 420px, 92vw", priority }: { shape: string; imageUrl?: string | null; name: string; className?: string; tone?: "ink" | "paper"; sizes?: string; priority?: boolean }) {
   if (imageUrl) {
     return (
-      <span className={cn("relative block", className)}>
-        <Image src={imageUrl} alt={`BYD ${name}`} fill sizes="(max-width: 640px) 60vw, 320px" className="object-contain" unoptimized />
+      <span className={cn("relative block aspect-[2/1]", className)}>
+        {/* Our own files go through the image optimiser; a photo hosted elsewhere is shown as it is. */}
+        <Image src={imageUrl} alt={`BYD ${name}`} fill sizes={sizes} className="object-contain" unoptimized={!imageUrl.startsWith("/")} priority={priority} />
       </span>
     );
   }

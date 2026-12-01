@@ -30,11 +30,18 @@ export type Viewer = {
   kind: UserKind | null;
   name: string | null;
   city: string | null;
+  title: string | null;
+  about: string | null;
   locale: Locale;
   isDemo: boolean;
   vehicle: ViewerVehicle | null;
   consents: ConsentState;
 };
+
+/** "Sanaâ Zagouri" → "Sanaâ": what a greeting uses. */
+export function firstName(name: string | null): string | null {
+  return name?.trim().split(/\s+/)[0] || null;
+}
 
 export async function loadViewer(userId: string, phone: string | null): Promise<Viewer> {
   const db = getDb();
@@ -52,6 +59,8 @@ export async function loadViewer(userId: string, phone: string | null): Promise<
     kind: p?.kind ?? null,
     name: p?.name ?? null,
     city: p?.city ?? null,
+    title: p?.title ?? null,
+    about: p?.about ?? null,
     locale: isLocale(p?.locale) ? p.locale : defaultLocale,
     isDemo: p?.isDemo ?? false,
     vehicle: v

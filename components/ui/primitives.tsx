@@ -40,9 +40,13 @@ export function Progress({ value, tone = "ink", label }: { value: number; tone?:
 }
 
 /** A card that opens and closes. Native <details>, so it works before any script loads. */
-export function Disclosure({ title, icon, aside, children, defaultOpen, id }: { title: ReactNode; icon?: ReactNode; aside?: ReactNode; children: ReactNode; defaultOpen?: boolean; id?: string }) {
-  return (
-    <details id={id} open={defaultOpen} className="group rounded-card border border-fog bg-paper [&[open]>summary_.chev]:rotate-180">
+/**
+ * A card that folds. `desktopOpen` keeps folding for phones and shows the same content as a plain open card
+ * from the desktop breakpoint, where there is room: one of the two is always `display: none`.
+ */
+export function Disclosure({ title, icon, aside, children, defaultOpen, id, desktopOpen }: { title: ReactNode; icon?: ReactNode; aside?: ReactNode; children: ReactNode; defaultOpen?: boolean; id?: string; desktopOpen?: boolean }) {
+  const folding = (
+    <details id={id} open={defaultOpen} className={cn("group rounded-card border border-fog bg-paper [&[open]>summary_.chev]:rotate-180", desktopOpen && "lg:hidden")}>
       <summary className="flex list-none items-center gap-2.5 rounded-card p-5 sm:p-6">
         {icon ? <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-mist">{icon}</span> : null}
         <h2 className="min-w-0 flex-1 text-lg font-medium leading-snug">{title}</h2>
@@ -51,6 +55,20 @@ export function Disclosure({ title, icon, aside, children, defaultOpen, id }: { 
       </summary>
       <div className="px-5 pb-5 sm:px-6 sm:pb-6">{children}</div>
     </details>
+  );
+  if (!desktopOpen) return folding;
+  return (
+    <>
+      {folding}
+      <section className="hidden rounded-card border border-fog bg-paper lg:block">
+        <div className="flex items-center gap-2.5 p-6">
+          {icon ? <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-mist">{icon}</span> : null}
+          <h2 className="min-w-0 flex-1 text-lg font-medium leading-snug">{title}</h2>
+          {aside}
+        </div>
+        <div className="px-6 pb-6">{children}</div>
+      </section>
+    </>
   );
 }
 

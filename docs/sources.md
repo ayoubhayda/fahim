@@ -109,6 +109,33 @@ These are only starting values in the savings calculator; the customer can chang
 
 These are the numbers published on the public websites. The brief asks for the *official departmental* numbers to be marked as not yet available: in the app they are stored as settings flagged "to be confirmed by Auto Nejma" and a notice says so on the hand-over screen. See `README.md` → *What to add later*.
 
+## Car photos
+
+Official BYD pictures, downloaded on 2026-12-01 and processed into `public/cars/<model>.webp` (background removed, uniform shadow, 1200 × 600 transparent canvas).
+
+| Model | Picture taken from |
+| --- | --- |
+| Seagull | https://www.byd.com/material/byd-site/america-public/new-homepage/model-list/dolphin-mini-2025.webp (same car, sold as Dolphin Mini in Latin America) |
+| Atto 2 DM-i | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-ATTO2-DM-i.webp |
+| Seal 5 DM-i | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/seal5-dmi%20.webp |
+| Sealion 5 DM-i | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-SEALION5-DM-i.webp |
+| Atto 3 | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-ATTO3.webp |
+| Atto 3 EVO | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-ATTO3-EVO.webp |
+| Seal U DM-i | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-SEAL-U-DM-i.webp |
+| Ti7 | A road photo on https://byd-maroc.com/byd-ti7 (the car was cut out of it) |
+| Seal | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-SEAL.webp |
+| Sealion 7 | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-SEALION-7.webp |
+| Han | https://www.byd.com/material/byd-site/europe-public/test-drive-v2/webp-images/BYD-HAN.webp |
+
+Colours and wheels are those of the pictured car, which may differ from the versions sold in Morocco. The pictures on byd-maroc.com itself are 304 px thumbnails, too small for a phone screen.
+
+## The brand director's demo account
+
+Only what the press published about her role and career:
+
+- Wandaloo, "Sanaâ Zagouri prend les rênes de BYD Maroc": https://www.wandaloo.com/autonews/byd/modele/sanaa-zagouri-prend-les-renes-de-byd-maroc/4736.html (joins Auto Nejma on 1 December 2025; École Mohammadia d'Ingénieurs; Auto Hall since 2008, sales and marketing director of Ford; launch of Autocaz in April 2021 and its virtual assistant Loccazia; network expansion, Denza and Fangchengbao).
+- Challenge, "Sanaâ Zagouri – Directrice de la marque BYD Maroc" (23 March 2026): https://www.challenge.ma/sanaa-zagouri-directrice-de-la-marque-byd-maroc-318189/ (title; spare parts manager, head of after-sales, then Ford; mission: strengthen the network and accelerate sales).
+
 ## What could not be verified
 
 - TTC label: byd-maroc.com never prints 'TTC'. Prices are 'Prix conseillé', 'hors frais d'immatriculation'. Treat as public TTC list prices by convention only.

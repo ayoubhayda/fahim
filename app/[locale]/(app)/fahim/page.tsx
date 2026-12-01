@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ChatScreen } from "@/components/chat/chat-screen";
 import type { UiMessage } from "@/components/chat/use-chat";
 import { HandoffProvider } from "@/components/handoff/handoff-sheet";
-import { requireViewer } from "@/lib/auth/session";
+import { firstName, requireViewer } from "@/lib/auth/session";
 import { getModels, getShowrooms } from "@/lib/data/catalog";
 import { pick, type Locale } from "@/lib/i18n/config";
 import { listBookings } from "@/lib/services/bookings";
@@ -23,7 +23,7 @@ export default async function FahimPage({ params, searchParams }: PageProps<"/[l
       <ChatScreen
         initial={initial}
         kind={viewer.kind}
-        name={viewer.name}
+        name={firstName(viewer.name)}
         bookings={bookings}
         placeNames={Object.fromEntries(showrooms.map((p) => [p.id, pick(p.name, locale)]))}
         modelNames={Object.fromEntries(models.map((m) => [m.id, m.name]))}

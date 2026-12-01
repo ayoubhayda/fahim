@@ -105,6 +105,10 @@ export const profiles = pgTable("profiles", {
   name: text("name"),
   city: text("city"),
   locale: text("locale").notNull().default("da"),
+  /** Job title, shown under the name (set by Auto Nejma for its own people, never by customers). */
+  title: text("title"),
+  /** What Auto Nejma wants Fahim to know about this person, in English. Never shown on screen. */
+  about: text("about"),
   /** Seeded demo account (Salma, Youssef, sales-team demo). */
   isDemo: boolean("is_demo").notNull().default(false),
   /** Demo staff only ever see demo prospects. */

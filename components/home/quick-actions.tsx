@@ -10,8 +10,8 @@ export function QuickActions({ kind, t, base, className }: { kind: "owner" | "gu
   const actions: Action[] =
     kind === "owner"
       ? [
-          { label: t.faultBtn, href: `${base}/fahim?ask=fault`, icon: TriangleAlert, urgent: true },
-          { label: t.qFast, href: `${base}/bookings?type=service&first=1`, icon: CalendarClock },
+          { label: t.qFault, href: `${base}/fahim?ask=fault`, icon: TriangleAlert, urgent: true },
+          { label: t.qService, href: `${base}/bookings?type=service&first=1`, icon: CalendarClock },
           { label: t.qCharge, href: `${base}/map?filter=charge`, icon: BatteryCharging },
           { label: t.qSwap, href: "#trade", icon: ArrowLeftRight },
         ]
@@ -28,7 +28,7 @@ export function QuickActions({ kind, t, base, className }: { kind: "owner" | "gu
           <span className={a.urgent ? "flex size-9 items-center justify-center rounded-full bg-signal-soft text-signal" : "flex size-9 items-center justify-center rounded-full bg-mist"}>
             <a.icon className="size-[1.125rem]" aria-hidden />
           </span>
-          <span className="text-[0.9375rem] font-medium leading-snug">{a.label}</span>
+          <span className="whitespace-nowrap text-[0.9375rem] font-medium leading-snug">{a.label}</span>
         </Link>
       ))}
     </nav>
