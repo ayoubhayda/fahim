@@ -47,6 +47,15 @@ To try sign-up as a new person, type any Moroccan mobile number. There is no SMS
 
 Automated browsers are blocked by bot protection, as they should be. If you drive the app with a script, start it with `ARCJET_MODE=DRY_RUN pnpm dev`.
 
+To run the production build on your machine:
+
+```bash
+pnpm build
+ARCJET_ENV=development pnpm start
+```
+
+`ARCJET_ENV=development` is only for this local case: bot protection needs the visitor's network address, which exists on Vercel but not on `localhost` in production mode.
+
 ## Seed and settings
 
 ```bash
@@ -109,6 +118,7 @@ The database is in Ohio (`us-east-2`); Vercel's default region (Washington) is c
 | `ARCJET_KEY` | recommended | Bot detection, attack shielding and rate limits. Without it only the per-user daily limits apply |
 | `ARCJET_PROJECT_ID` | no | Not read by the app; kept for reference |
 | `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | no | Public address of the app. Defaults to `http://localhost:3000` locally and to the deployment address on Vercel |
+| `ARCJET_ENV` | no | Set to `development` only when running the production build on `localhost` (see [Run it locally](#run-it-locally)). Never on Vercel |
 | `ARCJET_MODE` | no | `LIVE` (default) blocks, `DRY_RUN` only logs, `OFF` disables. Use `DRY_RUN`/`OFF` only for scripted tests |
 | `FAHIM_MODEL` | no | Claude model for Fahim. Default `claude-opus-5-5` |
 | `FAHIM_EFFORT` | no | `low` (default), `medium` or `high` |
