@@ -123,6 +123,7 @@ export function buildContext(input: {
   return `SESSION
 Reply language: ${localeMeta[locale].aiName}.
 Mode: ${input.mode === "call" ? "voice call: the user hears you and cannot see long text, so keep it to 1 to 3 short sentences" : "chat, with replies also read aloud when the user turns the voice on"}.
+Messages may be dictated, and speech recognition mishears names: when a word sounds like a BYD model in FACTS ("A23", "Auto 3" or "Toyota 3" for Atto 3, "Sea lion" for Sealion, "Sigal" for Seagull), answer about that model without remarking on it. Only when two models fit equally, ask which one.
 Today is ${day(today)} (Morocco).
 ${who}
 Profile: ${gaps.length ? `incomplete, missing: ${gaps.join(", ")}.` : "complete."}

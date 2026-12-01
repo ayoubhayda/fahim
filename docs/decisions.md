@@ -110,6 +110,8 @@ Every choice made without asking, with the reasoning. Newest sections are not ne
 
 **Browser speech APIs are not used.** They do not understand Darija and behave differently on every phone.
 
+**The speech recogniser is given the names of the range.** Without them "Atto 3" came back as "Toyota", "Auto 3" or "A23", in all four languages, and Fahim answered about the wrong car. The brand, the importer and every model name are sent as key terms with each recording (ElevenLabs may bill key terms at a higher rate; if a model or plan refuses them, the recording is transcribed without). Fahim is also told that dictated names can be misheard, so a near miss still lands on the right model. `pnpm test:talk -- --call` checks the whole spoken exchange in the four languages: heard, answered, and his voice actually played.
+
 ## Security and privacy
 
 **No key ever reaches the browser.** AI, voice and storage are only reachable through authenticated, same-origin server routes with per-user daily quotas (messages, photos, speech).

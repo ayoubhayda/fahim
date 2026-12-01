@@ -1,4 +1,5 @@
 import "server-only";
+import models from "@/data/models.json";
 import { env } from "@/lib/env";
 import { localeMeta, type Locale } from "@/lib/i18n/config";
 
@@ -9,6 +10,9 @@ const voiceId = () => process.env.ELEVENLABS_VOICE_ID?.trim() || "nPczCjzI2devNB
 const ttsModel = () => process.env.ELEVENLABS_TTS_MODEL?.trim() || "eleven_turbo_v2_5";
 const sttModel = () => process.env.ELEVENLABS_STT_MODEL?.trim() || "scribe_v2";
 
+/** Names the recogniser must not mistake for everyday words: the brand, the range, the importer. One-word names that are also common sounds ("Seal", "Han") are given with the brand. */
+const KEYTERMS = [...new Set(["BYD", "Auto Nejma", "Fahim", "DM-i", ...models.map((m) => m.name.replace(/^BYD\s+/, "").replace(/\s+DM-i$/, "")).map((n) => (/^\S{1,4}$/.test(n) && !/\d/.test(n) ? `BYD ${n}` : n))])];
+
 export const voiceAvailable = () => !!env.elevenLabsKey;
 
 /** Speech to text. Darija and Arabic are both transcribed in Arabic script. */
@@ -18,7 +22,14 @@ export async function transcribe(audio: Blob, locale: Locale): Promise<string> {
   form.set("language_code", localeMeta[locale].sttCode);
   form.set("tag_audio_events", "false");
   form.set("file", audio, `speech.${audio.type.includes("mp4") ? "mp4" : audio.type.includes("ogg") ? "ogg" : audio.type.includes("wav") ? "wav" : audio.type.includes("mpeg") ? "mp3" : "webm"}`);
-  const res = await fetch(`${API}/speech-to-text`, { method: "POST", headers: { "xi-api-key": env.elevenLabsKey! }, body: form, signal: AbortSignal.timeout(30_000) });
+  const post = (body: FormData) => fetch(`${API}/speech-to-text`, { method: "POST", headers: { "xi-api-key": env.elevenLabsKey! }, body, signal: AbortSignal.timeout(30_000) });
+  // Without the names, "Atto 3" is heard as "Toyota", "Auto 3" or "A23".
+  const named = new FormData();
+  for (const [k, v] of form) named.append(k, v);
+  for (const term of KEYTERMS) named.append("keyterms", term);
+  let res = await post(named);
+  // A model or plan that does not take key terms still transcribes.
+  if (res.status === 400 || res.status === 422) res = await post(form);
   if (!res.ok) throw new Error(`speech-to-text failed (${res.status}): ${(await res.text()).slice(0, 200)}`);
   const json = (await res.json()) as { text?: string };
   return (json.text ?? "").replace(/\s+/g, " ").trim();

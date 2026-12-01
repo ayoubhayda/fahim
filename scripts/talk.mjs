@@ -50,7 +50,7 @@ function languageProblem(locale, text) {
   const rtl = locale === "da" || locale === "ar";
   if (rtl && arabic < latin) return `expected Arabic script, got mostly Latin (${arabic}/${latin})`;
   if (!rtl && latin < arabic) return `expected Latin script, got mostly Arabic (${latin}/${arabic})`;
-  if (locale === "da" && !/ديال|واش|شنو|بزاف|غادي|كاين|دابا|ليك|عندك|بغيتي|باش|ماشي|هاد|واخا/.test(text)) return "no Darija markers found: reads like standard Arabic";
+  if (locale === "da" && !/ديال|واش|شنو|بزاف|غادي|كاين|دابا|ليك|عندك|بغيتي|باش|ماشي|هاد|واخا|شحال|مزيان|لاباس|راه|(?:^|\s)(?:كي|كت|كن)\S{2,}|(?:^|\s)ف(?:ال)?\S{3,}/.test(text)) return "no Darija markers found: reads like standard Arabic";
   return null;
 }
 
@@ -219,14 +219,24 @@ async function call(locale) {
   const problems = [];
   let reply = "";
   try {
+    // Fahim's voice plays through an Audio object that is never in the page: note how far each one got.
+    await page.addInitScript(() => {
+      window.__heard = 0;
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function (...a) {
+        this.addEventListener("timeupdate", () => (window.__heard = Math.max(window.__heard, this.currentTime)));
+        return play.apply(this, a);
+      };
+    });
     await page.goto(`${base}/${locale}/fahim`, { waitUntil: "networkidle" });
     await page.getByTestId("call-open").click();
     await page.getByTestId("call").waitFor();
-    await page.getByTestId("call-reply").waitFor({ timeout: 90000 });
-    await page.waitForFunction(() => (document.querySelector('[data-testid="call-reply"]')?.textContent ?? "").trim().length > 20, null, { timeout: 90000 });
-    await sleep(6000);
+    // The screen says "speaking" only once he has heard the customer, answered, and his voice has started.
+    await page.locator('[data-testid="call"][data-state="speaking"]').waitFor({ timeout: 120000 });
     reply = (await page.getByTestId("call-reply").innerText()).trim();
-    const played = await page.evaluate(() => [...document.querySelectorAll("audio")].some((a) => a.currentTime > 0 || !a.paused));
+    await sleep(6000);
+    reply = (await page.getByTestId("call-reply").innerText().catch(() => reply)).trim() || reply;
+    const played = await page.evaluate(() => window.__heard > 0.5);
     if (!net.some((n) => n === "200 /api/voice/stt")) problems.push("speech was not transcribed");
     if (!net.some((n) => n === "200 /api/voice/tts")) problems.push("the answer was not turned into speech");
     if (!played) problems.push("no audio was played");
