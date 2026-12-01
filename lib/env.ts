@@ -104,7 +104,7 @@ export const env = {
   get blobToken() {
     return optional("BLOB_READ_WRITE_TOKEN");
   },
-  /** Demo accounts (Salma, Youssef, sales-team view). Default: on while SMS is in demo mode, off once a provider is set. */
+  /** Demo accounts (owner, guest, sales view). Default: on while SMS is in demo mode, off once a provider is set. */
   get demoAccountsEnabled() {
     const flag = optional("FAHIM_DEMO_ACCOUNTS");
     if (flag === "on") return true;

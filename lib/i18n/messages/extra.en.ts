@@ -37,7 +37,7 @@ export const extraEn = {
   useCode: "Use this code",
   codeExpired: "That code has expired or was tried too many times. Ask for a new one.",
   demoHint: "One tap, no code needed.",
-  demoTeam: "BYD · Sanaâ Zagouri",
+  demoTeam: "BYD · Sales view",
   staffNeedsSms: "Team accounts can sign in once SMS verification is connected.",
   privacyLink: "Privacy",
   otherModel: "Another model",

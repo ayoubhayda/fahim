@@ -90,7 +90,8 @@ export async function verifyOtp(input: { phone: string; code: string; locale: st
   return { ok: true, next: p?.role === "staff" ? "team" : p?.kind ? "home" : "setup" };
 }
 
-const DEMO_IDS = { owner: "demo-salma", guest: "demo-youssef", staff: "demo-staff" } as const;
+/** The owner and the sales view are the same demo person, entered by two doors. */
+const DEMO_IDS = { owner: "demo-sanaa", guest: "demo-youssef", staff: "demo-sanaa" } as const;
 
 /** One-tap demo accounts. Disabled by default as soon as a real SMS provider is configured. */
 export async function signInDemo(which: "owner" | "guest" | "staff", locale: string): Promise<{ ok: false; error: "disabled" | "rate_limited" | "missing" }> {

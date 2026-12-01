@@ -109,7 +109,7 @@ export const profiles = pgTable("profiles", {
   title: text("title"),
   /** What Auto Nejma wants Fahim to know about this person, in English. Never shown on screen. */
   about: text("about"),
-  /** Seeded demo account (Salma, Youssef, sales-team demo). */
+  /** Seeded demo account (owner, guest, fictional customers). */
   isDemo: boolean("is_demo").notNull().default(false),
   /** Demo staff only ever see demo prospects. */
   createdAt: ts("created_at").notNull().defaultNow(),

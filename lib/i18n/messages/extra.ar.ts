@@ -37,7 +37,7 @@ export const extraAr: ExtraMessages = {
   useCode: "استخدم هذا الرمز",
   codeExpired: "انتهت صلاحية هذا الرمز أو جُرّب مرات كثيرة. اطلب رمزاً جديداً.",
   demoHint: "بنقرة واحدة، دون رمز.",
-  demoTeam: "BYD · Sanaâ Zagouri",
+  demoTeam: "BYD · واجهة المبيعات",
   staffNeedsSms: "حسابات الفريق ستتمكن من الدخول بعد تفعيل التحقق بالرسائل النصية.",
   privacyLink: "الخصوصية",
   otherModel: "موديل آخر",

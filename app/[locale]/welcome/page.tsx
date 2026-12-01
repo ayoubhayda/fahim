@@ -72,8 +72,8 @@ export default async function WelcomePage({ params }: PageProps<"/[locale]/welco
 
 async function Gate({ locale }: { locale: Locale }) {
   const viewer = await getViewer();
-  if (viewer?.role === "staff") redirect(`/${locale}/team`);
   if (viewer?.kind && viewer.consents.data_processing.granted) redirect(`/${locale}`);
+  if (viewer?.role === "staff") redirect(`/${locale}/team`);
   const [settings, models] = await Promise.all([getSettings(), getModels()]);
   return (
     <WelcomeFlow

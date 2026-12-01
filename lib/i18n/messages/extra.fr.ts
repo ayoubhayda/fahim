@@ -37,7 +37,7 @@ export const extraFr: ExtraMessages = {
   useCode: "Utiliser ce code",
   codeExpired: "Ce code a expiré ou a été essayé trop de fois. Demandez-en un nouveau.",
   demoHint: "Un seul geste, sans code.",
-  demoTeam: "BYD · Sanaâ Zagouri",
+  demoTeam: "BYD · Vue commerciale",
   staffNeedsSms: "Les comptes de l’équipe pourront se connecter une fois la vérification par SMS branchée.",
   privacyLink: "Confidentialité",
   otherModel: "Autre modèle",

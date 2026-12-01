@@ -37,7 +37,7 @@ export const extraDa: ExtraMessages = {
   useCode: "خدم بهاد الكود",
   codeExpired: "هاد الكود سالا الوقت ديالو ولا تجرب بزاف. طلب واحد جديد.",
   demoHint: "بكليكة وحدة، بلا كود.",
-  demoTeam: "BYD · Sanaâ Zagouri",
+  demoTeam: "BYD · فريق البيع",
   staffNeedsSms: "حسابات الفريق غادي يقدرو يدخلو ملي يتخدم التحقق ب SMS.",
   privacyLink: "الخصوصية",
   otherModel: "موديل آخر",

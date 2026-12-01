@@ -39,9 +39,9 @@ Open http://localhost:3000. The welcome screen has three one-tap demo accounts:
 
 | Account | What it shows |
 | --- | --- |
-| **Salma** (owner, BYD Seagull) | Owner home: car, service due soon, documents to renew, warranty, service history, an upcoming service booking, a past conversation |
+| **Sanaâ Zagouri** (owner, BYD Han) | Owner home: car, service due soon, documents to renew, warranty, service history, an upcoming service booking, past conversations. She is the BYD brand director at Auto Nejma (public press facts only); the car and its history are demo data |
 | **Youssef** (guest, Casablanca) | Guest home: range, finance, trade-in, with a browsing history that gives him a "warm" score on the sales view |
-| **Sales team view** | `/team`: prospects with their score, tier, reasons and next action, requests with photos, transfers, and the day's figures. The demo button opens it as the brand director's own demo account (demo data only) |
+| **BYD · Sales view** | `/team`: prospects with their score, tier, reasons and next action, requests with photos, transfers, and the day's figures. Same account as the owner, entered by another door: "Open the app" goes to her car, and her profile links back here (demo data only) |
 
 To try sign-up as a new person, type any Moroccan mobile number. There is no SMS provider yet, so the code is shown on screen in a box labelled "Demo mode".
 

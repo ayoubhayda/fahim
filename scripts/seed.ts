@@ -28,9 +28,9 @@ const today = todayIso();
 const daysAgo = (n: number, hour = 10) => new Date(Date.now() - n * 86_400_000 + (hour - 12) * 3_600_000);
 
 export const DEMO = {
-  owner: { id: "demo-salma", phone: "+212611223344" },
+  /** Sanaâ Zagouri: a BYD Han owner, and the brand director (the sales view opens the same account). */
+  owner: { id: "demo-sanaa", phone: "+212611223344" },
   guest: { id: "demo-youssef", phone: "+212699887766" },
-  staff: { id: "demo-staff", phone: "+212600000010" },
 } as const;
 
 async function seedCatalogue() {
@@ -178,44 +178,59 @@ async function seedDemo() {
   const rules = DEFAULT_SETTINGS.calendar.value;
   const days = bookableDays(today, rules);
 
-  /* ── Salma, BYD owner ── */
-  await addPerson({ id: DEMO.owner.id, phone: DEMO.owner.phone, name: "Salma", city: "casa", kind: "owner", joinedDaysAgo: 400, consents: ["data_processing", "whatsapp"] });
+  /* ── Sanaâ Zagouri: owner of the flagship, and the brand director ──
+     One account, two doors: "Owner" opens the app with her car, "BYD" opens the sales view.
+     Who she is comes from the press (docs/sources.md): nothing private. The car and its history are fictional, like every demo account's. */
+  await addPerson({
+    id: DEMO.owner.id,
+    phone: DEMO.owner.phone,
+    name: "Sanaâ Zagouri",
+    city: "casa",
+    kind: "owner",
+    role: "staff",
+    joinedDaysAgo: 365,
+    consents: ["data_processing", "whatsapp"],
+    locale: "fr",
+    title: "Directrice de la marque BYD Maroc · Auto Nejma",
+    about:
+      "Sanaâ Zagouri has led the BYD brand in Morocco at Auto Nejma, BYD's exclusive importer and distributor, since 1 December 2025. She is an engineer, a graduate of the École Mohammadia d'Ingénieurs. She joined the Auto Hall group in 2008 (spare parts manager, head of after-sales, then sales and marketing director for Ford Morocco) and from April 2021 led the launch of Autocaz, Auto Hall's used-car label, which she built on a digital customer journey, including its virtual assistant Loccazia. Her mission at BYD Morocco: strengthen the distribution network, accelerate sales, and bring the group's other brands, Denza and Fangchengbao, to Morocco. In this demo she is also a customer: she drives a BYD Han, the flagship of the range. The car, its history, the bookings and the prospects are demo data.",
+  });
   const [car] = await db
     .insert(s.vehicles)
     .values({
       userId: DEMO.owner.id,
-      modelId: "seagull",
-      plate: "12345-أ-6",
+      modelId: "han",
+      plate: "2025-أ-1",
       km: 18_600,
-      purchaseDate: addDays(today, -400),
+      purchaseDate: addDays(today, -365),
       lastServiceKm: 5_000,
       insuranceEnd: addDays(today, 21),
-      techInspectionEnd: addDays(today, 300),
+      techInspectionEnd: addDays(today, 365),
       vignetteEnd: addDays(today, -5),
     })
     .returning({ id: s.vehicles.id });
   await db.insert(s.serviceHistory).values([
-    { vehicleId: car.id, date: addDays(today, -300), km: 5_000, city: "casa", label: { ar: "الصيانة الدورية الأولى", fr: "Premier entretien périodique", en: "First scheduled service" } },
-    { vehicleId: car.id, date: addDays(today, -200), km: 9_800, city: "casa", label: { ar: "فحص عام وتحديث البرنامج", fr: "Contrôle général et mise à jour logicielle", en: "General check and software update" } },
-    { vehicleId: car.id, date: addDays(today, -90), km: 14_200, city: "casa", label: { ar: "تبديل العجلات الأمامية", fr: "Remplacement des pneus avant", en: "Front tyres replaced" } },
+    { vehicleId: car.id, date: addDays(today, -360), km: 120, city: "casa", label: { ar: "تسليم السيارة وشرح التشغيل", fr: "Livraison et prise en main", en: "Delivery and handover" } },
+    { vehicleId: car.id, date: addDays(today, -270), km: 5_000, city: "casa", label: { ar: "الصيانة الدورية الأولى", fr: "Premier entretien périodique", en: "First scheduled service" } },
+    { vehicleId: car.id, date: addDays(today, -120), km: 12_300, city: "casa", label: { ar: "فحص عام وتحديث البرنامج", fr: "Contrôle général et mise à jour logicielle", en: "General check and software update" } },
   ]);
   await db.insert(s.bookings).values({ userId: DEMO.owner.id, type: "service", placeId: "casablanca-bahmad", date: days[2], time: "10:00", source: "seed", createdAt: daysAgo(2) });
   const stepId = "5c1f0f0e-8a54-4a0b-9d6c-1f3c2b7a9e01";
-  await addChat(DEMO.owner.id, "da", 12, [
-    { role: "user", text: "السلام فهيم، شعلات ليا واحد الضو صفر ف الطابلو، بحال شي عجلة فيها علامة تعجب" },
-    { role: "assistant", text: "وعليكم السلام سلمى. هاد الضو غالبا ديال الضغط ديال البنوات، يعني شي عجلة ناقصها الريح. ماشي خطير دابا، ولكن ماتخليهاش بزاف. واش كتحسي بالطوموبيل كتجبد لشي جهة؟" },
-    { role: "user", text: "لا، كتمشي عادي" },
+  await addChat(DEMO.owner.id, "fr", 12, [
+    { role: "user", text: "Bonjour Fahim, un voyant jaune s'est allumé au tableau de bord, on dirait un pneu avec un point d'exclamation." },
+    { role: "assistant", text: "Bonjour Madame Zagouri. C'est très probablement le voyant de pression des pneus : un pneu manque d'air. Rien de grave pour l'instant, mais il ne faut pas le laisser traîner. Sentez-vous la voiture tirer d'un côté ?" },
+    { role: "user", text: "Non, elle roule normalement." },
     {
       role: "assistant",
-      text: "مزيان، هادي علامة زوينة. نبداو بأول حاجة ساهلة.",
-      parts: [{ type: "step", id: stepId, title: "ضو الضغط ديال البنوات", step: 1, total: 3, instruction: "وقفي ف شي محطة ديال ليصانص وقادي الريح ف الربعة ديال البنوات على حساب الرقم اللي مكتوب ف الباب ديال الشيفور، ومن بعد سوقي شي 5 دقايق.", answer: "fixed" }],
+      text: "Très bon signe. Commençons par le plus simple.",
+      parts: [{ type: "step", id: stepId, title: "Voyant de pression des pneus", step: 1, total: 3, instruction: "Arrêtez-vous dans une station-service et gonflez les 4 pneus à la pression indiquée sur l'étiquette de la porte conducteur, puis roulez 5 minutes.", answer: "fixed" }],
     },
-    { role: "user", text: "درت المرحلة 1: الحمد لله زبطات." },
-    { role: "assistant", text: "بالصحة والراحة! الضو طفى حيت الضغط رجع هو هاداك. إلا رجع شعل ف هاد اليامات، غادي يكون شي تقب صغير، وديك الساعة نحجز ليك رونديفو ف الكاراج." },
+    { role: "user", text: "Étape 1 faite : c'est réglé." },
+    { role: "assistant", text: "Parfait ! Le voyant s'est éteint parce que la pression est revenue à la normale. S'il se rallume dans les prochains jours, c'est sans doute une petite crevaison, et je vous réserve alors un passage à l'atelier." },
   ]);
-  await addChat(DEMO.owner.id, "da", 2, [
-    { role: "user", text: "بغيت نحجز الصيانة ف أقرب وقت" },
-    { role: "assistant", text: `واخا سلمى. حجزت ليك رونديفو ديال الصيانة ف BYD الدار البيضاء باحماد، نهار ${new Intl.DateTimeFormat("ar-MA-u-nu-latn", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" }).format(new Date(`${days[2]}T12:00:00Z`))} مع 10:00. جيبي معاك غير الكارط كريز، والقهوة علينا.`, parts: [] },
+  await addChat(DEMO.owner.id, "fr", 2, [
+    { role: "user", text: "Je voudrais réserver l'entretien de ma Han au plus tôt." },
+    { role: "assistant", text: `C'est fait, Madame Zagouri. Votre entretien est réservé chez BYD Casablanca Ba Hmad, le ${new Intl.DateTimeFormat("fr-MA", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" }).format(new Date(`${days[2]}T12:00:00Z`))} à 10:00. Apportez simplement la carte grise, le café est pour nous.`, parts: [] },
   ]);
 
   /* ── Youssef, guest ── */
@@ -236,28 +251,6 @@ async function seedDemo() {
     { role: "user", text: "تقريبا 280 ألف درهم، ومن هنا شهرين ولا تلاتة" },
     { role: "assistant", text: "مزيان، بهاد الميزانية Atto 2 DM-i داخلة مرتاحة. تقدر تجرب الحاسبة ديال التمويل ف الصفحة الرئيسية باش تشوف الشهرية، وإلا بغيتي نحجز ليك تجربة قيادة باش تحكم بيديك ماشي غير بعينيك." },
   ]);
-
-  /* ── The brand director's own demo account: the sales view, and the owner's app with a car to try everything ──
-     Who she is comes from the press (docs/sources.md): nothing private. The car and its history are fictional, like every demo account's. */
-  await addPerson({
-    id: DEMO.staff.id,
-    phone: DEMO.staff.phone,
-    name: "Sanaâ Zagouri",
-    city: "casa",
-    kind: "owner",
-    role: "staff",
-    joinedDaysAgo: 365,
-    consents: ["data_processing"],
-    locale: "fr",
-    title: "Directrice de la marque BYD Maroc · Auto Nejma",
-    about:
-      "Sanaâ Zagouri has led the BYD brand in Morocco at Auto Nejma, BYD's exclusive importer and distributor, since 1 December 2025. She is an engineer, a graduate of the École Mohammadia d'Ingénieurs. She joined the Auto Hall group in 2008 (spare parts manager, head of after-sales, then sales and marketing director for Ford Morocco) and from April 2021 led the launch of Autocaz, Auto Hall's used-car label, which she built on a digital customer journey, including its virtual assistant Loccazia. Her mission at BYD Morocco: strengthen the distribution network, accelerate sales, and bring the group's other brands, Denza and Fangchengbao, to Morocco. She is discovering Fahim through this demo account: its car, bookings and prospects are demo data.",
-  });
-  const [directorCar] = await db
-    .insert(s.vehicles)
-    .values({ userId: DEMO.staff.id, modelId: "sealion-7", plate: "2025-أ-1", km: 12_400, purchaseDate: addDays(today, -365), lastServiceKm: 0, insuranceEnd: addDays(today, 45), techInspectionEnd: addDays(today, 730), vignetteEnd: addDays(today, 60) })
-    .returning({ id: s.vehicles.id });
-  await db.insert(s.serviceHistory).values([{ vehicleId: directorCar.id, date: addDays(today, -350), km: 150, city: "casa", label: { ar: "تسليم السيارة وشرح التشغيل", fr: "Livraison et prise en main", en: "Delivery and handover" } }]);
 
   /* ── Other fictional customers: they fill the calendar and the sales team's list ── */
   const others: Array<Person & { events?: Array<[number, s.SalesEventType, string | null]>; qual?: Partial<typeof s.leadQualifications.$inferInsert> }> = [
@@ -318,7 +311,7 @@ async function seedDemo() {
         // Deterministic pattern: busier on the first days and in the morning.
         const score = (place.id.length * 7 + di * 13 + si * 5) % 10;
         if (score >= (di < 2 ? 5 : 3)) continue;
-        if (place.id === "casablanca-bahmad" && date === days[2] && time === "10:00") continue; // Salma's slot
+        if (place.id === "casablanca-bahmad" && date === days[2] && time === "10:00") continue; // the owner's slot
         if (place.id === "rabat" && date === days[1] && time === "11:00") continue; // Karim's slot
         const type: s.BookingType = place.services.includes("service") && (k % 3 !== 0 || !place.services.includes("test")) ? "service" : "test";
         busy.push({ userId: filler[k % filler.length], type, modelId: type === "test" ? models[k % models.length].id : null, placeId: place.id, date, time, source: "seed", createdAt: daysAgo(1 + (k % 5)) });
@@ -331,7 +324,7 @@ async function seedDemo() {
   await db.delete(s.calendarBlocks);
   await db.insert(s.calendarBlocks).values({ placeId: "casablanca-lissasfa", date: days[0], time: null, reason: "Inventaire atelier (exemple)" });
 
-  console.log(`demo: Salma (owner), Youssef (guest), Sanaâ Zagouri (brand director: sales view and owner app), ${others.length} other fictional customers, ${busy.length + 2} bookings`);
+  console.log(`demo: Sanaâ Zagouri (owner of a BYD Han, and the sales view), Youssef (guest), ${others.length} other fictional customers, ${busy.length + 2} bookings`);
 }
 
 /** Accounts left behind by interrupted test runs. The automated tests only ever use 06 99 0x xx xx. */
