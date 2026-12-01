@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-agadir-centre-ville",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Agadir Centre Ville",
+      "fr": "FastVolt – Afriquia Agadir Centre Ville",
+      "en": "FastVolt – Afriquia Agadir Centre Ville"
+    },
+    "address": {
+      "ar": "Agadir centre ville, ABATTOIR",
+      "fr": "Agadir centre ville, ABATTOIR",
+      "en": "Agadir centre ville, ABATTOIR"
+    },
+    "city": "agadir",
+    "lat": 30.406264,
+    "lng": -9.534229,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-imouran-taghazout",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Imouran Taghazout",
+      "fr": "FastVolt – Afriquia Imouran Taghazout",
+      "en": "FastVolt – Afriquia Imouran Taghazout"
+    },
+    "address": {
+      "ar": "Station Service Afriquia",
+      "fr": "Station Service Afriquia",
+      "en": "Station Service Afriquia"
+    },
+    "city": "agadir",
+    "lat": 30.508979,
+    "lng": -9.681389,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-fairmont-taghazout",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Fairmont Taghazout",
+      "fr": "FastVolt – Fairmont Taghazout",
+      "en": "FastVolt – Fairmont Taghazout"
+    },
+    "address": {
+      "ar": "Taghazout bay",
+      "fr": "Taghazout bay",
+      "en": "Taghazout bay"
+    },
+    "city": "agadir",
+    "lat": 30.51635,
+    "lng": -9.685564,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-plm-beni-mellal",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia PLM Béni Mellal",
+      "fr": "FastVolt – Afriquia PLM Béni Mellal",
+      "en": "FastVolt – Afriquia PLM Béni Mellal"
+    },
+    "address": {
+      "ar": "Afriquia PLM Beni Melal",
+      "fr": "Afriquia PLM Beni Melal",
+      "en": "Afriquia PLM Beni Melal"
+    },
+    "city": null,
+    "lat": 32.323558,
+    "lng": -6.381061,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-el-aioun-charqia",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM El Aïoun Charqia",
+      "fr": "FastVolt – Afriquia ADM El Aïoun Charqia",
+      "en": "FastVolt – Afriquia ADM El Aïoun Charqia"
+    },
+    "address": {
+      "ar": "Station Service Afriquia ADM El Aïoun chaquia",
+      "fr": "Station Service Afriquia ADM El Aïoun chaquia",
+      "en": "Station Service Afriquia ADM El Aïoun chaquia"
+    },
+    "city": null,
+    "lat": 34.615369,
+    "lng": -2.440731,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-berrechid",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Berrechid",
+      "fr": "FastVolt – Afriquia ADM Berrechid",
+      "en": "FastVolt – Afriquia ADM Berrechid"
+    },
+    "address": {
+      "ar": "Station Service Afriquia",
+      "fr": "Station Service Afriquia",
+      "en": "Station Service Afriquia"
+    },
+    "city": null,
+    "lat": 33.222445,
+    "lng": -7.57306,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-bir-jdid",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Bir Jdid",
+      "fr": "FastVolt – Afriquia ADM Bir Jdid",
+      "en": "FastVolt – Afriquia ADM Bir Jdid"
+    },
+    "address": {
+      "ar": "Afriquia STATION AFRIQUIA ADM BIR J'DID",
+      "fr": "Afriquia STATION AFRIQUIA ADM BIR J'DID",
+      "en": "Afriquia STATION AFRIQUIA ADM BIR J'DID"
+    },
+    "city": null,
+    "lat": 33.352748,
+    "lng": -7.980546,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-nouasseur",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Nouasseur",
+      "fr": "FastVolt – Afriquia Nouasseur",
+      "en": "FastVolt – Afriquia Nouasseur"
+    },
+    "address": {
+      "ar": "Station Service Afriquia P3038 Aéroport Mohamed V",
+      "fr": "Station Service Afriquia P3038 Aéroport Mohamed V",
+      "en": "Station Service Afriquia P3038 Aéroport Mohamed V"
+    },
+    "city": null,
+    "lat": 33.379661,
+    "lng": -7.566392,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-lissasfa-exit",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Lissasfa Exit",
+      "fr": "FastVolt – Afriquia ADM Lissasfa Exit",
+      "en": "FastVolt – Afriquia ADM Lissasfa Exit"
+    },
+    "address": {
+      "ar": "Station-service afriquia ADM Lissassfa exit",
+      "fr": "Station-service afriquia ADM Lissassfa exit",
+      "en": "Station-service afriquia ADM Lissassfa exit"
+    },
+    "city": "casa",
+    "lat": 33.5053987,
+    "lng": -7.6782802,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "OpenStreetMap (ODbL) + operator list",
+    "sourceUrl": "https://www.openstreetmap.org/node/11961624473",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-bd-panoramique-casabl",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Bd Panoramique (Casablanca)",
+      "fr": "FastVolt – Afriquia Bd Panoramique (Casablanca)",
+      "en": "FastVolt – Afriquia Bd Panoramique (Casablanca)"
+    },
+    "address": {
+      "ar": "Station service Afriquia Bd Panoramique Boulevard Panoramique, Aïn Chock",
+      "fr": "Station service Afriquia Bd Panoramique Boulevard Panoramique, Aïn Chock",
+      "en": "Station service Afriquia Bd Panoramique Boulevard Panoramique, Aïn Chock"
+    },
+    "city": "casa",
+    "lat": 33.549858,
+    "lng": -7.615878,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-bouskoura-ville-verte",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Bouskoura Ville Verte",
+      "fr": "FastVolt – Afriquia Bouskoura Ville Verte",
+      "en": "FastVolt – Afriquia Bouskoura Ville Verte"
+    },
+    "address": {
+      "ar": "Afriquia Bouskoura ville verte 100 KW",
+      "fr": "Afriquia Bouskoura ville verte 100 KW",
+      "en": "Afriquia Bouskoura ville verte 100 KW"
+    },
+    "city": "casa",
+    "lat": 33.484059,
+    "lng": -7.625559,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-ibnou-sina",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Ibnou Sina",
+      "fr": "FastVolt – Afriquia Ibnou Sina",
+      "en": "FastVolt – Afriquia Ibnou Sina"
+    },
+    "address": {
+      "ar": "Station Afriquia  Ibno Sina",
+      "fr": "Station Afriquia  Ibno Sina",
+      "en": "Station Afriquia  Ibno Sina"
+    },
+    "city": "casa",
+    "lat": 33.581357,
+    "lng": -7.65293,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-oasis-route-d-el-jadi",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Oasis (Route d'El Jadida, Casablanca)",
+      "fr": "FastVolt – Afriquia Oasis (Route d'El Jadida, Casablanca)",
+      "en": "FastVolt – Afriquia Oasis (Route d'El Jadida, Casablanca)"
+    },
+    "address": {
+      "ar": "Station Service Afriquia Oasis 1 Route d'El Jadida",
+      "fr": "Station Service Afriquia Oasis 1 Route d'El Jadida",
+      "en": "Station Service Afriquia Oasis 1 Route d'El Jadida"
+    },
+    "city": "casa",
+    "lat": 33.559065,
+    "lng": -7.645006,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-rocade-ain-chock-casa",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Rocade Aïn Chock (Casablanca)",
+      "fr": "FastVolt – Afriquia Rocade Aïn Chock (Casablanca)",
+      "en": "FastVolt – Afriquia Rocade Aïn Chock (Casablanca)"
+    },
+    "address": {
+      "ar": "Afriquia Gas Station Rocade Sud-Ouest",
+      "fr": "Afriquia Gas Station Rocade Sud-Ouest",
+      "en": "Afriquia Gas Station Rocade Sud-Ouest"
+    },
+    "city": "casa",
+    "lat": 33.5112239,
+    "lng": -7.6102923,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "OpenStreetMap (ODbL) + operator list",
+    "sourceUrl": "https://www.openstreetmap.org/node/11748285975",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-route-d-azemmour",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Route d'Azemmour",
+      "fr": "FastVolt – Afriquia Route d'Azemmour",
+      "en": "FastVolt – Afriquia Route d'Azemmour"
+    },
+    "address": {
+      "ar": "Station Afriquia Route d'Azemmour",
+      "fr": "Station Afriquia Route d'Azemmour",
+      "en": "Station Afriquia Route d'Azemmour"
+    },
+    "city": "casa",
+    "lat": 33.577256,
+    "lng": -7.674636,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-taddart-casablanca",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Taddart (Casablanca)",
+      "fr": "FastVolt – Afriquia Taddart (Casablanca)",
+      "en": "FastVolt – Afriquia Taddart (Casablanca)"
+    },
+    "address": {
+      "ar": "Oasis café Taddart express, Aïn Chock",
+      "fr": "Oasis café Taddart express, Aïn Chock",
+      "en": "Oasis café Taddart express, Aïn Chock"
+    },
+    "city": "casa",
+    "lat": 33.519503,
+    "lng": -7.616232,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-tafraouti-km-7-route-",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Tafraouti (Km 7 Route de Rabat)",
+      "fr": "FastVolt – Afriquia Tafraouti (Km 7 Route de Rabat)",
+      "en": "FastVolt – Afriquia Tafraouti (Km 7 Route de Rabat)"
+    },
+    "address": {
+      "ar": "Tafraouti Km 7 Route de Rabat",
+      "fr": "Tafraouti Km 7 Route de Rabat",
+      "en": "Tafraouti Km 7 Route de Rabat"
+    },
+    "city": "casa",
+    "lat": 33.6040739,
+    "lng": -7.5482482,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "OpenStreetMap (ODbL) + operator list",
+    "sourceUrl": "https://www.openstreetmap.org/node/11935328856",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-la-promenade-shopping-center-b",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – La Promenade Shopping Center (Bouskoura)",
+      "fr": "FastVolt – La Promenade Shopping Center (Bouskoura)",
+      "en": "FastVolt – La Promenade Shopping Center (Bouskoura)"
+    },
+    "address": {
+      "ar": "La Promenade, shopping center",
+      "fr": "La Promenade, shopping center",
+      "en": "La Promenade, shopping center"
+    },
+    "city": "casa",
+    "lat": 33.47671,
+    "lng": -7.60352,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-marina-shopping-casablanca",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Marina Shopping (Casablanca)",
+      "fr": "FastVolt – Marina Shopping (Casablanca)",
+      "en": "FastVolt – Marina Shopping (Casablanca)"
+    },
+    "address": {
+      "ar": "ELECTROPLANET Boulevard des Almohades",
+      "fr": "ELECTROPLANET Boulevard des Almohades",
+      "en": "ELECTROPLANET Boulevard des Almohades"
+    },
+    "city": "casa",
+    "lat": 33.6069302,
+    "lng": -7.6213667,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "OpenStreetMap (ODbL) + operator list",
+    "sourceUrl": "https://www.openstreetmap.org/node/11961649312",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-marjane-californie-casablanca",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Marjane Californie (Casablanca)",
+      "fr": "FastVolt – Marjane Californie (Casablanca)",
+      "en": "FastVolt – Marjane Californie (Casablanca)"
+    },
+    "address": {
+      "ar": "Casablanca Mohammed V International Airport P3038",
+      "fr": "Casablanca Mohammed V International Airport P3038",
+      "en": "Casablanca Mohammed V International Airport P3038"
+    },
+    "city": "casa",
+    "lat": 33.543672,
+    "lng": -7.640535,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-morocco-mall-casablanca",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Morocco Mall (Casablanca)",
+      "fr": "FastVolt – Morocco Mall (Casablanca)",
+      "en": "FastVolt – Morocco Mall (Casablanca)"
+    },
+    "address": {
+      "ar": "Morocco Mall Parking Lot Parking lot",
+      "fr": "Morocco Mall Parking Lot Parking lot",
+      "en": "Morocco Mall Parking Lot Parking lot"
+    },
+    "city": "casa",
+    "lat": 33.577039,
+    "lng": -7.705257,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-shell-recharge-shell-exit-casa",
+    "type": "charger",
+    "name": {
+      "ar": "Shell Exit Casa",
+      "fr": "Shell Exit Casa",
+      "en": "Shell Exit Casa"
+    },
+    "address": {
+      "ar": "N11 Route de Bouskoura, Casablanca 20180, Casablanca",
+      "fr": "N11 Route de Bouskoura, Casablanca 20180, Casablanca",
+      "en": "N11 Route de Bouskoura, Casablanca 20180, Casablanca"
+    },
+    "city": "casa",
+    "lat": 33.506831,
+    "lng": -7.630255,
+    "approx": false,
+    "charger": {
+      "category": "unknown",
+      "maxKw": null,
+      "operator": "Shell Recharge",
+      "sockets": [],
+      "access": "public",
+      "fee": null
+    },
+    "source": "find.shell.com",
+    "sourceUrl": "https://find.shell.com/ma/fuel/10125251-exit-casa",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-el-jadida-centre-vill",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia El Jadida centre ville (Ibis)",
+      "fr": "FastVolt – Afriquia El Jadida centre ville (Ibis)",
+      "en": "FastVolt – Afriquia El Jadida centre ville (Ibis)"
+    },
+    "address": {
+      "ar": "National Route 1 National Route 1",
+      "fr": "National Route 1 National Route 1",
+      "en": "National Route 1 National Route 1"
+    },
+    "city": null,
+    "lat": 33.24451,
+    "lng": -8.490351,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-essaouira",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Essaouira",
+      "fr": "FastVolt – Afriquia Essaouira",
+      "en": "FastVolt – Afriquia Essaouira"
+    },
+    "address": {
+      "ar": "Station service afriquia Essaouira",
+      "fr": "Station service afriquia Essaouira",
+      "en": "Station service afriquia Essaouira"
+    },
+    "city": null,
+    "lat": 31.495956,
+    "lng": -9.755087,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-fes-miami",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Fès Miami",
+      "fr": "FastVolt – Afriquia Fès Miami",
+      "en": "FastVolt – Afriquia Fès Miami"
+    },
+    "address": {
+      "ar": "Afriquia",
+      "fr": "Afriquia",
+      "en": "Afriquia"
+    },
+    "city": "fes",
+    "lat": 33.982403,
+    "lng": -5.028871,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-hamza-fes",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Hamza (Fès)",
+      "fr": "FastVolt – Afriquia Hamza (Fès)",
+      "en": "FastVolt – Afriquia Hamza (Fès)"
+    },
+    "address": {
+      "ar": "Boulevard Prince Moulay Abdellah Boulevard Prince Moulay Abdellah, Fès Jdid",
+      "fr": "Boulevard Prince Moulay Abdellah Boulevard Prince Moulay Abdellah, Fès Jdid",
+      "en": "Boulevard Prince Moulay Abdellah Boulevard Prince Moulay Abdellah, Fès Jdid"
+    },
+    "city": "fes",
+    "lat": 33.990639,
+    "lng": -4.995778,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-michlifen-resort-golf-ifrane",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Michlifen Resort & Golf, Ifrane",
+      "fr": "FastVolt – Michlifen Resort & Golf, Ifrane",
+      "en": "FastVolt – Michlifen Resort & Golf, Ifrane"
+    },
+    "address": {
+      "ar": "Michlifen ifrane DC",
+      "fr": "Michlifen ifrane DC",
+      "en": "Michlifen ifrane DC"
+    },
+    "city": null,
+    "lat": 33.535079,
+    "lng": -5.107095,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-mnasra-1",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Mnasra 1",
+      "fr": "FastVolt – Afriquia ADM Mnasra 1",
+      "en": "FastVolt – Afriquia ADM Mnasra 1"
+    },
+    "address": {
+      "ar": "Afriquia Mnasra 1",
+      "fr": "Afriquia Mnasra 1",
+      "en": "Afriquia Mnasra 1"
+    },
+    "city": null,
+    "lat": 34.643543,
+    "lng": -6.406332,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-mnasra-2",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Mnasra 2",
+      "fr": "FastVolt – Afriquia ADM Mnasra 2",
+      "en": "FastVolt – Afriquia ADM Mnasra 2"
+    },
+    "address": {
+      "ar": "Afriquia Mnasra 2",
+      "fr": "Afriquia Mnasra 2",
+      "en": "Afriquia Mnasra 2"
+    },
+    "city": null,
+    "lat": 34.645102,
+    "lng": -6.407749,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-narjis-kenitra",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Narjis (Kénitra)",
+      "fr": "FastVolt – Afriquia ADM Narjis (Kénitra)",
+      "en": "FastVolt – Afriquia ADM Narjis (Kénitra)"
+    },
+    "address": {
+      "ar": "6CJ7+7V9",
+      "fr": "6CJ7+7V9",
+      "en": "6CJ7+7V9"
+    },
+    "city": "kenitra",
+    "lat": 34.230663,
+    "lng": -6.585266,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-kenitra-afz-atlantic-",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Kénitra AFZ (Atlantic Free Zone)",
+      "fr": "FastVolt – Afriquia Kénitra AFZ (Atlantic Free Zone)",
+      "en": "FastVolt – Afriquia Kénitra AFZ (Atlantic Free Zone)"
+    },
+    "address": {
+      "ar": "Oasis Café AFZ Kenitra",
+      "fr": "Oasis Café AFZ Kenitra",
+      "en": "Oasis Café AFZ Kenitra"
+    },
+    "city": "kenitra",
+    "lat": 34.304919,
+    "lng": -6.367011,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-mc-village-kenitra",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Mc Village (Kénitra)",
+      "fr": "FastVolt – Afriquia Mc Village (Kénitra)",
+      "en": "FastVolt – Afriquia Mc Village (Kénitra)"
+    },
+    "address": {
+      "ar": "Station Afriquia Mc Village",
+      "fr": "Station Afriquia Mc Village",
+      "en": "Station Afriquia Mc Village"
+    },
+    "city": "kenitra",
+    "lat": 34.288925,
+    "lng": -6.506577,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-moulay-bousselham",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Moulay Bousselham",
+      "fr": "FastVolt – Afriquia ADM Moulay Bousselham",
+      "en": "FastVolt – Afriquia ADM Moulay Bousselham"
+    },
+    "address": {
+      "ar": "Moulay Bousselham",
+      "fr": "Moulay Bousselham",
+      "en": "Moulay Bousselham"
+    },
+    "city": null,
+    "lat": 34.877021,
+    "lng": -6.214451,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-assilah",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Assilah",
+      "fr": "FastVolt – Afriquia ADM Assilah",
+      "en": "FastVolt – Afriquia ADM Assilah"
+    },
+    "address": {
+      "ar": "station-service afriquia ADM Assila",
+      "fr": "station-service afriquia ADM Assila",
+      "en": "station-service afriquia ADM Assila"
+    },
+    "city": null,
+    "lat": 35.47002,
+    "lng": -6.00458,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-larache",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Larache",
+      "fr": "FastVolt – Afriquia ADM Larache",
+      "en": "FastVolt – Afriquia ADM Larache"
+    },
+    "address": {
+      "ar": "FastVolt Afriquia, Aire de Repos Larache",
+      "fr": "FastVolt Afriquia, Aire de Repos Larache",
+      "en": "FastVolt Afriquia, Aire de Repos Larache"
+    },
+    "city": null,
+    "lat": 35.168788,
+    "lng": -6.121565,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-autoroute-contourneme",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Autoroute Contournement Marrakech",
+      "fr": "FastVolt – Afriquia Autoroute Contournement Marrakech",
+      "en": "FastVolt – Afriquia Autoroute Contournement Marrakech"
+    },
+    "address": {
+      "ar": "Loudaya, Marrakech-Safi",
+      "fr": "Loudaya, Marrakech-Safi",
+      "en": "Loudaya, Marrakech-Safi"
+    },
+    "city": "marrakech",
+    "lat": 31.720363,
+    "lng": -8.234662,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-bab-el-kelaa-route-de",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Bab El Kelaa (Route de Fès, Marrakech)",
+      "fr": "FastVolt – Afriquia Bab El Kelaa (Route de Fès, Marrakech)",
+      "en": "FastVolt – Afriquia Bab El Kelaa (Route de Fès, Marrakech)"
+    },
+    "address": {
+      "ar": "Station Service AfriquiaBab Al Kelaa Route de Fès, Annakhil",
+      "fr": "Station Service AfriquiaBab Al Kelaa Route de Fès, Annakhil",
+      "en": "Station Service AfriquiaBab Al Kelaa Route de Fès, Annakhil"
+    },
+    "city": "marrakech",
+    "lat": 31.645762,
+    "lng": -7.976853,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-centre-65-route-d-ess",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Centre 65 (Route d'Essaouira, Marrakech)",
+      "fr": "FastVolt – Afriquia Centre 65 (Route d'Essaouira, Marrakech)",
+      "en": "FastVolt – Afriquia Centre 65 (Route d'Essaouira, Marrakech)"
+    },
+    "address": {
+      "ar": "Route d'Essaouira Route d'Essaouira",
+      "fr": "Route d'Essaouira Route d'Essaouira",
+      "en": "Route d'Essaouira Route d'Essaouira"
+    },
+    "city": "marrakech",
+    "lat": 31.62778,
+    "lng": -8.034565,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-marrakech-palmeraie",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Marrakech Palmeraie",
+      "fr": "FastVolt – Afriquia Marrakech Palmeraie",
+      "en": "FastVolt – Afriquia Marrakech Palmeraie"
+    },
+    "address": {
+      "ar": "Afriquia Nakhil Palmeraie Tafernaoute Sortie Marrakech",
+      "fr": "Afriquia Nakhil Palmeraie Tafernaoute Sortie Marrakech",
+      "en": "Afriquia Nakhil Palmeraie Tafernaoute Sortie Marrakech"
+    },
+    "city": "marrakech",
+    "lat": 31.679055,
+    "lng": -7.997758,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-sidi-bou-othmane",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Sidi Bou Othmane",
+      "fr": "FastVolt – Afriquia Sidi Bou Othmane",
+      "en": "FastVolt – Afriquia Sidi Bou Othmane"
+    },
+    "address": {
+      "ar": "Afriquia",
+      "fr": "Afriquia",
+      "en": "Afriquia"
+    },
+    "city": null,
+    "lat": 31.918177,
+    "lng": -8.02405,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-kia-maroc-succursale-marrakech",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Kia Maroc – Succursale Marrakech",
+      "fr": "FastVolt – Kia Maroc – Succursale Marrakech",
+      "en": "FastVolt – Kia Maroc – Succursale Marrakech"
+    },
+    "address": {
+      "ar": "Kia Maroc - Succursale Marrakech",
+      "fr": "Kia Maroc - Succursale Marrakech",
+      "en": "Kia Maroc - Succursale Marrakech"
+    },
+    "city": "marrakech",
+    "lat": 31.699281,
+    "lng": -7.984616,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-bd-des-far-meknes",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Bd des FAR (Meknès)",
+      "fr": "FastVolt – Afriquia Bd des FAR (Meknès)",
+      "en": "FastVolt – Afriquia Bd des FAR (Meknès)"
+    },
+    "address": {
+      "ar": "FastVolt Afriquia Blvd des FAR Meknes",
+      "fr": "FastVolt Afriquia Blvd des FAR Meknes",
+      "en": "FastVolt Afriquia Blvd des FAR Meknes"
+    },
+    "city": "meknes",
+    "lat": 33.89783,
+    "lng": -5.534627,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-meknes-riad-el-menzeh",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Meknès Riad El Menzeh",
+      "fr": "FastVolt – Afriquia Meknès Riad El Menzeh",
+      "en": "FastVolt – Afriquia Meknès Riad El Menzeh"
+    },
+    "address": {
+      "ar": "Afriquia Meknès Riad El Menzeh, Médina",
+      "fr": "Afriquia Meknès Riad El Menzeh, Médina",
+      "en": "Afriquia Meknès Riad El Menzeh, Médina"
+    },
+    "city": "meknes",
+    "lat": 33.840241,
+    "lng": -5.521741,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-al-boustane-adm-bouzn",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Al Boustane ADM (Bouznika)",
+      "fr": "FastVolt – Afriquia Al Boustane ADM (Bouznika)",
+      "en": "FastVolt – Afriquia Al Boustane ADM (Bouznika)"
+    },
+    "address": {
+      "ar": "Bouznika",
+      "fr": "Bouznika",
+      "en": "Bouznika"
+    },
+    "city": null,
+    "lat": 33.777776,
+    "lng": -7.233264,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-ikea-zenata",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia IKEA Zenata",
+      "fr": "FastVolt – Afriquia IKEA Zenata",
+      "en": "FastVolt – Afriquia IKEA Zenata"
+    },
+    "address": {
+      "ar": "Zenata",
+      "fr": "Zenata",
+      "en": "Zenata"
+    },
+    "city": null,
+    "lat": 33.628083,
+    "lng": -7.461404,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 60,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-shell-recharge-shell-al-jazira",
+    "type": "charger",
+    "name": {
+      "ar": "Shell Al Jazira",
+      "fr": "Shell Al Jazira",
+      "en": "Shell Al Jazira"
+    },
+    "address": {
+      "ar": "Autoroute Rabat Vers Casa, Ben Slimane",
+      "fr": "Autoroute Rabat Vers Casa, Ben Slimane",
+      "en": "Autoroute Rabat Vers Casa, Ben Slimane"
+    },
+    "city": null,
+    "lat": 33.779558,
+    "lng": -7.232679,
+    "approx": false,
+    "charger": {
+      "category": "unknown",
+      "maxKw": null,
+      "operator": "Shell Recharge",
+      "sockets": [],
+      "access": "public",
+      "fee": null
+    },
+    "source": "find.shell.com",
+    "sourceUrl": "https://find.shell.com/ma/fuel/10125255-al-jazira",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-oujda-national-gaz",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Oujda National Gaz",
+      "fr": "FastVolt – Afriquia Oujda National Gaz",
+      "en": "FastVolt – Afriquia Oujda National Gaz"
+    },
+    "address": {
+      "ar": "Afriquia Oujda National Gaz AC1",
+      "fr": "Afriquia Oujda National Gaz AC1",
+      "en": "Afriquia Oujda National Gaz AC1"
+    },
+    "city": "oujda",
+    "lat": 34.727208,
+    "lng": -1.924145,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-technopole-oujda",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Technopole Oujda",
+      "fr": "FastVolt – Afriquia Technopole Oujda",
+      "en": "FastVolt – Afriquia Technopole Oujda"
+    },
+    "address": {
+      "ar": "Caïdat d'Angad, Oriental",
+      "fr": "Caïdat d'Angad, Oriental",
+      "en": "Caïdat d'Angad, Oriental"
+    },
+    "city": "oujda",
+    "lat": 34.771984,
+    "lng": -1.941953,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-rabat-al-melia",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Rabat Al Melia",
+      "fr": "FastVolt – Afriquia Rabat Al Melia",
+      "en": "FastVolt – Afriquia Rabat Al Melia"
+    },
+    "address": {
+      "ar": "Station Service Afriquia Al Melia Avenue Al Melia",
+      "fr": "Station Service Afriquia Al Melia Avenue Al Melia",
+      "en": "Station Service Afriquia Al Melia Avenue Al Melia"
+    },
+    "city": "rabat",
+    "lat": 33.969177,
+    "lng": -6.864167,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-fairmont-la-marina-rabat-sale",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Fairmont la Marina Rabat-Salé",
+      "fr": "FastVolt – Fairmont la Marina Rabat-Salé",
+      "en": "FastVolt – Fairmont la Marina Rabat-Salé"
+    },
+    "address": {
+      "ar": "Fairmont Residences La Marina Rabat-Sale Avenue de Fès, Bab al-Bahr",
+      "fr": "Fairmont Residences La Marina Rabat-Sale Avenue de Fès, Bab al-Bahr",
+      "en": "Fairmont Residences La Marina Rabat-Sale Avenue de Fès, Bab al-Bahr"
+    },
+    "city": "rabat",
+    "lat": 34.032387,
+    "lng": -6.829977,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-marjane-hay-riad-rabat",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Marjane Hay Riad (Rabat)",
+      "fr": "FastVolt – Marjane Hay Riad (Rabat)",
+      "en": "FastVolt – Marjane Hay Riad (Rabat)"
+    },
+    "address": {
+      "ar": "X43X+CG7",
+      "fr": "X43X+CG7",
+      "en": "X43X+CG7"
+    },
+    "city": "rabat",
+    "lat": 33.953816,
+    "lng": -6.851565,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-socozed-safi",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Socozed Safi",
+      "fr": "FastVolt – Afriquia Socozed Safi",
+      "en": "FastVolt – Afriquia Socozed Safi"
+    },
+    "address": {
+      "ar": "Station Service Afriquia Socozed Safi",
+      "fr": "Station Service Afriquia Socozed Safi",
+      "en": "Station Service Afriquia Socozed Safi"
+    },
+    "city": null,
+    "lat": 32.296565,
+    "lng": -9.192102,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-settat",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Settat",
+      "fr": "FastVolt – Afriquia ADM Settat",
+      "en": "FastVolt – Afriquia ADM Settat"
+    },
+    "address": {
+      "ar": "Afriquia aire de service Settat",
+      "fr": "Afriquia aire de service Settat",
+      "en": "Afriquia aire de service Settat"
+    },
+    "city": null,
+    "lat": 32.89763,
+    "lng": -7.668029,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-ksar-sghir",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Ksar Sghir",
+      "fr": "FastVolt – Afriquia ADM Ksar Sghir",
+      "en": "FastVolt – Afriquia ADM Ksar Sghir"
+    },
+    "address": {
+      "ar": "Staion-service afriquia ksar sghir Autoroute Port Tanger Med - Rabat",
+      "fr": "Staion-service afriquia ksar sghir Autoroute Port Tanger Med - Rabat",
+      "en": "Staion-service afriquia ksar sghir Autoroute Port Tanger Med - Rabat"
+    },
+    "city": "tanger",
+    "lat": 35.836073,
+    "lng": -5.556881,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-golf-tanger",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Golf (Tanger)",
+      "fr": "FastVolt – Afriquia Golf (Tanger)",
+      "en": "FastVolt – Afriquia Golf (Tanger)"
+    },
+    "address": {
+      "ar": "Afriquia Golf Tanger AC1",
+      "fr": "Afriquia Golf Tanger AC1",
+      "en": "Afriquia Golf Tanger AC1"
+    },
+    "city": "tanger",
+    "lat": 35.767959,
+    "lng": -5.859647,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-mnar-tanger",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Mnar Tanger",
+      "fr": "FastVolt – Afriquia Mnar Tanger",
+      "en": "FastVolt – Afriquia Mnar Tanger"
+    },
+    "address": {
+      "ar": "R734+2GV, Tangier, Morocco",
+      "fr": "R734+2GV, Tangier, Morocco",
+      "en": "R734+2GV, Tangier, Morocco"
+    },
+    "city": "tanger",
+    "lat": 35.802235,
+    "lng": -5.743448,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 100,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-zone-franche-tanger",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Zone Franche Tanger",
+      "fr": "FastVolt – Afriquia Zone Franche Tanger",
+      "en": "FastVolt – Afriquia Zone Franche Tanger"
+    },
+    "address": {
+      "ar": "P38W+G37",
+      "fr": "P38W+G37",
+      "en": "P38W+G37"
+    },
+    "city": "tanger",
+    "lat": 35.71611,
+    "lng": -5.905112,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-marjane-tanger",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Marjane Tanger",
+      "fr": "FastVolt – Marjane Tanger",
+      "en": "FastVolt – Marjane Tanger"
+    },
+    "address": {
+      "ar": "P5W3+5C9",
+      "fr": "P5W3+5C9",
+      "en": "P5W3+5C9"
+    },
+    "city": "tanger",
+    "lat": 35.745557,
+    "lng": -5.845953,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-parking-place-des-nations-tang",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Parking Place des Nations (Tanger)",
+      "fr": "FastVolt – Parking Place des Nations (Tanger)",
+      "en": "FastVolt – Parking Place des Nations (Tanger)"
+    },
+    "address": {
+      "ar": "Q5HW+6GH",
+      "fr": "Q5HW+6GH",
+      "en": "Q5HW+6GH"
+    },
+    "city": "tanger",
+    "lat": 35.777514,
+    "lng": -5.803488,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-imintanoute",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Imintanoute",
+      "fr": "FastVolt – Afriquia ADM Imintanoute",
+      "en": "FastVolt – Afriquia ADM Imintanoute"
+    },
+    "address": {
+      "ar": "Afriquia ADM Imintanout",
+      "fr": "Afriquia ADM Imintanout",
+      "en": "Afriquia ADM Imintanout"
+    },
+    "city": null,
+    "lat": 31.024737,
+    "lng": -9.023915,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-adm-msoun",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia ADM Msoun",
+      "fr": "FastVolt – Afriquia ADM Msoun",
+      "en": "FastVolt – Afriquia ADM Msoun"
+    },
+    "address": {
+      "ar": "Afriquia ADM Mssoun",
+      "fr": "Afriquia ADM Mssoun",
+      "en": "Afriquia ADM Mssoun"
+    },
+    "city": null,
+    "lat": 34.309809,
+    "lng": -3.747561,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-fnideq",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Fnideq",
+      "fr": "FastVolt – Afriquia Fnideq",
+      "en": "FastVolt – Afriquia Fnideq"
+    },
+    "address": {
+      "ar": "Afriquia",
+      "fr": "Afriquia",
+      "en": "Afriquia"
+    },
+    "city": null,
+    "lat": 35.833354,
+    "lng": -5.355552,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-marina-smir-m-diq",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Marina Smir (M'diq)",
+      "fr": "FastVolt – Afriquia Marina Smir (M'diq)",
+      "en": "FastVolt – Afriquia Marina Smir (M'diq)"
+    },
+    "address": {
+      "ar": "Oasis Cafe OC Marina N13",
+      "fr": "Oasis Cafe OC Marina N13",
+      "en": "Oasis Cafe OC Marina N13"
+    },
+    "city": null,
+    "lat": 35.7361,
+    "lng": -5.342738,
+    "approx": false,
+    "charger": {
+      "category": "AC",
+      "maxKw": 22,
+      "operator": "FastVolt",
+      "sockets": [
+        "Type 2"
+      ],
+      "access": "public",
+      "fee": "0.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "chg-fastvolt-fastvolt-afriquia-tetouan-shore",
+    "type": "charger",
+    "name": {
+      "ar": "FastVolt – Afriquia Tetouan Shore",
+      "fr": "FastVolt – Afriquia Tetouan Shore",
+      "en": "FastVolt – Afriquia Tetouan Shore"
+    },
+    "address": {
+      "ar": "Tetouan shore",
+      "fr": "Tetouan shore",
+      "en": "Tetouan shore"
+    },
+    "city": null,
+    "lat": 35.564015,
+    "lng": -5.486566,
+    "approx": false,
+    "charger": {
+      "category": "DC",
+      "maxKw": 50,
+      "operator": "FastVolt",
+      "sockets": [
+        "CCS2",
+        "Type 2",
+        "CHAdeMO"
+      ],
+      "access": "public",
+      "fee": "2.50 MAD/min"
+    },
+    "source": "fastvolt.ma",
+    "sourceUrl": "https://www.fastvolt.ma/carte",
+    "verifiedAt": "2026-12-01"
+  }
+]

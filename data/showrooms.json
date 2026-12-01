@@ -1,0 +1,297 @@
+[
+  {
+    "id": "casablanca-bahmad",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD الدار البيضاء باحماد",
+      "fr": "BYD Casablanca Ba Hmad",
+      "en": "BYD Casablanca Ba Hmad"
+    },
+    "address": {
+      "ar": "57، شارع باحماد، الدار البيضاء",
+      "fr": "57, Bd Bahmad, Casablanca",
+      "en": "57, Bd Bahmad, Casablanca"
+    },
+    "city": "casa",
+    "lat": 33.5973663,
+    "lng": -7.5834971,
+    "approx": false,
+    "phone": "+212801010010",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/skvXCtEBasETaYnJ8",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high (street number 57 vs 55 unresolved)",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "casablanca-corniche",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD الدار البيضاء الكورنيش",
+      "fr": "BYD Casablanca Corniche",
+      "en": "BYD Casablanca Corniche"
+    },
+    "address": {
+      "ar": "شارع الكورنيش، الدار البيضاء",
+      "fr": "Boulevard de la Corniche, Casablanca",
+      "en": "Boulevard de la Corniche, Casablanca"
+    },
+    "city": "casa",
+    "lat": 33.600344,
+    "lng": -7.6615859,
+    "approx": false,
+    "phone": "+212801010010",
+    "hours": null,
+    "services": [
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/PkzVf1kxEL3Cvrhh7",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "casablanca-bouskoura",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD بوسكورة",
+      "fr": "BYD Bouskoura",
+      "en": "BYD Bouskoura"
+    },
+    "address": {
+      "ar": "بوسكورة، الدار البيضاء",
+      "fr": "Bouskoura, Casablanca",
+      "en": "Bouskoura, Casablanca"
+    },
+    "city": "casa",
+    "lat": 33.4997717,
+    "lng": -7.6087963,
+    "approx": false,
+    "phone": "+212801010010",
+    "hours": null,
+    "services": [
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/Ukqrgc6aFkZWM36F6",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high for location / low for a postal address (none published)",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "rabat",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD الرباط",
+      "fr": "BYD Rabat",
+      "en": "BYD Rabat"
+    },
+    "address": {
+      "ar": "شارع الحسن الثاني، تجزئة فيتا رقم 40، الرباط",
+      "fr": "Avenue Hassan II, Lot Vita N°40, Rabat",
+      "en": "Avenue Hassan II, Lot Vita N°40, Rabat"
+    },
+    "city": "rabat",
+    "lat": 33.9945731,
+    "lng": -6.8630718,
+    "approx": false,
+    "phone": "+212801010010",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/zTyDtx8afYNQadra9",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high for pin / medium for street number",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "fes",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD فاس",
+      "fr": "BYD Fès",
+      "en": "BYD Fès"
+    },
+    "address": {
+      "ar": "المركز التجاري برج فاس، الطابق الأرضي، أكدال، فاس",
+      "fr": "Centre commercial Borj Fès, rez-de-chaussée, local N R8, arrondissement d'Agdal, Fès",
+      "en": "Centre commercial Borj Fès, rez-de-chaussée, local N R8, arrondissement d'Agdal, Fès"
+    },
+    "city": "fes",
+    "lat": 34.0459197,
+    "lng": -4.9948051,
+    "approx": true,
+    "phone": null,
+    "hours": null,
+    "services": [
+      "visit",
+      "test"
+    ],
+    "mapsUrl": null,
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "medium (existence: official listing; address: press only; coords approx)",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "marrakech",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD مراكش",
+      "fr": "BYD Marrakech",
+      "en": "BYD Marrakech"
+    },
+    "address": {
+      "ar": "الكيلومتر 11، الطريق الوطنية رقم 9، طريق الدار البيضاء، مراكش",
+      "fr": "Km 11, Route Nationale N°9 – Route de Casablanca, Marrakech",
+      "en": "Km 11, Route Nationale N°9 – Route de Casablanca, Marrakech"
+    },
+    "city": "marrakech",
+    "lat": 31.7157283,
+    "lng": -7.9827091,
+    "approx": false,
+    "phone": "+212801020020",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/6LK5DE84KspcLW4F8",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "tanger",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD طنجة",
+      "fr": "BYD Tanger",
+      "en": "BYD Tanger"
+    },
+    "address": {
+      "ar": "طريق طنجة الرباط، حجر النحل، اكزناية، طنجة",
+      "fr": "Route de Tanger/Rabat, Hjar Nhal, Gzenaya",
+      "en": "Route de Tanger/Rabat, Hjar Nhal, Gzenaya"
+    },
+    "city": "tanger",
+    "lat": 35.6849053,
+    "lng": -5.9181002,
+    "approx": false,
+    "phone": "+212801020020",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/S7N5uSMyGqiYzSoLA",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "oujda",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD وجدة",
+      "fr": "BYD Oujda",
+      "en": "BYD Oujda"
+    },
+    "address": {
+      "ar": "الكيلومتر 6، الطريق الوطنية رقم 2، تكنوبول وجدة",
+      "fr": "Km 6, Route Nationale N2, Technopole d'Oujda, Oujda 60000",
+      "en": "Km 6, Route Nationale N2, Technopole d'Oujda, Oujda 60000"
+    },
+    "city": "oujda",
+    "lat": 34.7681125,
+    "lng": -1.9402673,
+    "approx": false,
+    "phone": "+212801020020",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/9aWSVvwa4vJRW59j6",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "agadir",
+    "type": "showroom",
+    "name": {
+      "ar": "BYD أكادير",
+      "fr": "BYD Agadir",
+      "en": "BYD Agadir"
+    },
+    "address": {
+      "ar": "منطقة الملعب الكبير، الطريق الوطنية رقم 1، أكادير",
+      "fr": "Zone Grand Stade, Route N 1, Ida Outannan, Agadir",
+      "en": "Zone Grand Stade, Route N 1, Ida Outannan, Agadir"
+    },
+    "city": "agadir",
+    "lat": 30.4121751,
+    "lng": -9.5414296,
+    "approx": false,
+    "phone": "+212801020020",
+    "hours": null,
+    "services": [
+      "service",
+      "visit",
+      "test"
+    ],
+    "mapsUrl": "https://maps.app.goo.gl/oSpfpfwpMBzgBP3L7",
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://byd-maroc.com/reseau",
+    "confidence": "high",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "casablanca-lissasfa",
+    "type": "showroom",
+    "name": {
+      "ar": "أوتو نجمة ليساسفة (خدمة ما بعد البيع)",
+      "fr": "Auto Nejma Lissasfa (après-vente BYD)",
+      "en": "Auto Nejma Lissasfa (BYD after-sales)"
+    },
+    "address": {
+      "ar": "الكيلومتر 10، طريق الجديدة، الدار البيضاء",
+      "fr": "Km 10, Route d'El Jadida, Casablanca (CP 20230)",
+      "en": "Km 10, Route d'El Jadida, Casablanca (CP 20230)"
+    },
+    "city": "casa",
+    "lat": 33.52471974,
+    "lng": -7.68377148,
+    "approx": false,
+    "phone": "+212801020020",
+    "hours": null,
+    "services": [
+      "service"
+    ],
+    "mapsUrl": null,
+    "source": "byd-maroc.com / autonejma.ma",
+    "sourceUrl": "https://www.autonejma.ma/notre-reseau",
+    "confidence": "high for location / medium for BYD after-sales role",
+    "verifiedAt": "2026-12-01"
+  }
+]

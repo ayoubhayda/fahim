@@ -1,0 +1,1339 @@
+{
+  "verifiedAt": "2026-12-01",
+  "contacts": {
+    "byd_customer_line": {
+      "number": "0801 010 010",
+      "label_as_published": "Eco BYD : 0801 010 010",
+      "international_format_as_published": "+212801010010",
+      "source": "https://byd-maroc.com/ (header/footer, tel: links)"
+    },
+    "whatsapp": {
+      "number": "+212 801 010 010",
+      "link_as_published": "https://wa.me/212801010010?text=Bonjour",
+      "source": "https://byd-maroc.com/ (floating WhatsApp link on every page)",
+      "note": "Same number as the Eco BYD line; not tested."
+    },
+    "roadside_assistance": {
+      "number": "0522106456",
+      "name": "Assistance BYD Maroc",
+      "availability": "24h/24 et 7j/7, au Maroc comme à l'international",
+      "duration": "Incluse durant la garantie constructeur BYD de 6 ans",
+      "start": "'Depuis le 1er février' (year not stated on the page)",
+      "services": [
+        "Assistance technique par téléphone 24h/24 et 7j/7",
+        "Dépannage sur place et remorquage vers une concession BYD Auto Nejma ou un garage agréé",
+        "Transport des passagers vers domicile ou destination",
+        "Frais de gardiennage jusqu'à 1 000 MAD (si attente du remorquage)",
+        "Hébergement: jusqu'à 1 000 MAD/nuit au Maroc, 2 000 MAD/nuit à l'étranger, max 3 nuits (si réparation impossible le jour même)",
+        "Véhicule de remplacement: catégorie équivalente, max 5 jours, selon disponibilités",
+        "Organisation de rendez-vous en concession (Maroc)",
+        "Convoyage du véhicule vers concession BYD (Maroc, sur demande)",
+        "Avance de fonds pour réparations à l'étranger jusqu'à 10 000 MAD (sous conditions)",
+        "Rapatriement (étranger)"
+      ],
+      "conditions": "Incident à déclarer dès sa survenance et au plus tard dans un délai de cinq (5) jours, sauf force majeure. Exclusions: frais de réparation, carburant, péages, utilisations non conformes, compétitions; autres exclusions possibles.",
+      "source": "https://byd-maroc.com/assistance-byd"
+    },
+    "email": {
+      "address": "contact@byd-maroc.com",
+      "source": "https://byd-maroc.com/contacez-nous"
+    },
+    "customer_service_hours": {
+      "value": "Du lundi au samedi, de 9h00 à 18h00",
+      "source": "https://byd-maroc.com/contacez-nous"
+    },
+    "auto_nejma_group": {
+      "phone": "0801 020 020",
+      "head_office_phone": "+212 (0)5 22 65 09 90",
+      "fax": "+212 (0)5 22 65 08 25 (also shown as 0522 65 08 25)",
+      "address": "Km 10, Route d'El Jadida, CP 20230 Casablanca",
+      "head_office_hours": "Lundi - Vendredi 8h00 - 18h00; Samedi 9h00 - 13h00; Dimanche fermé",
+      "email": null,
+      "sources": [
+        "https://www.autonejma.ma/contact",
+        "https://byd-maroc.com/information-legales"
+      ]
+    },
+    "websites": {
+      "byd_morocco_official": "https://byd-maroc.com/",
+      "auto_nejma": "https://www.autonejma.ma/",
+      "note": "byd-maroc.com is linked from autonejma.ma's BYD brand page and its legal notice states it is the exclusive property of AUTO NEJMA MAROC. byd.com/ma, byd.com/ma-fr return 404; bydauto.ma does not resolve; byd.ma redirects to an unrelated site (ral.ma)."
+    },
+    "online_forms": {
+      "test_drive": "https://byd-maroc.com/test-drive",
+      "callback": "https://byd-maroc.com/je-souhaite-etre-rappele",
+      "complaint": "https://byd-maroc.com/reclamation",
+      "contact": "https://byd-maroc.com/contacez-nous"
+    },
+    "social": {
+      "facebook": "https://web.facebook.com/bydmaroc",
+      "instagram": "https://www.instagram.com/bydmaroc",
+      "linkedin": "https://www.linkedin.com/company/byd-maroc/",
+      "youtube": null,
+      "tiktok": null,
+      "x": null,
+      "source": "https://byd-maroc.com/ footer ('suivez-nous'); only these three are linked"
+    },
+    "denza_line_out_of_scope": {
+      "number": "0801 040 040",
+      "source": "https://www.autonejma.ma/notre-reseau"
+    }
+  },
+  "warranty": {
+    "vehicle": {
+      "years": 6,
+      "km": 150000,
+      "scope": "Morocco",
+      "evidence": [
+        {
+          "claim": "'garantie constructeur BYD de 6 ans' (no km stated)",
+          "source": "https://byd-maroc.com/assistance-byd",
+          "kind": "official"
+        },
+        {
+          "claim": "'garantie constructeur de 6 ans (ou 150.000 km) sur le véhicule' (Atto 3 Evo and Sealion 5)",
+          "source": "https://fr.le360.ma/lifestyle/byd-muscle-son-offensive-au-maroc-avec-deux-nouveaux-suv-atto-3-evo-et-sealion-5_SLMU4O3ZEZFVLG2W2PL6TFASIQ/",
+          "date": "2026-06-20",
+          "kind": "Moroccan press"
+        },
+        {
+          "claim": "'garantie véhicule de 6 ans ou 150 000 km'",
+          "source": "https://fr.hespress.com/478501-byd-lance-les-modeles-atto-3-evo-et-sealion-5-au-maroc.html",
+          "date": "2026-06-22",
+          "kind": "Moroccan press"
+        },
+        {
+          "claim": "'garantie de 6 ans ou 150.000 km pour le véhicule' (2023 launch range)",
+          "source": "https://lematin.ma/express/2023/voitures-electriques-byd-entree-marche-marocain/392146.html",
+          "date": "2023-07-13",
+          "kind": "Moroccan press"
+        }
+      ],
+      "confidence": "high for 6 years; 150,000 km is press-reported (consistent 2023-2026), not on the official site"
+    },
+    "traction_battery": {
+      "years": 8,
+      "km": 200000,
+      "soh_threshold_percent": null,
+      "scope": "Morocco - reported for the June 2026 launches (Atto 3 Evo, Sealion 5); not confirmed model by model",
+      "evidence": [
+        {
+          "claim": "'8 ans (ou 200.000 km) sur la batterie'",
+          "source": "https://fr.le360.ma/lifestyle/byd-muscle-son-offensive-au-maroc-avec-deux-nouveaux-suv-atto-3-evo-et-sealion-5_SLMU4O3ZEZFVLG2W2PL6TFASIQ/",
+          "date": "2026-06-20"
+        },
+        {
+          "claim": "'garantie batterie de 8 ans ou 200 000 km'",
+          "source": "https://fr.hespress.com/478501-byd-lance-les-modeles-atto-3-evo-et-sealion-5-au-maroc.html",
+          "date": "2026-06-22"
+        }
+      ],
+      "conflict": "At the 2023 market launch, Le Matin and wandaloo reported 8 years / 150,000 km for 'la batterie et le système de commande du moteur'. Whether 200,000 km applies retroactively or to every current model (Seagull, Atto 3, Seal, Han, Sealion 7, Seal U, Seal 5, Atto 2, Ti7) is not published.",
+      "confidence": "medium"
+    },
+    "drive_unit_motor": {
+      "years": 8,
+      "km": 150000,
+      "scope": "Morocco, 2023 press only ('batterie et système de commande du moteur' / 'commande du moteur')",
+      "sources": [
+        "https://lematin.ma/express/2023/voitures-electriques-byd-entree-marche-marocain/392146.html",
+        "https://www.wandaloo.com/autonews/byd/atto-3/le-chinois-byd-lance-sa-grande-offensive-electrique-au-maroc-/4124.html"
+      ],
+      "confidence": "low-medium (dated 2023; not restated in 2026 sources)"
+    },
+    "paint": {
+      "value": null,
+      "note": "No Moroccan or international figure verified."
+    },
+    "corrosion_perforation": {
+      "value": null,
+      "note": "No Moroccan figure published. International (France) figure below."
+    },
+    "differs_by_model": {
+      "value": null,
+      "note": "No Moroccan source differentiates by model. Official model pages and the 11 official brochures (byd-maroc.com/download/brochure/*) contain no warranty terms. BYD France states terms are 'selon modèle'."
+    },
+    "roadside_assistance_included": {
+      "value": true,
+      "detail": "Offered and included for the duration of the 6-year manufacturer warranty; see contacts.roadside_assistance",
+      "source": "https://byd-maroc.com/assistance-byd"
+    },
+    "international_reference": {
+      "flag": "international - BYD France / BYD Europe 2026 limited warranty manual; NOT confirmed for Morocco",
+      "base_coverage": "72 mois ou 150 000 km",
+      "traction_battery": "96 mois ou 250 000 km, SOH >= 70 %",
+      "drive_unit": "96 mois ou 150 000 km (moteur d'entraînement + contrôleur de moteur d'entraînement)",
+      "body_anti_corrosion_perforation": "144 mois, kilométrage illimité",
+      "certain_listed_parts": "48 mois ou 120 000 km (phares, suspension, système multimédia, amortisseurs, port de charge AC/DC, etc.)",
+      "12v_lead_starter_battery": "12 mois ou 20 000 km",
+      "charge_connector": "12 mois",
+      "paint": null,
+      "sources": [
+        "https://www.byd.com/material/byd-site/fr/pdfs/garantie/Manuel_de_garantie_limite%CC%81e_BYD-FR_2026.pdf",
+        "https://www.byd.com/fr/entretien-et-reparation/Garantie-constructeur"
+      ]
+    }
+  },
+  "service": {
+    "interval_km": 15000,
+    "interval_months": null,
+    "per_model": null,
+    "statement": "'un intervalle de révision fixé à 15.000 kilomètres' / 'un entretien tous les 15 000 km' - Auto Nejma network communication, June 2026, reported identically by several Moroccan outlets. No time-based interval (e.g. 12 months) and no per-model schedule is published in Morocco.",
+    "maintenance_cost": "Auto Nejma claims a maintenance cost below 0.14 DH/km",
+    "parts_availability": "95 % spare-parts availability (Auto Nejma claim)",
+    "other_services": [
+      "Pick-up service (home collection of the vehicle) with online payment",
+      "Service contracts with staggered payments"
+    ],
+    "official_owner_documentation": null,
+    "sources": [
+      "https://www.challenge.ma/auto-nejma-renforce-la-presence-de-byd-dans-quatre-grandes-villes-du-maroc-321207/",
+      "https://consonews.ma/lancements/auto-nejma-accelere-le-deploiement-du-reseau-byd-avec-quatre-nouvelles-implantations-au-maroc",
+      "https://www.wandaloo.com/autonews/byd/modele/le-reseau-byd-maroc-s-etend-a-casablanca-rabat-fes-et-oujda/4879.html",
+      "https://autoactu.ma/2026/07/21/byd-au-maroc-auto-nejma-multiplie-les-points-de-service-a-casablanca-rabat-fes-et-oujda/"
+    ],
+    "confidence": "medium-high for 15,000 km (press relaying an Auto Nejma release; not on byd-maroc.com)"
+  },
+  "energyPrices": {
+    "currency": "MAD (DH)",
+    "home_electricity": {
+      "tariff": "ONEE 'Usage domestique et éclairage privé' (basse tension), TTC, per kWh, monthly tiers",
+      "tiers": [
+        {
+          "band_kwh": "0-100",
+          "dh_per_kwh": 0.901
+        },
+        {
+          "band_kwh": "101-150",
+          "dh_per_kwh": 1.0732
+        },
+        {
+          "band_kwh": "151-200",
+          "dh_per_kwh": 1.0732
+        },
+        {
+          "band_kwh": "201-300",
+          "dh_per_kwh": 1.1676
+        },
+        {
+          "band_kwh": "301-500",
+          "dh_per_kwh": 1.3817
+        },
+        {
+          "band_kwh": ">500",
+          "dh_per_kwh": 1.5958
+        }
+      ],
+      "billing_mode": "Progressive up to 150 kWh/month; above 150 kWh 'selective' tariff (as described by the source)",
+      "suggested_calculator_default": "No single official figure; an EV household typically sits in the upper tiers (1.17-1.60 DH/kWh). Choose and label the default as an assumption.",
+      "date": "Page updated 2026-11-30, stating the grid in force in June 2026",
+      "source": "https://kherba.com/tarifs (third-party aggregator citing ONEE); same table at https://atlasrecharge.com/blog/recharger-chez-soi-maroc-cout-electricite-2026 (updated 2026-11-15, which cites kherba)",
+      "caveats": [
+        "Official ONEE tariff pages (one.org.ma) could not be opened (connection failure / error page), so the grid is NOT verified against an official publication.",
+        "VAT conflict: the source says 'TVA 18 % comprise'; challenge.ma (2026-06-10) says electricity VAT reached 20 % in 2026 with tax-inclusive retail prices held constant.",
+        "Tariffs of the regional distributors (SRM Casablanca-Settat ex-Lydec, SRM Rabat-Salé-Kénitra ex-Redal, etc.) were not verified; the source says they are 'très proches' of ONEE. Fixed fees and taxes on the bill are excluded.",
+        "A tariff reform by ANRE is reported as targeted for 2027."
+      ],
+      "confidence": "medium"
+    },
+    "public_dc_fast_charging": {
+      "official_operator_tariff_per_kwh": null,
+      "indicative_ranges_third_party": [
+        {
+          "type": "DC 50 kW (station-service)",
+          "dh_per_kwh": "3.5-5.0",
+          "source": "https://ovoiture.ma/articles/borne-recharge-maroc-carte/",
+          "date": "2026-05-29",
+          "note": "'Fourchettes indicatives observées en 2026', no source cited by the article"
+        },
+        {
+          "type": "DC ultra-rapide 100 kW+",
+          "dh_per_kwh": "5.0-7.0",
+          "source": "https://ovoiture.ma/articles/borne-recharge-maroc-carte/",
+          "date": "2026-05-29"
+        },
+        {
+          "type": "AC public 22 kW",
+          "dh_per_kwh": "2.0-3.0",
+          "source": "https://ovoiture.ma/articles/borne-recharge-maroc-carte/",
+          "date": "2026-05-29"
+        },
+        {
+          "type": "Public (general) / DC",
+          "dh_per_kwh": "2.5-4 general; DC 'peut atteindre 4 à 5'",
+          "source": "https://autovolt.ma/combien-coute-une-recharge-de-voiture-electrique-au-maroc/",
+          "date": "undated (c) 2026"
+        },
+        {
+          "type": "FastVolt (per-minute billing)",
+          "dh_per_min": "environ 2,5",
+          "source": "https://www.bornerecharge.ma/conseils-pour-ceux-qui-prendront-lautoroute-en-voiture-electrique-cet-ete-au-maroc/",
+          "date": "2025-07-13",
+          "note": "Same article: Shell and Total chargers free at some stations; Kilowatt free except Casablanca and Taza (~80 DH per full charge). Dated - may have changed."
+        }
+      ],
+      "caveats": "No Moroccan charging operator publishes a verifiable per-kWh DC tariff on a page that could be opened (fastvolt.ma is a JS app with no readable tariff). Several operators bill per minute or per session, and some chargers are free. Treat any single DH/kWh figure as an assumption.",
+      "confidence": "low"
+    },
+    "petrol_essence_sans_plomb": {
+      "dh_per_litre_indicative": 14.2,
+      "range": "about 14.10 (Le Matin) to about 14.20 (Médias24) average; Casablanca brand prices before the cut were Afriquia 14.59 / Shell 14.88 / TotalEnergies 15.08 (from 16 Nov), minus 0.50 on 1 Dec",
+      "effective_date": "2026-12-01",
+      "change": "-0.50 DH/L on 1 December 2026",
+      "sources": [
+        "https://medias24.com/2026/11/30/carburants-une-baisse-dun-dirham-sur-le-gasoil-des-ce-1er-decembre-1796975",
+        "https://lematin.ma/economie/prix-des-carburants-le-gasoil-baisse-de-1dh-et-lessence-de-50-centimes/378492",
+        "https://fr.le360.ma/economie/carburants-les-prix-repartent-a-la-baisse-des-lundi-le-gasoil-creuse-lecart-avec-lessence_SYNLY7ZWAVFEPITNTV6MWJRWI4/"
+      ],
+      "confidence": "medium-high (prices are free/unregulated, vary by brand and city, revised on the 1st and 16th)"
+    },
+    "diesel_gasoil": {
+      "dh_per_litre_indicative": 15.5,
+      "range": "15.20-15.75 in Casablanca (Médias24); 'avoisiner les 15,50' (Le Matin). Before the cut: Afriquia 16.20 / Shell 16.75 / TotalEnergies 16.70 (from 16 Nov)",
+      "effective_date": "2026-12-01",
+      "change": "-1.00 DH/L on 1 December 2026",
+      "sources": [
+        "https://medias24.com/2026/11/30/carburants-une-baisse-dun-dirham-sur-le-gasoil-des-ce-1er-decembre-1796975",
+        "https://lematin.ma/economie/prix-des-carburants-le-gasoil-baisse-de-1dh-et-lessence-de-50-centimes/378492",
+        "https://fr.le360.ma/economie/carburants-les-prix-repartent-a-la-baisse-des-lundi-le-gasoil-creuse-lecart-avec-lessence_SYNLY7ZWAVFEPITNTV6MWJRWI4/"
+      ],
+      "confidence": "medium-high",
+      "note": "Diesel is currently more expensive than petrol in Morocco (unusual; since 1 Nov 2026). Prices have moved by up to 1 DH per fortnight this autumn, so the calculator should let the value be updated."
+    }
+  },
+  "denza": [
+    {
+      "id": "denza-b5",
+      "name": "DENZA B5",
+      "powertrain": "PHEV",
+      "body_class": "SUV",
+      "starting_price_mad": 629900,
+      "trims": [
+        {
+          "name": "Excellence",
+          "price_mad": 629900
+        },
+        {
+          "name": "Signature",
+          "price_mad": 729900
+        }
+      ],
+      "notes": "578 ch, AWD, 1.5 turbo + two electric motors (Wandaloo). 31.8 kWh, up to 80 km electric, 780 km combined (Le Matin).",
+      "sources": [
+        "https://www.wandaloo.com/neuf/denza/b5/",
+        "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "denza-b8",
+      "name": "DENZA B8",
+      "powertrain": "PHEV",
+      "body_class": "large SUV",
+      "starting_price_mad": 869900,
+      "trims": [],
+      "notes": "612 ch (Wandaloo). Battery about 37 kWh, 100 km electric, over 820 km combined (Le Matin).",
+      "sources": [
+        "https://www.wandaloo.com/neuf/denza/",
+        "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "denza-d9",
+      "name": "DENZA D9",
+      "powertrain": "PHEV",
+      "body_class": "MPV",
+      "starting_price_mad": 889900,
+      "trims": [],
+      "notes": "Price from Le Matin only (2026-07-14). The D9 has a page on denza.ma but is NOT in Wandaloo's Denza price list on 2026-12-01, so its current price is unconfirmed. 210 km electric, up to 950 km combined (Le Matin).",
+      "sources": [
+        "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900",
+        "https://denza.ma/"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "denza-z9gt-phev",
+      "name": "DENZA Z9GT",
+      "powertrain": "PHEV",
+      "body_class": "grand tourer / shooting brake",
+      "starting_price_mad": 1075000,
+      "trims": [],
+      "notes": "775 ch per Wandaloo, 776 hp per Le Matin; 2.0 L petrol + three electric motors; 203 km electric (Le Matin).",
+      "sources": [
+        "https://www.wandaloo.com/neuf/denza/",
+        "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "denza-z9gt-ev",
+      "name": "DENZA Z9GT EV",
+      "powertrain": "EV",
+      "body_class": "grand tourer / shooting brake",
+      "starting_price_mad": 1119000,
+      "trims": [],
+      "notes": "1,156 ch; 600 km WLTP (Le Matin).",
+      "sources": [
+        "https://www.wandaloo.com/neuf/denza/",
+        "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "discontinued": [
+    {
+      "brand": "BYD",
+      "name": "Tang",
+      "powertrain": "EV",
+      "body_class": "large SUV (7 seats)",
+      "last_known_price_mad": 709900,
+      "launch_date_morocco": "2023-07",
+      "evidence": "byd-maroc.com/tang returns 404 (still present in the site's outdated sitemap.xml) and the model is gone from the official menu. Wandaloo redirects the Tang to its archive with 'n'est pas commercialisée au Maroc', last public price 709,900 DH (millésime 2026, 380 kW Flagship, 516 ch). Le Matin still listed it in the range on 2026-06-20, and L'Observateur counted 12 catalogue models in September 2026 against 11 on the official site today, so the removal is recent. No press article announcing the withdrawal was found.",
+      "sources": [
+        "https://byd-maroc.com/sitemap.xml",
+        "https://www.wandaloo.com/archive/byd/tang/",
+        "https://lematin.ma/automobile/atto-3-evo-et-sealion-5-byd-maroc-elargit-son-terrain-de-jeu/351602"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brand": "BYD",
+      "name": "T3",
+      "powertrain": "EV",
+      "body_class": "light commercial van (not a passenger car)",
+      "last_known_price_mad": null,
+      "launch_date_morocco": "2023-07",
+      "evidence": "Launched in July 2023 at 369,000 DH (Le Matin). byd-maroc.com/t3 returns 404 and it is absent from the menu. Out of scope for the passenger line-up; listed for completeness.",
+      "sources": [
+        "https://lematin.ma/express/2023/voitures-electriques-byd-entree-marche-marocain/392146.html",
+        "https://byd-maroc.com/sitemap.xml"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "unverified": {
+    "models": [
+      "TTC label: byd-maroc.com never prints 'TTC'. Prices are 'Prix conseillé', 'hors frais d'immatriculation'. Treat as public TTC list prices by convention only.",
+      "Trim prices for Sealion 7 Sport AWD (549,900) and Seal 5 DM-i Design (279,900) are NOT on the official site (no configurator data for these two models); they come from Wandaloo plus press.",
+      "Atto 3 'Active' at 409,000 DH appears only in official configurator data; Wandaloo lists only Confort and Design. Whether Active is really orderable is unconfirmed.",
+      "moteur.ma prices differ from the official site on every model (Seagull 195,100; Sealion 5 295,200; Atto 2 and Seal 5 261,200; Atto 3 419,000; Atto 3 EVO 357,300; Seal U 361,300; Ti7 461,500; Seal 471,300; Sealion 7 491,500; Han 661,500). The page does not explain its basis. Official prices were preferred. moteur.ma figures were read through an automated page summary, not raw HTML.",
+      "Seats: no official Moroccan document states the seat count except for the Ti7 (5). Seat counts for other models come from Wandaloo. Seagull and Seal seats are null because Wandaloo's values (5 and 4) look wrong.",
+      "Seagull 0-100 km/h: not published officially; Wandaloo's 4.9 s is implausible and was dropped.",
+      "Seagull 445 km: labelled 'WLTP urbain' by BYD Maroc but described as CLTC by Le Matin.",
+      "Width for Seal 5 DM-i and Seal U DM-i: null. Wandaloo's 206 cm and 208 cm appear to include mirrors; the official PDFs show dimensions only as images.",
+      "Dimensions for Han, Atto 3, Seal U DM-i, Seal 5 DM-i and Seal height come from Wandaloo in whole centimetres, so the mm values are approximations to the nearest 10 mm.",
+      "Atto 3 (original): official spec PDF is image-only, so battery capacity (60.5 kWh), top speed, boot and dimensions rest on Wandaloo. AC charging is quoted only as an optional 11 kW wallbox.",
+      "Han DC charging time: official PDF says both 34 min (cover) and 26 min (table) for 30-80%.",
+      "Seal 5 DM-i 0-100 km/h: 7.5 s (official page, PDF cover, press) vs 7.8 s (official PDF table).",
+      "Ti7: 483 ch vs 480 ch vs '300 kW'; fuel consumption 7.6 vs 6.6 l/100 km; AC 6.6 vs 7.6 kW; system torque unreadable. Ti7 is DM-p, not DM-i.",
+      "Sealion 5 DM-i: the 8.1 s (Design) 0-100 figure and the Confort/Design CO2 split rely on column order in the official PDF text extraction.",
+      "DC fast charging for Seal 5 DM-i, Atto 2 DM-i and Sealion 5 DM-i: none published (Type 2 AC port only).",
+      "Exact launch days: only months are confirmed for most models. Atto 3 EVO / Sealion 5 event on 2026-06-19 comes from a search snippet, not an opened page. Seagull launch coverage on snrtnews.com and Seal launch coverage on telquel.ma returned HTTP 403 and were not read.",
+      "Dolphin: never found on sale in Morocco despite a December 2023 announcement. The brief's hint that Dolphin is in the range could not be confirmed and appears wrong.",
+      "Tang: removal inferred from the official site and Wandaloo; no announcement found, and dealer stock may remain.",
+      "Upcoming BYD-brand models for Morocco: none found in any source opened (searches for Sealion 8, Shark, Dolphin Surf, Atto 2 EV, Seal 6 returned nothing for Morocco).",
+      "Warranty (6 years / 150,000 km vehicle; battery 8 years / 150,000 km, or 200,000 km on Atto 3 EVO, Sealion 5 and Ti7) is from Wandaloo only; official PDFs show '200.000 KM' as an image caption without readable context. Not included in model entries.",
+      "DENZA D9 current price: only from a July 2026 press article; absent from Wandaloo's Denza list. DENZA specs were not checked against an official spec sheet.",
+      "kifal.ma, largus.ma, autoplus.ma, medias24, le360 and challenge.ma were not opened; official site plus Wandaloo, moteur.ma and Le Matin already agreed on prices."
+    ],
+    "network": [
+      "Per-site opening hours for every BYD site (none published on byd-maroc.com or autonejma.ma; Google Maps listing data could not be read).",
+      "Site-specific direct phone numbers: official pages publish only the national lines 0801 010 010 (BYD) and 0801 020 020 (Auto Nejma). Tanger 0661993429 appears only on wandaloo.com (third party).",
+      "Fès: official street address, coordinates of the unit, phone, after-sales capability, and confirmation that it actually opened on/after 18 June 2026 (official site lists 'BYD Fès' with no address; address 'Borj Fès, RDC, local N R8, Agdal' is press-only; coordinates are mall-level approx).",
+      "Casablanca Ba Hmad street number: 57 (byd-maroc.com, press) vs 55 (autonejma.ma).",
+      "Rabat street number/lot of the BYD building (byd-maroc.com reuses 'Lot Vita N°40', which autonejma.ma assigns to the Mercedes site ~650 m away); status of the Rabat body shop.",
+      "Bouskoura postal address (only a Plus Code F9XR+WF is published).",
+      "Établissements Hakam (Rabat partner workshop): address, coordinates, phone, whether operational for BYD.",
+      "EV chargers at each site other than Agadir (and Agadir's figure dates from July 2025); charger power/connector types everywhere.",
+      "The '9 cities' claim: official data shows 9 showrooms in 7 cities.",
+      "Year in which Assistance BYD Maroc started ('Depuis le 1er février' - year not stated); whether it applies to vehicles delivered before that date.",
+      "WhatsApp number was taken from the wa.me link on byd-maroc.com; not tested for responsiveness.",
+      "Official warranty booklet for Morocco: km limit of the vehicle warranty (150,000 km is press-only), battery km limit per model (200,000 km reported for June 2026 launches vs 150,000 km in 2023), battery SOH threshold, drive-unit term in 2026, paint and anti-corrosion terms, model-by-model differences (Seagull vs Atto 3 vs Sealion etc.).",
+      "Time-based service interval (months) and per-model maintenance schedules; no BYD owner's manual for Morocco was found. The 15,000 km interval comes from press relaying Auto Nejma, not from byd-maroc.com.",
+      "Official ONEE / SRM residential tariff grid (official pages unreachable); VAT rate embedded in the TTC prices (18 % vs 20 %).",
+      "Any official per-kWh DC fast-charging tariff from a Moroccan operator (TotalEnergies, Afriquia, Vivo/Shell, FastVolt, Kilowatt, iSmart). A '4-6 MAD/kWh, ~5 MAD/kWh on TotalEnergies/ADM' figure from maroctl.com appeared only in search snippets and was not opened.",
+      "Exact pump prices by brand on 1 December 2026 (only indicative Casablanca ranges were published on 30 Nov; an 'Afriquia 15.20 diesel / 14.09 petrol' figure is arithmetic from le360's 16 Nov prices, not a quoted price).",
+      "Pages that returned HTTP 403 and were not read: telquel.ma (2025-08-29 BYD range article), medias24.com (2026-07-01 Atto 3 Evo article), leseco.ma (network expansion article).",
+      "YouTube / TikTok / X accounts: none linked from the official site."
+    ]
+  },
+  "sources": {
+    "models": [
+      {
+        "url": "https://byd-maroc.com/",
+        "title": "BYD Maroc (official site, owned by Auto Nejma)",
+        "what_it_supports": "Current 11-model line-up and 'À partir de' prices in the navigation menu; site ownership statement."
+      },
+      {
+        "url": "https://byd-maroc.com/configcar/seagull",
+        "title": "BYD Maroc configurator (one page per model: han, seal, atto3, seagull, byd-atto-3-evo, seal-u-dm-i, byd-atto-2-dm-i, byd-sealion-5-dm-i, byd-ti7)",
+        "what_it_supports": "Per-trim prices in MAD embedded as JSON; 'Tarif hors frais d'immatriculation'. No data for sealion-7 and byd-seal-5-dm-i."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/451502e04e9651dc92d823637964a36c586b83dd.pdf",
+        "title": "BYD Seagull specifications PDF (BYD Maroc)",
+        "what_it_supports": "Seagull specs."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/c34d5deafc9ec818346f570e697eac0f0d7038c6.pdf",
+        "title": "BYD Han specifications PDF (BYD Maroc)",
+        "what_it_supports": "Han specs."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/ed4b4e01939030c8eb3fa086c80edfed4ea8234a.pdf",
+        "title": "BYD Seal specifications PDF (BYD Maroc)",
+        "what_it_supports": "Seal specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/def280943de2cdb3dc7f36aaa396c537441a86eb.pdf",
+        "title": "BYD Sealion 7 specifications PDF (BYD Maroc)",
+        "what_it_supports": "Sealion 7 specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/d6c16522599cb8b414c24db0ab133e24be9e4769.pdf",
+        "title": "BYD Atto 3 EVO specifications PDF (BYD Maroc)",
+        "what_it_supports": "Atto 3 EVO specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/a755a6e0a7b70436693d92d4471e524c15eab4bf.pdf",
+        "title": "BYD Seal U specifications PDF (BYD Maroc)",
+        "what_it_supports": "Seal U DM-i specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/a54d437317a9c5211b697914ca0ba5715f5b9299.pdf",
+        "title": "BYD Seal 5 specifications PDF (BYD Maroc)",
+        "what_it_supports": "Seal 5 DM-i specs."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/2b48c8c53842af3f73eb17f309dfb7c1b1c0c5c3.pdf",
+        "title": "BYD Atto 2 specifications PDF (BYD Maroc)",
+        "what_it_supports": "Atto 2 DM-i specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/f271d866cad2bc0db663111f756611d34d82b57e.pdf",
+        "title": "BYD Sealion 5 specifications PDF (BYD Maroc)",
+        "what_it_supports": "Sealion 5 DM-i specs per trim."
+      },
+      {
+        "url": "https://byd-maroc.com/uploads/pages/fichiers/c9fc5c3a96b65edf1413a83af67a236b2cd5438d.pdf",
+        "title": "BYD Ti 7 DM-p specifications PDF (BYD Maroc)",
+        "what_it_supports": "Ti7 specs, DM-p designation, 5 seats, dimensions."
+      },
+      {
+        "url": "https://byd-maroc.com/atto3",
+        "title": "BYD Atto 3 page (BYD Maroc)",
+        "what_it_supports": "Atto 3 headline specs (204 CV, 310 Nm, 7.3 s, 420 km WLTP, DC 88 kW, 30-80% in 29 min)."
+      },
+      {
+        "url": "https://byd-maroc.com/sitemap.xml",
+        "title": "BYD Maroc sitemap (outdated)",
+        "what_it_supports": "Tang and T3 once had official pages; both now return 404."
+      },
+      {
+        "url": "https://www.autonejma.ma/actualites/lancement-du-byd-ti7",
+        "title": "Auto Nejma - Lancement du BYD TI7",
+        "what_it_supports": "Ti7 launch event 19-20 September 2026."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/byd/",
+        "title": "Wandaloo - BYD neuve Maroc",
+        "what_it_supports": "Independent confirmation of the 11-model line-up and all trim prices (identical to official)."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/byd/sealion-7/",
+        "title": "Wandaloo - BYD Sealion 7 prices",
+        "what_it_supports": "Sealion 7 Design RWD 489,900 and Sport AWD 549,900."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/byd/seal-5-phev/",
+        "title": "Wandaloo - BYD Seal 5 PHEV prices",
+        "what_it_supports": "Seal 5 Confort 259,900 and Design 279,900."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/byd/atto-3/fiche-technique/150-kw-confort/21467.html",
+        "title": "Wandaloo - Atto 3 technical sheet",
+        "what_it_supports": "Atto 3 battery, top speed, dimensions, boot, seats."
+      },
+      {
+        "url": "https://www.wandaloo.com/archive/byd/tang/",
+        "title": "Wandaloo archive - BYD Tang",
+        "what_it_supports": "Tang no longer sold; last price 709,900 DH."
+      },
+      {
+        "url": "https://www.wandaloo.com/archive/byd/dolphin/",
+        "title": "Wandaloo archive - BYD Dolphin",
+        "what_it_supports": "Dolphin not sold or referenced in Morocco."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/denza/",
+        "title": "Wandaloo - DENZA neuve Maroc",
+        "what_it_supports": "DENZA B5, B8, Z9GT, Z9GT EV prices."
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/denza/b5/",
+        "title": "Wandaloo - DENZA B5",
+        "what_it_supports": "B5 Excellence 629,900 and Signature 729,900."
+      },
+      {
+        "url": "https://denza.ma/",
+        "title": "DENZA Maroc",
+        "what_it_supports": "DENZA model list (Z9GT, D9, B5, B8); no prices."
+      },
+      {
+        "url": "https://www.moteur.ma/fr/neuf/voiture/byd/",
+        "title": "moteur.ma - BYD neuve au Maroc",
+        "what_it_supports": "Alternative (conflicting) starting prices; same 11 models; Tang absent from model cards."
+      },
+      {
+        "url": "https://lematin.ma/automobile/atto-3-evo-et-sealion-5-byd-maroc-elargit-son-terrain-de-jeu/351602",
+        "title": "Le Matin, 2026-06-20 - Atto 3 Evo et Sealion 5",
+        "what_it_supports": "June 2026 launch and launch prices; Tang still in range at 709,900 at that date."
+      },
+      {
+        "url": "https://fr.hespress.com/478501-byd-lance-les-modeles-atto-3-evo-et-sealion-5-au-maroc.html",
+        "title": "Hespress, 2026-06-22 - Atto 3 EVO et Sealion 5",
+        "what_it_supports": "Launch prices 355,900 and 299,900."
+      },
+      {
+        "url": "https://lematin.ma/automobile/byd-introduit-latto-2-dm-i-au-maroc/335527",
+        "title": "Le Matin, 2026-03-18 - Atto 2 DM-i",
+        "what_it_supports": "Atto 2 DM-i launch month and 259,900 launch price."
+      },
+      {
+        "url": "https://aujourdhui.ma/automobile/byd-devoile-latto-2-dm-i-au-maroc-la-nouvelle-reference-hybride-debarque-au-maroc",
+        "title": "Aujourd'hui Le Maroc, 2026-03-25 - Atto 2 DM-i",
+        "what_it_supports": "Atto 2 DM-i launch confirmation."
+      },
+      {
+        "url": "https://lematin.ma/automobile/la-byd-seal-5-phev-desormais-disponible-au-maroc/331725",
+        "title": "Le Matin, 2026-02-24 - Seal 5 PHEV",
+        "what_it_supports": "Seal 5 availability date and both trim prices."
+      },
+      {
+        "url": "https://www.lobservateur-automobiles.com/2026/09/12/byd-ti7-maroc-suv-hybride-auto-nejma/",
+        "title": "L'Observateur Automobiles, 2026-09-12 - Ti 7",
+        "what_it_supports": "Ti7 launch, 459,900 starting price, specs, '12 vehicles in catalogue'."
+      },
+      {
+        "url": "https://lobservateur.info/article/115854/auto/auto-expo-2025-auto-nejma-lance-le-byd-sealion-7-100-electrique-au-maroc",
+        "title": "L'Observateur, 2025-10-01 - Sealion 7 at Auto Expo 2025",
+        "what_it_supports": "Sealion 7 launch and both trim prices."
+      },
+      {
+        "url": "https://lematin.ma/automobile/byd-seagull-la-citadine-electrique-qui-veut-secouer-le-marche-marocain/268914",
+        "title": "Le Matin, 2025-03-18 - Seagull",
+        "what_it_supports": "Seagull launch month, 209,900 launch price, CLTC remark."
+      },
+      {
+        "url": "https://www.vh.ma/moteur/vh-moteur/le-byd-seal-u-dm-i-desormais-disponible-au-maroc/",
+        "title": "VH, 2024-06-20 - Seal U DM-i",
+        "what_it_supports": "Seal U DM-i launch month and prices."
+      },
+      {
+        "url": "https://lematin.ma/automobile/byd-elargit-sa-gamme-electrique-au-maroc-avec-la-nouvelle-seal/205583",
+        "title": "Le Matin, 2023-12-20 - Seal",
+        "what_it_supports": "Seal launch month and launch prices; Dolphin announced for May 2024."
+      },
+      {
+        "url": "https://lematin.ma/express/2023/voitures-electriques-byd-entree-marche-marocain/392146.html",
+        "title": "Le Matin, 2023-07-13 - BYD enters Morocco",
+        "what_it_supports": "Brand launch with Atto 3, Han, Tang, T3 and their launch prices."
+      },
+      {
+        "url": "https://lematin.ma/automobile/denza-debarque-au-maroc-avec-quatre-modeles-et-une-recharge-eclair/355900",
+        "title": "Le Matin, 2026-07-14 - Denza launch",
+        "what_it_supports": "DENZA launch, model prices incl. D9, Denza Z announced."
+      }
+    ],
+    "network": [
+      {
+        "url": "https://byd-maroc.com/reseau",
+        "title": "BYD Maroc - Réseau / Nos showrooms",
+        "what_it_supports": "Official list of 9 showrooms with addresses and Google Maps short links"
+      },
+      {
+        "url": "https://byd-maroc.com/reseaudata.xml",
+        "title": "BYD Maroc - map marker feed",
+        "what_it_supports": "Marker coordinates (found unreliable for Rabat, Marrakech, Oujda, Corniche; blank for Ba Hmad and Fès)"
+      },
+      {
+        "url": "https://maps.app.goo.gl/skvXCtEBasETaYnJ8",
+        "title": "Google Maps - BYD Casablanca Bahmad",
+        "what_it_supports": "Place pin 33.5973663,-7.5834971"
+      },
+      {
+        "url": "https://maps.app.goo.gl/PkzVf1kxEL3Cvrhh7",
+        "title": "Google Maps - BYD Casablanca Corniche / Auto Nejma",
+        "what_it_supports": "Place pin 33.600344,-7.6615859"
+      },
+      {
+        "url": "https://maps.app.goo.gl/Ukqrgc6aFkZWM36F6",
+        "title": "Google Maps - BYD (Bouskoura)",
+        "what_it_supports": "Place pin 33.4997717,-7.6087963"
+      },
+      {
+        "url": "https://maps.app.goo.gl/zTyDtx8afYNQadra9",
+        "title": "Google Maps - BYD Auto Nejma (Rabat)",
+        "what_it_supports": "Place pin 33.9945731,-6.8630718"
+      },
+      {
+        "url": "https://maps.app.goo.gl/6LK5DE84KspcLW4F8",
+        "title": "Google Maps - BYD Marrakech / Auto Nejma",
+        "what_it_supports": "Place pin 31.7157283,-7.9827091"
+      },
+      {
+        "url": "https://maps.app.goo.gl/S7N5uSMyGqiYzSoLA",
+        "title": "Google Maps - BYD Tanger / Auto Nejma",
+        "what_it_supports": "Place pin 35.6849053,-5.9181002"
+      },
+      {
+        "url": "https://maps.app.goo.gl/9aWSVvwa4vJRW59j6",
+        "title": "Google Maps - BYD Oujda / Auto Nejma",
+        "what_it_supports": "Place pin 34.7681125,-1.9402673"
+      },
+      {
+        "url": "https://maps.app.goo.gl/oSpfpfwpMBzgBP3L7",
+        "title": "Google Maps - BYD Agadir / Auto Nejma",
+        "what_it_supports": "Place pin 30.4121751,-9.5414296"
+      },
+      {
+        "url": "https://www.autonejma.ma/notre-reseau",
+        "title": "Auto Nejma - Notre Réseau",
+        "what_it_supports": "Embedded data for 13 group sites: names, addresses, phones, coordinates, per-brand showroom/atelier flags"
+      },
+      {
+        "url": "https://www.autonejma.ma/contact",
+        "title": "Auto Nejma - Contact",
+        "what_it_supports": "Group phone 0801 020 020, fax, head office address and hours, branch list incl. Fès"
+      },
+      {
+        "url": "https://www.autonejma.ma/nos-marques?brand=byd",
+        "title": "Auto Nejma - Nos marques: BYD",
+        "what_it_supports": "Confirms byd-maroc.com as the BYD brand site; exclusive distribution statement"
+      },
+      {
+        "url": "https://byd-maroc.com/",
+        "title": "BYD Maroc - official site",
+        "what_it_supports": "Eco BYD line 0801 010 010, WhatsApp link, social accounts, model range and prices"
+      },
+      {
+        "url": "https://byd-maroc.com/assistance-byd",
+        "title": "Assistance BYD Maroc",
+        "what_it_supports": "Roadside assistance number 0522106456, conditions, 6-year manufacturer warranty"
+      },
+      {
+        "url": "https://byd-maroc.com/contacez-nous",
+        "title": "BYD Maroc - Contact",
+        "what_it_supports": "contact@byd-maroc.com; customer service Mon-Sat 9h00-18h00"
+      },
+      {
+        "url": "https://byd-maroc.com/information-legales",
+        "title": "BYD Maroc - Informations légales",
+        "what_it_supports": "Site owned by AUTO NEJMA MAROC; head office address, phone, fax"
+      },
+      {
+        "url": "https://byd-maroc.com/test-drive",
+        "title": "BYD Maroc - Réserver un essai",
+        "what_it_supports": "Selectable sites incl. Fès; current model list"
+      },
+      {
+        "url": "https://byd-maroc.com/reclamation",
+        "title": "BYD Maroc - Réclamation",
+        "what_it_supports": "Selectable sites incl. Casablanca Lissasfa"
+      },
+      {
+        "url": "https://www.wandaloo.com/neuf/maroc/concessionnaire/byd/0,0,1.html",
+        "title": "wandaloo - Distributeurs et concessionnaires BYD au Maroc",
+        "what_it_supports": "Third-party dealer directory (5 sites, phones incl. Tanger 0661993429)"
+      },
+      {
+        "url": "https://www.challenge.ma/auto-nejma-renforce-la-presence-de-byd-dans-quatre-grandes-villes-du-maroc-321207/",
+        "title": "Challenge - Auto Nejma renforce la présence de BYD dans quatre grandes villes (2026-06-13)",
+        "what_it_supports": "Bahmad 2,000 m2 / 23 bays, Rabat, Fès 18 June, Oujda Km 6 RN2, Hakam partner, 15,000 km interval, <0.14 DH/km, 95 % parts"
+      },
+      {
+        "url": "https://lematin.ma/automobile/auto-nejma-accelere-le-deploiement-du-reseau-byd-au-maroc/350563",
+        "title": "Le Matin - Auto Nejma accélère le déploiement du réseau BYD (2026-06-14)",
+        "what_it_supports": "Same network expansion facts; Rabat 9 + 8 bays"
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/byd/modele/le-reseau-byd-maroc-s-etend-a-casablanca-rabat-fes-et-oujda/4879.html",
+        "title": "wandaloo - Le réseau BYD Maroc s'étend (2026-06-14)",
+        "what_it_supports": "57 Boulevard Bahmad; Oujda opened; service commitments"
+      },
+      {
+        "url": "https://consonews.ma/lancements/auto-nejma-accelere-le-deploiement-du-reseau-byd-avec-quatre-nouvelles-implantations-au-maroc",
+        "title": "Consonews - quatre nouvelles implantations (2026-06-16)",
+        "what_it_supports": "15,000 km service interval wording; site statuses"
+      },
+      {
+        "url": "https://autoactu.ma/2026/07/21/byd-au-maroc-auto-nejma-multiplie-les-points-de-service-a-casablanca-rabat-fes-et-oujda/",
+        "title": "AutoActu - Auto Nejma multiplie les points de service (2026-07-21)",
+        "what_it_supports": "Rabat showroom opened; service interval; Hakam"
+      },
+      {
+        "url": "https://www.leguideauto.ma/le-mag/l-actualite/reseau-byd-maroc-2026-nouveaux-showrooms-et-centres-sav-a-casablanca-rabat-fes-et-oujda/H5YLJeaV44",
+        "title": "Le Guide Auto - Réseau BYD Maroc 2026 (2026-06-13)",
+        "what_it_supports": "Fès address: Borj Fès, RDC, local N R8, Agdal; Bouskoura 'à côté de BO Village'"
+      },
+      {
+        "url": "https://www.lavieeco.com/affaires/entreprises/agadir-auto-nejma-investit-90-mdh-dans-une-nouvelle-succursale/",
+        "title": "La Vie Éco - Agadir: Auto Nejma investit 90 MDH (2025-07-11)",
+        "what_it_supports": "Agadir site: 12,000 m2, BYD flagship, 12 chargers (4 public), 16 bays"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/search?format=json&q=Borj%20Fez&countrycodes=ma",
+        "title": "OSM Nominatim - Borj Fez",
+        "what_it_supports": "Approx coordinates of the Borj Fès mall (34.0459197,-4.9948051); reverse geocoding cross-checks of all other pins"
+      },
+      {
+        "url": "https://fr.le360.ma/lifestyle/byd-muscle-son-offensive-au-maroc-avec-deux-nouveaux-suv-atto-3-evo-et-sealion-5_SLMU4O3ZEZFVLG2W2PL6TFASIQ/",
+        "title": "Le360 - BYD: Atto 3 Evo et Sealion 5 (2026-06-20)",
+        "what_it_supports": "Warranty 6 yr/150,000 km vehicle, 8 yr/200,000 km battery; network cities"
+      },
+      {
+        "url": "https://fr.hespress.com/478501-byd-lance-les-modeles-atto-3-evo-et-sealion-5-au-maroc.html",
+        "title": "Hespress - BYD lance Atto 3 Evo et Sealion 5 (2026-06-22)",
+        "what_it_supports": "Same warranty terms; network in 7 cities"
+      },
+      {
+        "url": "https://lematin.ma/express/2023/voitures-electriques-byd-entree-marche-marocain/392146.html",
+        "title": "Le Matin - entrée de BYD sur le marché marocain (2023-07-13)",
+        "what_it_supports": "2023 warranty: 6 yr/150,000 km vehicle; 8 yr/150,000 km battery + motor control; 7 kW wallbox included (2023)"
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/byd/atto-3/le-chinois-byd-lance-sa-grande-offensive-electrique-au-maroc-/4124.html",
+        "title": "wandaloo - BYD lance son offensive au Maroc (2023-07-15)",
+        "what_it_supports": "Same 2023 warranty terms"
+      },
+      {
+        "url": "https://www.byd.com/material/byd-site/fr/pdfs/garantie/Manuel_de_garantie_limite%CC%81e_BYD-FR_2026.pdf",
+        "title": "BYD France - Manuel de garantie limitée 2026",
+        "what_it_supports": "INTERNATIONAL reference: 72 mo/150,000 km base; battery 96 mo/250,000 km SOH>=70 %; drive unit 96 mo/150,000 km; anti-corrosion 144 mo"
+      },
+      {
+        "url": "https://www.byd.com/fr/entretien-et-reparation/Garantie-constructeur",
+        "title": "BYD France - Garantie constructeur",
+        "what_it_supports": "INTERNATIONAL reference; terms 'selon modèle'"
+      },
+      {
+        "url": "https://kherba.com/tarifs",
+        "title": "Kherba - Prix de l'électricité au Maroc (updated 2026-11-30)",
+        "what_it_supports": "ONEE residential tiers 0.9010-1.5958 DH/kWh TTC (third-party)"
+      },
+      {
+        "url": "https://atlasrecharge.com/blog/recharger-chez-soi-maroc-cout-electricite-2026",
+        "title": "Atlas Recharge - Recharger chez soi au Maroc (updated 2026-11-15)",
+        "what_it_supports": "Same tier table (cites kherba)"
+      },
+      {
+        "url": "https://www.challenge.ma/le-vrai-cout-de-lelectricite-au-maroc-321054/",
+        "title": "Challenge - Le vrai coût de l'électricité au Maroc (2026-06-10)",
+        "what_it_supports": "Electricity VAT path 14->16->18->20 % (2026) with TTC prices held constant"
+      },
+      {
+        "url": "https://ovoiture.ma/articles/borne-recharge-maroc-carte/",
+        "title": "O'Voiture - Bornes de recharge au Maroc (2026-05-29)",
+        "what_it_supports": "Indicative public AC/DC price ranges per kWh"
+      },
+      {
+        "url": "https://autovolt.ma/combien-coute-une-recharge-de-voiture-electrique-au-maroc/",
+        "title": "Autovolt - Combien coûte une recharge au Maroc",
+        "what_it_supports": "Indicative public charging ranges (unsourced)"
+      },
+      {
+        "url": "https://www.bornerecharge.ma/conseils-pour-ceux-qui-prendront-lautoroute-en-voiture-electrique-cet-ete-au-maroc/",
+        "title": "bornerecharge.ma - conseils autoroute (2025-07-13)",
+        "what_it_supports": "FastVolt ~2.5 DH/min; some Shell/Total/Kilowatt chargers free"
+      },
+      {
+        "url": "https://medias24.com/2026/11/30/carburants-une-baisse-dun-dirham-sur-le-gasoil-des-ce-1er-decembre-1796975",
+        "title": "Médias24 - Le gasoil baisse de 1 DH et l'essence de 50 centimes ce 1er décembre (2026-11-30)",
+        "what_it_supports": "Diesel 15.20-15.75 DH/L in Casablanca, petrol ~14.20 DH/L from 1 Dec 2026"
+      },
+      {
+        "url": "https://lematin.ma/economie/prix-des-carburants-le-gasoil-baisse-de-1dh-et-lessence-de-50-centimes/378492",
+        "title": "Le Matin - Prix des carburants (2026-11-30)",
+        "what_it_supports": "Diesel ~15.50, petrol ~14.10 DH/L from 1 Dec 2026"
+      },
+      {
+        "url": "https://fr.le360.ma/economie/carburants-les-prix-repartent-a-la-baisse-des-lundi-le-gasoil-creuse-lecart-avec-lessence_SYNLY7ZWAVFEPITNTV6MWJRWI4/",
+        "title": "Le360 - Carburants (2026-11-15)",
+        "what_it_supports": "Brand prices in Casablanca from 16 Nov 2026 (baseline before the 1 Dec cut)"
+      }
+    ]
+  },
+  "charging": {
+    "networks": [
+      {
+        "name": "FastVolt",
+        "official_name": "FastVolt (operator brand of Afrimobility, Akwa Group)",
+        "website": "https://www.fastvolt.ma",
+        "app": "FastVolt — Android package ma.fastgo, iOS App Store",
+        "connector_types": [
+          "CCS2 (DC, tethered)",
+          "Type 2 (AC socket, bring cable)",
+          "CHAdeMO on some older tri-standard units (FAQ says not network-wide)"
+        ],
+        "typical_power_kw": "DC 50–100 (one 360 kW unit reported at Al Boustane/Bouznika, Dec 2025); AC 22",
+        "published_price": {
+          "text": "Pay per minute: DC 2.50 MAD/min; AC 0.50 MAD/min ('parking avec recharge'). Prepaid wallet, minimum top-up 50 MAD. No per-kWh price (operators bill time/parking because only ONEE and régies may sell electricity).",
+          "dc_mad_per_min": 2.5,
+          "ac_mad_per_min": 0.5,
+          "as_of": "2026-12-01",
+          "url": "https://www.fastvolt.ma/HowIts",
+          "corroboration": "Le360 21 Jul 2024: an operator charges 2.5 DH/min fast and 0.5 DH/min AC, in 30-minute increments."
+        },
+        "stations_claimed": "65 stations, 56 DC chargers (50–100 kW), 47 AC chargers (22 kW), 200+ connectors (Wandaloo, 24 Dec 2025); ~100 more chargers planned",
+        "stations_in_dataset": 62,
+        "coverage": "Afriquia service stations in major cities and on the motorway network (A1 Rabat–Tanger, A3/A5 Casablanca–Rabat, A7 Casablanca–Marrakech–Agadir, A2 east to Oujda), malls (Morocco Mall, Marjane Hay Riad/Californie/Tanger, Marina Shopping, La Promenade), hotels (Fairmont, Michlifen).",
+        "byd_compatibility": "Yes — CCS2 for DC, Type 2 for AC.",
+        "source_urls": [
+          "https://www.fastvolt.ma/carte",
+          "https://www.fastvolt.ma/FAQ",
+          "https://www.wandaloo.com/autonews/marque/modele/fastvolt-introduit-la-borne-de-recharge-ultra-rapide-de-360-kw--une-premiere-au-maroc/4774.html"
+        ],
+        "notes": "Station list extracted from the website's own page data (fastvolt.ma/api/pages → 'carte'): 100 charger records, of which 3 are test/reserve units without connectors (dropped); 97 chargers grouped into 62 sites. Support: contactus@fastvolt.ma, 7/7 08:00–20:00."
+      },
+      {
+        "name": "Tesla Supercharger",
+        "official_name": "Tesla Supercharger",
+        "website": "https://www.tesla.com/findus/list/superchargers/Morocco",
+        "app": "Tesla app",
+        "connector_types": [
+          "CCS2",
+          "Tesla Type 2 (DC)"
+        ],
+        "typical_power_kw": "up to 150 (V2 stalls; supercharge.info lists 130)",
+        "published_price": null,
+        "published_price_note": "No published MAD/kWh price found; Tesla shows prices only in-app/in-car.",
+        "stations_claimed": "6 open sites × 4 stalls (Casablanca, Tanger, Rabat, Marrakech, Agadir, Fès); 7 more sites at 'plan' status on supercharge.info",
+        "stations_in_dataset": 6,
+        "coverage": "Hotel/retail car parks in Casablanca (Onomo Hotel), Tanger (Hilton Al Houara), Rabat (Sofitel Jardin des Roses), Marrakech (Sofitel), Agadir (Sofitel Thalassa), Fès (Kitea, Route de Sefrou).",
+        "byd_compatibility": "No, as far as could be established: supercharge.info flags all Moroccan sites otherEVs=false (Tesla-only). Not confirmed on tesla.com (HTTP 403 to automated access).",
+        "source_urls": [
+          "https://supercharge.info/service/supercharge/allSites",
+          "https://www.tesla.com/findus/list/superchargers/Morocco",
+          "https://www.electrive.com/2026/02/06/tesla-opens-first-african-location-in-morocco/"
+        ],
+        "notes": "Tesla destination chargers in Morocco: no list could be retrieved (tesla.com blocked); none in dataset."
+      },
+      {
+        "name": "Shell Recharge (Vivo Energy Maroc)",
+        "official_name": "Shell Recharge, operated by Vivo Energy Maroc",
+        "website": "https://find.shell.com/ma",
+        "app": null,
+        "connector_types": null,
+        "typical_power_kw": null,
+        "published_price": null,
+        "published_price_note": "No price published.",
+        "stations_claimed": "2 of 426 Shell stations in Morocco are flagged 'with EV' in Shell's locator (Al Jazira motorway station; Exit Casa, Route de Bouskoura)",
+        "stations_in_dataset": 2,
+        "coverage": "A1/A3 Rabat–Casablanca motorway (Al Jazira, El Mansouria/Benslimane) and Casablanca south exit (N11 Route de Bouskoura).",
+        "byd_compatibility": "Unknown — connectors not published.",
+        "source_urls": [
+          "https://find.shell.com/ma/fuel/10125255-al-jazira",
+          "https://find.shell.com/ma/fuel/10125251-exit-casa",
+          "https://www.wandaloo.com/autonews/marque/modele/la-station-service-shell-al-jazira-recoit-la-premiere-certification-hqe-en-afrique/4646.html"
+        ],
+        "notes": "Vivo Energy Maroc launched Morocco's first public AC charger with EV-Box in 2016 (7–22 kW) and signed an MoU with Green Energy Park in April 2023."
+      },
+      {
+        "name": "Kilowatt",
+        "official_name": "Kilowatt (kilowatt.ma)",
+        "website": "https://kilowatt.ma (offline on 2026-12-01: HTTP 404 hosting placeholder)",
+        "app": "The site advertised a mobile app; not verified",
+        "connector_types": null,
+        "typical_power_kw": null,
+        "published_price": null,
+        "published_price_note": "No official price found. Blog claims that Kilowatt chargers are free are not corroborated by the operator.",
+        "stations_claimed": "'89 points de recharge disponibles' (search-engine snippet of kilowatt.ma, 2026); '94 points on 40 sites' (AutoActu, 10 Jan 2026)",
+        "stations_in_dataset": 0,
+        "coverage": "Claimed national (partner venues: hotels, public/private sites). Not verifiable.",
+        "byd_compatibility": "Unknown.",
+        "source_urls": [
+          "https://kilowatt.ma/",
+          "https://web.archive.org/web/20251128163527/https://kilowatt.ma/",
+          "https://autoactu.ma/2026/01/10/bornes-recharge-maroc-carte-villes-conseils-2026/"
+        ],
+        "notes": "Archived site code shows the map was fed by /api/charging-stations (not archived). Contact address shown in search results: ali@kilowatt.ma."
+      },
+      {
+        "name": "TotalEnergies Maroc",
+        "official_name": "TotalEnergies Marketing Maroc",
+        "website": "https://totalenergies.ma",
+        "app": null,
+        "connector_types": null,
+        "typical_power_kw": "22–50 (2018 announcement)",
+        "published_price": null,
+        "published_price_note": "No published price. Reported as free in 2024 (Telquel, via search summary — article not opened).",
+        "stations_claimed": "15 chargers in 2018 (10 motorway stations Tanger–Agadir + city stations)",
+        "stations_in_dataset": 0,
+        "coverage": "Unknown today; official locator has no EV filter for Morocco.",
+        "byd_compatibility": "Unknown.",
+        "source_urls": [
+          "https://www.wandaloo.com/autonews/marque/modele/15-stations-service-total-maroc-dotees-de-bornes-de-recharge-electriques/2353.html",
+          "https://totalenergies.ma/trouver-une-station-service-totalenergies"
+        ],
+        "notes": "See unverified[]."
+      },
+      {
+        "name": "Green Miles (IRESEN / Green Energy Park)",
+        "official_name": "Green Miles — IRESEN with Schneider Electric and Autoroutes du Maroc",
+        "website": null,
+        "app": null,
+        "connector_types": null,
+        "typical_power_kw": "'different powers' (not specified)",
+        "published_price": null,
+        "stations_claimed": "37 charging units / 74 points (2018)",
+        "stations_in_dataset": 0,
+        "coverage": "Rest areas ~every 60 km on Tanger–Agadir (2018). Current operational status unknown; many Afriquia motorway sites are now run by FastVolt.",
+        "byd_compatibility": "Unknown.",
+        "source_urls": [
+          "https://fnh.ma/article/developpement-durable/adm-installation-des-premieres-bornes-pour-la-recharge-des-vehicules-electriques"
+        ],
+        "notes": "Later phase 'GreenMiles – Cities' (2021) donated iSmart AC chargers to selected applicants."
+      },
+      {
+        "name": "iSmart / EV I-Smart",
+        "official_name": "iSmart (Green Energy Park / IRESEN design; EV I-Smart, Benguerir)",
+        "website": null,
+        "app": null,
+        "connector_types": [
+          "Type 2 (AC)"
+        ],
+        "typical_power_kw": "AC 7–22",
+        "published_price": null,
+        "stations_claimed": "Hardware maker, not a public charging network: ~200 AC units sold by mid-2024 (Le360)",
+        "stations_in_dataset": 0,
+        "coverage": "n/a",
+        "byd_compatibility": "AC Type 2 units are compatible in principle.",
+        "source_urls": [
+          "https://fr.le360.ma/economie/bornes-de-recharge-pour-ve-pourquoi-le-maroc-doit-monter-en-charge-pour-accelerer-son-virage_W7SQPEJWKFG4HIE7IQKXMO2MDQ/"
+        ],
+        "notes": "www.ismart.ma timed out on 2026-12-01."
+      },
+      {
+        "name": "Autoroutes du Maroc (ADM)",
+        "official_name": "Société Nationale des Autoroutes du Maroc",
+        "website": "https://www.adm.co.ma",
+        "app": null,
+        "connector_types": null,
+        "typical_power_kw": null,
+        "published_price": null,
+        "stations_claimed": "No ADM-published list of equipped rest areas found",
+        "stations_in_dataset": 15,
+        "coverage": "ADM does not operate chargers itself; chargers on its rest areas belong to the fuel-station concessionaires (FastVolt at Afriquia 'ADM' sites, Shell Al Jazira).",
+        "byd_compatibility": "See FastVolt.",
+        "source_urls": [
+          "https://www.fastvolt.ma/carte"
+        ],
+        "notes": "FastVolt sites whose name contains 'ADM' are motorway service areas."
+      },
+      {
+        "name": "Winxo",
+        "official_name": "Winxo",
+        "website": "https://winxo.com",
+        "app": null,
+        "connector_types": null,
+        "typical_power_kw": null,
+        "published_price": null,
+        "stations_claimed": "None published",
+        "stations_in_dataset": 0,
+        "coverage": "No EV charging documented on winxo.com.",
+        "byd_compatibility": "Unknown.",
+        "source_urls": [
+          "https://winxo.com/"
+        ],
+        "notes": "See unverified[]."
+      },
+      {
+        "name": "BYD / Auto Nejma / Denza",
+        "official_name": "Auto Nejma Maroc (BYD and Denza importer)",
+        "website": "https://byd-maroc.com",
+        "app": null,
+        "connector_types": [
+          "CCS2"
+        ],
+        "typical_power_kw": "Flash Charging announced up to 1,500 kW (not located)",
+        "published_price": null,
+        "published_price_note": "Free charging for Denza customers was announced (search summary); no tariff published.",
+        "stations_claimed": "None published",
+        "stations_in_dataset": 0,
+        "coverage": "9 BYD showrooms listed; no public charging documented. Home wallbox (7 kW, later 11/22 kW) bundled with vehicles at launch in 2023 (Le Matin, via search summary).",
+        "byd_compatibility": "n/a",
+        "source_urls": [
+          "https://byd-maroc.com/reseau",
+          "https://www.wandaloo.com/autonews/denza/modele/le-flash-charging-et-4-modeles-pour-signer-l-arrivee-de-denza-au-maroc/4908.html"
+        ],
+        "notes": "BYD assistance line: 0801 010 010."
+      }
+    ],
+    "bydPlugStandard": {
+      "ac": "Type 2 (IEC 62196-2), via the upper part of the CCS2 inlet",
+      "dc": "CCS2 (Combo 2)",
+      "verified": true,
+      "evidence": "Official BYD Maroc (Auto Nejma) spec sheets downloaded from byd-maroc.com on 2026-12-01 all state 'Port de charge: CCS2'.",
+      "models": [
+        {
+          "model": "BYD Seagull",
+          "port": "CCS2",
+          "ac_max_kw": 7,
+          "dc_max_kw": 40,
+          "source_url": "https://byd-maroc.com/download/brochure/seagull"
+        },
+        {
+          "model": "BYD Seal",
+          "port": "CCS2",
+          "ac_max_kw": 11,
+          "dc_max_kw": 150,
+          "source_url": "https://byd-maroc.com/download/brochure/seal"
+        },
+        {
+          "model": "BYD Han",
+          "port": "CCS2",
+          "ac_max_kw": 11,
+          "dc_max_kw": 120,
+          "source_url": "https://byd-maroc.com/download/brochure/han"
+        },
+        {
+          "model": "BYD Sealion 7",
+          "port": "CCS2",
+          "ac_max_kw": 11,
+          "dc_max_kw": null,
+          "source_url": "https://byd-maroc.com/download/brochure/sealion-7"
+        },
+        {
+          "model": "BYD Atto 3 Evo",
+          "port": "CCS2",
+          "ac_max_kw": 11,
+          "dc_max_kw": 220,
+          "source_url": "https://byd-maroc.com/uploads/pages/fichiers/d6c16522599cb8b414c24db0ab133e24be9e4769.pdf"
+        }
+      ],
+      "not_checked": "Atto 3 (2023) brochure text could not be parsed; PHEV/DM-i models (Seal U, Seal 5, Atto 2 DM-i, Sealion 5, Ti7) were not checked — DM-i hybrids may be AC-only or have limited DC, so do not assume DC fast-charge for them.",
+      "compatibility_rule": "Mark a station BYD-compatible if it has CCS2 (DC) or Type 2 (AC). CHAdeMO-only outlets are not usable. Tesla Superchargers in Morocco are not confirmed open to non-Tesla cars.",
+      "note": "The CCS2 inlet accepts both a Type 2 AC plug and a CCS2 DC plug. At AC posts with a socket (most FastVolt AC units) the driver must bring a Type 2 cable."
+    },
+    "license": "© OpenStreetMap contributors, ODbL 1.0",
+    "licenseNotes": "OSM-derived records (source:'osm') are ODbL — attribution required, share-alike on derived databases. FastVolt and Shell records are facts taken from the operators' own public station finders (no open licence stated — cite the operator and consider asking for permission before bulk redistribution). Tesla enrichment comes from supercharge.info community data. Electromaps data was not copied.",
+    "counts": {
+      "stations": 84,
+      "by_source": {
+        "osm": 24,
+        "web": 60
+      },
+      "by_category": {
+        "unknown": 16,
+        "DC": 50,
+        "AC": 18
+      },
+      "byd_compatible": {
+        "null": 16,
+        "true": 62,
+        "false": 6
+      },
+      "osm_elements_raw": 25,
+      "osm_dropped": [],
+      "by_city": {
+        "Casablanca": 16,
+        "Marrakech": 4,
+        "Rabat": 4,
+        "Agadir": 3,
+        "Bouskoura": 3,
+        "Tanger": 3,
+        "Aourir": 2,
+        "Fès": 2,
+        "Khennache Al Bahria": 2,
+        "Kénitra": 2,
+        "Larache": 2,
+        "El Mansouria": 2,
+        "Salé": 2,
+        "Ksar al Majaz": 2,
+        "Gueznaïa": 2,
+        "Beni Mellal": 1,
+        "Rislane": 1,
+        "Lambarkiyine": 1,
+        "Laghdira": 1,
+        "Nouaceur": 1,
+        "Médiouna": 1,
+        "Oulad Azzouz": 1,
+        "El Jadida": 1,
+        "Essaouira": 1,
+        "Aïn Chkef": 1,
+        "Ifrane": 1,
+        "Ameur Seflia": 1,
+        "Moulay Bousselham": 1,
+        "Assilah": 1,
+        "Loudaya": 1,
+        "Jbilate": 1,
+        "Ouahat Sidi Brahim": 1,
+        "Meknès": 1,
+        "Majjate": 1,
+        "Mohammédia": 1,
+        "Aïn Harrouda": 1,
+        "Ouarzazate": 1,
+        "Oujda": 1,
+        "Caïdat d'Angad": 1,
+        "Safi": 1,
+        "Lahouaza": 1,
+        "El Mnar": 1,
+        "Timlilt": 1,
+        "Taddart": 1,
+        "Témara": 1,
+        "Fnideq": 1,
+        "M'Diq": 1,
+        "Souk Kdim": 1
+      },
+      "by_nearest_major_city": {
+        "Casablanca": 21,
+        "Tanger": 8,
+        "Marrakech": 7,
+        "Agadir": 5,
+        "Kénitra": 5,
+        "Rabat": 5,
+        "Mohammédia": 4,
+        "Berrechid": 3,
+        "Fès": 3,
+        "Larache": 3,
+        "Tétouan": 3,
+        "Meknès": 2,
+        "Oujda": 2,
+        "Béni Mellal": 1,
+        "Berkane": 1,
+        "El Jadida": 1,
+        "Essaouira": 1,
+        "Ifrane": 1,
+        "Ksar El Kébir": 1,
+        "Ouarzazate": 1,
+        "Safi": 1,
+        "Salé": 1,
+        "Settat": 1,
+        "Taroudant": 1,
+        "Taza": 1,
+        "Témara": 1
+      },
+      "by_network": {
+        "FastVolt": 62,
+        "none/unknown (bare OSM)": 14,
+        "Tesla Supercharger": 6,
+        "Shell Recharge": 2
+      }
+    },
+    "unverified": 28,
+    "sources": [
+      {
+        "url": "https://overpass-api.de/api/interpreter",
+        "title": "OpenStreetMap via Overpass API (amenity=charging_station in Morocco area)",
+        "what_it_supports": "25 OSM charging_station elements, tags and last-edit timestamps; supplementary query for fuel:electricity / man_made=charge_point (unverified list)."
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "title": "Nominatim (OSM) reverse and forward geocoding",
+        "what_it_supports": "City/province/region of every station (reverse, zoom 16) and coordinates of 36 reference cities for nearest_major_city."
+      },
+      {
+        "url": "https://www.fastvolt.ma/carte",
+        "title": "FastVolt — Carte des bornes (page data served at https://www.fastvolt.ma/api/pages)",
+        "what_it_supports": "100 charger records with coordinates, hardware, kW and connector counts; grouped into 62 sites."
+      },
+      {
+        "url": "https://www.fastvolt.ma/HowIts",
+        "title": "FastVolt — Comment ça marche (pricing)",
+        "what_it_supports": "DC 2.50 MAD/min, AC 0.50 MAD/min."
+      },
+      {
+        "url": "https://www.fastvolt.ma/FAQ",
+        "title": "FastVolt — FAQ",
+        "what_it_supports": "App/RFID start, wallet (min 50 MAD), Type 2 + CCS2 compatibility, CHAdeMO caveat, own cable for AC, support hours."
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/marque/modele/fastvolt-introduit-la-borne-de-recharge-ultra-rapide-de-360-kw--une-premiere-au-maroc/4774.html",
+        "title": "Wandaloo, 24 Dec 2025 — FastVolt 360 kW charger",
+        "what_it_supports": "360 kW unit at Afriquia Al Boustane (Bouznika); network size 65 stations / 56 DC / 47 AC."
+      },
+      {
+        "url": "https://supercharge.info/service/supercharge/allSites",
+        "title": "supercharge.info open data",
+        "what_it_supports": "6 open + 7 planned Tesla Supercharger sites in Morocco: addresses, stalls, opening dates, otherEVs=false."
+      },
+      {
+        "url": "https://www.tesla.com/findus/list/superchargers/Morocco",
+        "title": "Tesla — Superchargers in Morocco (seen via search snippets only; HTTP 403 to direct fetch)",
+        "what_it_supports": "Six cities; Casablanca: 4 stalls up to 150 kW, 24/7, Onomo Hotel car park."
+      },
+      {
+        "url": "https://www.electrive.com/2026/02/06/tesla-opens-first-african-location-in-morocco/",
+        "title": "electrive, 6 Feb 2026",
+        "what_it_supports": "Six operational Supercharger locations in Morocco."
+      },
+      {
+        "url": "https://find.shell.com/ma",
+        "title": "Shell station locator (shellretaillocator.geoapp.me API)",
+        "what_it_supports": "426 Shell stations in Morocco; 2 categorised 'Conventional Fuel Site with EV' with coordinates."
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/marque/modele/la-station-service-shell-al-jazira-recoit-la-premiere-certification-hqe-en-afrique/4646.html",
+        "title": "Wandaloo, 3 Jun 2025 — Shell Al Jazira",
+        "what_it_supports": "First Shell Recharge fast-charging installation of Vivo Energy in Africa, at Al Jazira."
+      },
+      {
+        "url": "https://totalenergies.ma/trouver-une-station-service-totalenergies",
+        "title": "TotalEnergies Maroc station locator (Woosmap)",
+        "what_it_supports": "377 stations, none with an EV attribute."
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/marque/modele/15-stations-service-total-maroc-dotees-de-bornes-de-recharge-electriques/2353.html",
+        "title": "Wandaloo, 2 Jul 2018 — Total Maroc chargers",
+        "what_it_supports": "15 chargers 22–50 kW by Engie; stations not named."
+      },
+      {
+        "url": "https://fr.le360.ma/economie/bornes-de-recharge-pour-ve-pourquoi-le-maroc-doit-monter-en-charge-pour-accelerer-son-virage_W7SQPEJWKFG4HIE7IQKXMO2MDQ/",
+        "title": "Le360, 21 Jul 2024",
+        "what_it_supports": "~1,500 AC and <100 DC chargers nationally; per-minute billing 2.5/0.5 DH; only ONEE/régies may sell electricity; EV I-Smart figures."
+      },
+      {
+        "url": "https://autoactu.ma/2026/01/10/bornes-recharge-maroc-carte-villes-conseils-2026/",
+        "title": "AutoActu, 10 Jan 2026",
+        "what_it_supports": "Kilowatt '94 points on 40 sites' claim (unsourced); general landscape."
+      },
+      {
+        "url": "https://web.archive.org/web/20251128163527/https://kilowatt.ma/",
+        "title": "Wayback Machine — kilowatt.ma (Nov 2025)",
+        "what_it_supports": "Kilowatt site structure; station API not archived; live site offline 2026-12-01."
+      },
+      {
+        "url": "https://fnh.ma/article/developpement-durable/adm-installation-des-premieres-bornes-pour-la-recharge-des-vehicules-electriques",
+        "title": "Finances News Hebdo, 16 Mar 2018 — Green Miles",
+        "what_it_supports": "37 units / 74 points on Tanger–Agadir; partners."
+      },
+      {
+        "url": "https://electromaps.com/fr/stations-de-recharge/maroc",
+        "title": "Electromaps — Morocco",
+        "what_it_supports": "Coverage cross-check only: 103 stations listed by prefecture."
+      },
+      {
+        "url": "https://byd-maroc.com/reseau",
+        "title": "BYD Maroc — Réseau",
+        "what_it_supports": "Showroom list; no charging mention."
+      },
+      {
+        "url": "https://byd-maroc.com/download/brochure/seal",
+        "title": "BYD Maroc brochures / spec sheets (Seal, Seagull, Han, Sealion 7, Atto 3 Evo)",
+        "what_it_supports": "Charge port CCS2; AC/DC max power per model."
+      },
+      {
+        "url": "https://lematin.ma/automobile/auto-nejma-accelere-le-deploiement-du-reseau-byd-au-maroc/350563",
+        "title": "Le Matin, 14 Jun 2026 — Auto Nejma BYD network",
+        "what_it_supports": "New BYD sites; no mention of charging stations."
+      },
+      {
+        "url": "https://www.wandaloo.com/autonews/denza/modele/le-flash-charging-et-4-modeles-pour-signer-l-arrivee-de-denza-au-maroc/4908.html",
+        "title": "Wandaloo, 22 Jul 2026 — Denza / Flash Charging",
+        "what_it_supports": "Flash Charging announced; most powerful charger currently available in Morocco is 360 kW; no station locations."
+      }
+    ]
+  }
+}

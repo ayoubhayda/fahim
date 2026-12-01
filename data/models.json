@@ -1,0 +1,667 @@
+[
+  {
+    "id": "seagull",
+    "name": "Seagull",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "سيارة مدينة",
+      "fr": "Citadine",
+      "en": "City car"
+    },
+    "shape": "hatch",
+    "priceFromMad": 199900,
+    "trims": [
+      {
+        "name": "Confort",
+        "priceMad": 199900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 38.8,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 300,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 445,
+      "powerHp": 75,
+      "powerKw": 55,
+      "torqueNm": 135,
+      "topSpeedKmh": 130,
+      "drive": "FWD",
+      "acKw": 7,
+      "dcKw": 40,
+      "dcTime": "30-80% in 30 min",
+      "lengthMm": 3780,
+      "widthMm": 1715,
+      "heightMm": 1580,
+      "wheelbaseMm": 2500,
+      "bootL": 230
+    },
+    "specSource": "morocco_official",
+    "specNotes": "All from official PDF except: power_hp 75 and drive FWD from Wandaloo ('Électrique avant', 2 roues motrices). The official web page headline shows 445 km labelled 'Cycle WLTP urbain'; Le Matin (2025-03-18) describes 445 km as CLTC. Wandaloo lists 5 seats and 0-100 in 4.9 s; both look unreliable and were left null. Press quotes battery as 38.88 kWh.",
+    "highlight": {
+      "ar": "سيارة مدينة كهربائية 100%، وهي الأقل سعراً ضمن تشكيلة BYD في المغرب.",
+      "fr": "Citadine 100 % électrique, modèle le moins cher de la gamme BYD au Maroc.",
+      "en": "100% electric city car, the most affordable BYD in Morocco."
+    },
+    "imageUrl": null,
+    "sort": 0,
+    "sourceUrl": "https://byd-maroc.com/seagull",
+    "sources": [
+      "https://byd-maroc.com/seagull",
+      "https://byd-maroc.com/configcar/seagull",
+      "https://www.wandaloo.com/neuf/byd/seagull/",
+      "https://byd-maroc.com/uploads/pages/fichiers/451502e04e9651dc92d823637964a36c586b83dd.pdf",
+      "https://www.wandaloo.com/neuf/byd/seagull/fiche-technique/50-kw-at/21464.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "atto-2-dm-i",
+    "name": "Atto 2 DM-i",
+    "powertrain": "DM-i",
+    "bodyClass": {
+      "ar": "SUV مدمجة",
+      "fr": "SUV compact",
+      "en": "Compact SUV"
+    },
+    "shape": "suv",
+    "priceFromMad": 259900,
+    "trims": [
+      {
+        "name": "Confort",
+        "priceMad": 259900
+      },
+      {
+        "name": "Design",
+        "priceMad": 289900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 7.85,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 40,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 110,
+      "combinedRangeKm": 930,
+      "powerHp": 166,
+      "powerKw": 122,
+      "torqueNm": 300,
+      "zeroTo100": 9.1,
+      "topSpeedKmh": 180,
+      "drive": "FWD",
+      "acKw": 3.3,
+      "lengthMm": 4330,
+      "widthMm": 1830,
+      "heightMm": 1675,
+      "wheelbaseMm": 2620,
+      "bootL": 425,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Confort; the headline figures used in marketing (212 ch, 7.5 s, 1,000 km) belong to the Design trim. From the official PDF except power_hp, drive and seats (Wandaloo). Charge port is Type 2 (AC only). Wandaloo's summary text says 164 ch for the Confort while its table says 166 ch (122 kW = 166 ch).",
+    "highlight": {
+      "ar": "سيارة SUV مدمجة هجينة قابلة للشحن بنفس سعر البداية لسيارة Seal 5 (259,900 درهم)، ومدى إجمالي يصل إلى 1000 كم في فئة Design.",
+      "fr": "SUV compact hybride rechargeable, au même prix d'entrée que la Seal 5 (259 900 DH) ; jusqu'à 1 000 km d'autonomie combinée en finition Design.",
+      "en": "Plug-in hybrid compact SUV at the same entry price as the Seal 5; up to 1,000 km combined range in Design trim."
+    },
+    "imageUrl": null,
+    "sort": 1,
+    "sourceUrl": "https://byd-maroc.com/byd-atto-2-dm-i",
+    "sources": [
+      "https://byd-maroc.com/byd-atto-2-dm-i",
+      "https://byd-maroc.com/configcar/byd-atto-2-dm-i",
+      "https://www.wandaloo.com/neuf/byd/atto-2-phev/",
+      "https://byd-maroc.com/uploads/pages/fichiers/2b48c8c53842af3f73eb17f309dfb7c1b1c0c5c3.pdf",
+      "https://www.wandaloo.com/neuf/byd/atto-2-phev/fiche-technique/1-5-dm-i-166-at-confort/22598.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "seal-5-dm-i",
+    "name": "Seal 5 DM-i",
+    "powertrain": "DM-i",
+    "bodyClass": {
+      "ar": "سيدان",
+      "fr": "Berline",
+      "en": "Saloon"
+    },
+    "shape": "sedan",
+    "priceFromMad": 259900,
+    "trims": [
+      {
+        "name": "Confort",
+        "priceMad": 259900
+      },
+      {
+        "name": "Design",
+        "priceMad": 279900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 18.3,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 100,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 140,
+      "combinedRangeKm": 1050,
+      "powerHp": 212,
+      "powerKw": 156,
+      "torqueNm": 300,
+      "zeroTo100": 7.5,
+      "topSpeedKmh": 180,
+      "drive": "FWD",
+      "acKw": 6.6,
+      "lengthMm": 4780,
+      "heightMm": 1510,
+      "wheelbaseMm": 2720,
+      "bootL": 508,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "From the official PDF/brochure except power_hp, drive, seats and length/height/wheelbase (Wandaloo, in cm, rounded to 10 mm). Width left null: Wandaloo gives 206 cm, which appears to include mirrors. 0-100 km/h conflict inside official material: page headline, PDF cover, Wandaloo and press say 7.5 s; the PDF table says 7.8 s. Charge port is Type 2 (AC only); no DC figure is published. The official page labels the 1,050 km figure 'Cycle WLTP urbain' while the PDF labels it 'Autonomie mixte'.",
+    "highlight": {
+      "ar": "سيدان هجينة قابلة للشحن بقوة 212 حصاناً، 100 كم بالكهرباء (WLTP) ومدى إجمالي 1050 كم، مع صندوق أمتعة بسعة 508 لترات.",
+      "fr": "Berline hybride rechargeable de 212 ch, 100 km en électrique (WLTP) et 1 050 km d'autonomie combinée ; coffre de 508 litres.",
+      "en": "212 hp plug-in hybrid saloon: 100 km electric (WLTP), 1,050 km combined range and a 508-litre boot."
+    },
+    "imageUrl": null,
+    "sort": 2,
+    "sourceUrl": "https://byd-maroc.com/byd-seal-5-dm-i",
+    "sources": [
+      "https://byd-maroc.com/byd-seal-5-dm-i",
+      "https://www.wandaloo.com/neuf/byd/seal-5-phev/",
+      "https://lematin.ma/automobile/la-byd-seal-5-phev-desormais-disponible-au-maroc/331725",
+      "https://byd-maroc.com/uploads/pages/fichiers/a54d437317a9c5211b697914ca0ba5715f5b9299.pdf",
+      "https://byd-maroc.com/download/brochure/byd-seal-5-dm-i",
+      "https://www.wandaloo.com/neuf/byd/seal-5-phev/fiche-technique/1-5-dm-i-212-at-confort/21470.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "sealion-5-dm-i",
+    "name": "Sealion 5 DM-i",
+    "powertrain": "DM-i",
+    "bodyClass": {
+      "ar": "SUV",
+      "fr": "SUV",
+      "en": "SUV"
+    },
+    "shape": "suv",
+    "priceFromMad": 299900,
+    "trims": [
+      {
+        "name": "Confort",
+        "priceMad": 299900
+      },
+      {
+        "name": "Design",
+        "priceMad": 324900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 12.96,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 62,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 86,
+      "combinedRangeKm": 992,
+      "powerHp": 212,
+      "powerKw": 156,
+      "torqueNm": 300,
+      "zeroTo100": 7.7,
+      "topSpeedKmh": 170,
+      "drive": "FWD",
+      "acKw": 3.3,
+      "lengthMm": 4738,
+      "widthMm": 1860,
+      "heightMm": 1710,
+      "wheelbaseMm": 2712,
+      "bootL": 463,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Confort; the 1,016 km figure in the brief belongs to the Design trim (18.3 kWh). From the official PDF except power_hp, drive and seats (Wandaloo). The column-to-trim mapping for CO2 and 0-100 follows the PDF's column order (Confort first). Charge port is Type 2 (AC only). Wandaloo shows 7.7 s and 48 g/km for both trims, so the 8.1 s Design figure rests on the official PDF alone.",
+    "highlight": {
+      "ar": "سيارة SUV عائلية هجينة قابلة للشحن بقوة 212 حصاناً وطول 4.74 م، بمدى إجمالي يصل إلى 1016 كم (فئة Design).",
+      "fr": "SUV familial hybride rechargeable de 212 ch, 4,74 m de long, jusqu'à 1 016 km d'autonomie combinée (finition Design).",
+      "en": "212 hp plug-in hybrid family SUV, 4.74 m long, up to 1,016 km combined range (Design trim)."
+    },
+    "imageUrl": null,
+    "sort": 3,
+    "sourceUrl": "https://byd-maroc.com/byd-sealion-5-dm-i",
+    "sources": [
+      "https://byd-maroc.com/byd-sealion-5-dm-i",
+      "https://byd-maroc.com/configcar/byd-sealion-5-dm-i",
+      "https://www.wandaloo.com/neuf/byd/sealion-5-phev/",
+      "https://byd-maroc.com/uploads/pages/fichiers/f271d866cad2bc0db663111f756611d34d82b57e.pdf",
+      "https://www.wandaloo.com/neuf/byd/sealion-5-phev/fiche-technique/1-5-dm-i-212-at-confort/22888.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "atto-3",
+    "name": "Atto 3",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "SUV مدمجة",
+      "fr": "SUV compact",
+      "en": "Compact SUV"
+    },
+    "shape": "suv",
+    "priceFromMad": 339900,
+    "trims": [
+      {
+        "name": "Comfort",
+        "priceMad": 339900
+      },
+      {
+        "name": "Design",
+        "priceMad": 369900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 60.5,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 420,
+      "rangeCycle": "WLTP combined",
+      "powerHp": 204,
+      "powerKw": 150,
+      "torqueNm": 310,
+      "zeroTo100": 7.3,
+      "topSpeedKmh": 160,
+      "drive": "FWD",
+      "acKw": 11,
+      "dcKw": 88,
+      "dcTime": "30-80% in 29 min",
+      "lengthMm": 4450,
+      "widthMm": 1870,
+      "heightMm": 1610,
+      "wheelbaseMm": 2720,
+      "bootL": 440,
+      "seats": 5
+    },
+    "specSource": "morocco_official_page_plus_wandaloo",
+    "specNotes": "The official spec PDF is image-only (no extractable text). From the official web page: 204 CV, 310 Nm, 0-100 in 7.3 s, 420 km WLTP combined, 15.6 kWh/100 km, DC 88 kW, 30-80% in 29 min, optional 11 kW wallbox (AC figure is the wallbox rating as worded on the page). From Wandaloo: battery 60.5 kWh, 150 kW, top speed 160 km/h, seats 5, boot 440 l, dimensions (given in cm, so mm values are rounded to 10 mm), drive (listed as 2-wheel drive, motor 'Avant').",
+    "highlight": {
+      "ar": "سيارة SUV مدمجة كهربائية بمدى 420 كم (WLTP)، وتُباع إلى جانب Atto 3 EVO الأحدث.",
+      "fr": "SUV compact électrique, 420 km WLTP ; l'Atto 3 EVO plus récent est vendu en parallèle.",
+      "en": "Electric compact SUV with 420 km WLTP range; sold alongside the newer Atto 3 EVO."
+    },
+    "imageUrl": null,
+    "sort": 4,
+    "sourceUrl": "https://byd-maroc.com/atto3",
+    "sources": [
+      "https://byd-maroc.com/atto3",
+      "https://byd-maroc.com/configcar/atto3",
+      "https://www.wandaloo.com/neuf/byd/atto-3/",
+      "https://www.wandaloo.com/neuf/byd/atto-3/fiche-technique/150-kw-confort/21467.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "atto-3-evo",
+    "name": "Atto 3 EVO",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "SUV مدمجة",
+      "fr": "SUV compact",
+      "en": "Compact SUV"
+    },
+    "shape": "suv",
+    "priceFromMad": 355900,
+    "trims": [
+      {
+        "name": "Confort (RWD)",
+        "priceMad": 355900
+      },
+      {
+        "name": "Design (AWD)",
+        "priceMad": 389900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 74.88,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 510,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 710,
+      "powerHp": 313,
+      "powerKw": 230,
+      "torqueNm": 380,
+      "zeroTo100": 5.5,
+      "topSpeedKmh": 180,
+      "drive": "RWD (Confort) / AWD (Design)",
+      "acKw": 11,
+      "dcKw": 220,
+      "dcTime": "10-80% in 35 min; 30-80% in 28 min",
+      "lengthMm": 4455,
+      "widthMm": 1875,
+      "heightMm": 1615,
+      "wheelbaseMm": 2720,
+      "bootL": 490,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Confort RWD; see trims for Design AWD. All from the official PDF except seats (Wandaloo). The official page headline mixes trims (3.9 s is the AWD, 510/710 km is the RWD). DC 220 kW with 10-80% in 35 min is reproduced exactly as published.",
+    "highlight": {
+      "ar": "النسخة المطوّرة من Atto 3: بطارية 74.88 كيلوواط ساعة، دفع خلفي 313 حصاناً أو رباعي 449 حصاناً، ومدى حتى 510 كم (WLTP).",
+      "fr": "Évolution de l'Atto 3 : batterie 74,88 kWh, propulsion 313 ch ou intégrale 449 ch, jusqu'à 510 km WLTP.",
+      "en": "The evolved Atto 3: 74.88 kWh battery, 313 hp rear-wheel drive or 449 hp all-wheel drive, up to 510 km WLTP."
+    },
+    "imageUrl": null,
+    "sort": 5,
+    "sourceUrl": "https://byd-maroc.com/byd-atto-3-evo",
+    "sources": [
+      "https://byd-maroc.com/byd-atto-3-evo",
+      "https://byd-maroc.com/configcar/byd-atto-3-evo",
+      "https://www.wandaloo.com/neuf/byd/atto-3-evo/",
+      "https://byd-maroc.com/uploads/pages/fichiers/d6c16522599cb8b414c24db0ab133e24be9e4769.pdf",
+      "https://www.wandaloo.com/neuf/byd/atto-3-evo/fiche-technique/230-kw-rwd-confort/22885.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "seal-u-dm-i",
+    "name": "Seal U DM-i",
+    "powertrain": "DM-i",
+    "bodyClass": {
+      "ar": "SUV",
+      "fr": "SUV",
+      "en": "SUV"
+    },
+    "shape": "suv",
+    "priceFromMad": 359900,
+    "trims": [
+      {
+        "name": "Comfort FWD",
+        "priceMad": 359900
+      },
+      {
+        "name": "Design AWD",
+        "priceMad": 409900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 18.3,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 80,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 113,
+      "combinedRangeKm": 1080,
+      "powerHp": 217,
+      "powerKw": 160,
+      "torqueNm": 300,
+      "zeroTo100": 8.9,
+      "topSpeedKmh": 170,
+      "drive": "FWD (Comfort) / AWD (Design)",
+      "acKw": 11,
+      "dcKw": 18,
+      "dcTime": "30-80% in 35 min",
+      "lengthMm": 4770,
+      "heightMm": 1670,
+      "wheelbaseMm": 2760,
+      "bootL": 425,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Comfort FWD. The model is labelled 'SEAL U PHEV' in the official menu while its URL and page title say 'SEAL U DM-i'. From the official PDF except power_hp, seats and length/height/wheelbase (Wandaloo, in cm, rounded to 10 mm; the official PDF shows dimensions only as an image). Width left null: Wandaloo gives 208 cm, which appears to include mirrors. The official page headline mixes trims (5.9 s is the AWD; 1,080 km and 0.9 l/100 km are the FWD). Wandaloo lists 422 Nm for the Design; the official PDF says 550 Nm.",
+    "highlight": {
+      "ar": "سيارة SUV عائلية هجينة قابلة للشحن: دفع أمامي بقوة 217 حصاناً ومدى إجمالي 1080 كم، أو دفع رباعي بقوة 323 حصاناً.",
+      "fr": "SUV familial hybride rechargeable : traction 217 ch avec 1 080 km d'autonomie combinée, ou intégrale 323 ch.",
+      "en": "Plug-in hybrid family SUV: 217 hp front-wheel drive with 1,080 km combined range, or 323 hp all-wheel drive."
+    },
+    "imageUrl": null,
+    "sort": 6,
+    "sourceUrl": "https://byd-maroc.com/seal-u-dm-i",
+    "sources": [
+      "https://byd-maroc.com/seal-u-dm-i",
+      "https://byd-maroc.com/configcar/seal-u-dm-i",
+      "https://www.wandaloo.com/neuf/byd/seal-u-phev/",
+      "https://byd-maroc.com/uploads/pages/fichiers/a755a6e0a7b70436693d92d4471e524c15eab4bf.pdf",
+      "https://www.wandaloo.com/neuf/byd/seal-u-phev/fiche-technique/1-5-dm-i-217-at-confort/21478.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "ti7",
+    "name": "Ti7",
+    "powertrain": "DM-p",
+    "bodyClass": {
+      "ar": "SUV كبيرة",
+      "fr": "Grand SUV",
+      "en": "Large SUV"
+    },
+    "shape": "suvxl",
+    "priceFromMad": 459900,
+    "trims": [
+      {
+        "name": "Design",
+        "priceMad": 459900
+      },
+      {
+        "name": "Premium",
+        "priceMad": 509900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 35.6,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 130,
+      "rangeCycle": "WLTP",
+      "combinedRangeKm": 870,
+      "powerHp": 483,
+      "powerKw": 300,
+      "zeroTo100": 4.8,
+      "topSpeedKmh": 190,
+      "drive": "AWD",
+      "acKw": 6.6,
+      "dcKw": 73,
+      "dcTime": "30-80% in 20 min",
+      "lengthMm": 5016,
+      "widthMm": 1995,
+      "heightMm": 1865,
+      "wheelbaseMm": 2920,
+      "bootL": 485,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "This model is a DM-p (performance plug-in hybrid, AWD), not a DM-i; BYD Maroc's PDF is titled 'BYD Ti 7 DM-p'. Everything is from the official PDF. Conflicts: power is 483 ch on the PDF cover and in press but 480 ch on the official web page, and 'Puissance maxi 300 kW' in the PDF table (300 kW is about 408 ch, so the 483 ch headline and the 300 kW line are not the same measure); fuel consumption is 7.6 l/100 km in the official PDF but 6.6 in Wandaloo and L'Observateur; AC charging is 6.6 kW in the official PDF but 7.6 kW in L'Observateur. System torque is garbled in the PDF text and left null. Wandaloo lists height 182 cm against the official 1,865 mm.",
+    "highlight": {
+      "ar": "سيارة SUV كبيرة هجينة قابلة للشحن بدفع رباعي، 5 مقاعد وطول 5.02 م، ومدى كهربائي 130 كم (WLTP).",
+      "fr": "Grand SUV hybride rechargeable à transmission intégrale, 5 places, 5,02 m de long, 130 km en électrique (WLTP).",
+      "en": "Large all-wheel-drive plug-in hybrid SUV, 5 seats, 5.02 m long, 130 km electric range (WLTP)."
+    },
+    "imageUrl": null,
+    "sort": 7,
+    "sourceUrl": "https://byd-maroc.com/byd-ti7",
+    "sources": [
+      "https://byd-maroc.com/byd-ti7",
+      "https://byd-maroc.com/configcar/byd-ti7",
+      "https://www.wandaloo.com/neuf/byd/ti-7-phev/",
+      "https://byd-maroc.com/uploads/pages/fichiers/c9fc5c3a96b65edf1413a83af67a236b2cd5438d.pdf",
+      "https://www.lobservateur-automobiles.com/2026/09/12/byd-ti7-maroc-suv-hybride-auto-nejma/"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "seal",
+    "name": "Seal",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "سيدان",
+      "fr": "Berline",
+      "en": "Saloon"
+    },
+    "shape": "sedan",
+    "priceFromMad": 469900,
+    "trims": [
+      {
+        "name": "Design (RWD)",
+        "priceMad": 469900
+      },
+      {
+        "name": "Sport (AWD)",
+        "priceMad": 529900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 82.5,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 570,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 690,
+      "powerHp": 313,
+      "powerKw": 230,
+      "torqueNm": 360,
+      "zeroTo100": 5.9,
+      "topSpeedKmh": 180,
+      "drive": "RWD (Design) / AWD (Sport)",
+      "acKw": 11,
+      "dcKw": 150,
+      "dcTime": "10-80% in 37 min; 30-80% in 26 min",
+      "lengthMm": 4800,
+      "widthMm": 1875,
+      "heightMm": 1460,
+      "wheelbaseMm": 2920,
+      "bootL": 400
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Design RWD. From the official PDF except: power_hp (Wandaloo) and height 1460 mm (Wandaloo, given as 146 cm). Wandaloo lists 4 seats, which looks wrong; left null. Wandaloo lists boot 453 l (= 400 + 53 frunk).",
+    "highlight": {
+      "ar": "سيدان كهربائية 100% ببطارية 82.5 كيلوواط ساعة ومدى حتى 570 كم (WLTP)، مع نسخة Sport بدفع رباعي وقوة 530 حصاناً.",
+      "fr": "Berline 100 % électrique, batterie 82,5 kWh, jusqu'à 570 km WLTP ; version Sport AWD de 530 ch.",
+      "en": "100% electric saloon with an 82.5 kWh battery and up to 570 km WLTP; 530 hp Sport AWD version."
+    },
+    "imageUrl": null,
+    "sort": 8,
+    "sourceUrl": "https://byd-maroc.com/seal",
+    "sources": [
+      "https://byd-maroc.com/seal",
+      "https://byd-maroc.com/configcar/seal",
+      "https://www.wandaloo.com/neuf/byd/seal/",
+      "https://byd-maroc.com/uploads/pages/fichiers/ed4b4e01939030c8eb3fa086c80edfed4ea8234a.pdf",
+      "https://www.wandaloo.com/neuf/byd/seal/fiche-technique/230-kw-design/21473.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "sealion-7",
+    "name": "Sealion 7",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "SUV",
+      "fr": "SUV",
+      "en": "SUV"
+    },
+    "shape": "coupe",
+    "priceFromMad": 489900,
+    "trims": [
+      {
+        "name": "Design RWD",
+        "priceMad": 489900
+      },
+      {
+        "name": "Sport AWD",
+        "priceMad": 549900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 82.5,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 482,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 630.6,
+      "powerHp": 313,
+      "powerKw": 230,
+      "torqueNm": 380,
+      "zeroTo100": 6.7,
+      "topSpeedKmh": 215,
+      "drive": "RWD (Design) / AWD (Sport)",
+      "acKw": 11,
+      "dcKw": 150,
+      "dcTime": "10-80% in 32 min; 30-80% in 24 min",
+      "lengthMm": 4830,
+      "widthMm": 1925,
+      "heightMm": 1620,
+      "wheelbaseMm": 2930,
+      "bootL": 520,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "Top-level specs are the entry Design RWD. From the official PDF except power_hp and seats (Wandaloo). Wandaloo lists boot 578 l (= 520 + 58 frunk). Press (L'Observateur) quoted 'up to 550 km WLTP', which does not match the official PDF (482 / 456 km).",
+    "highlight": {
+      "ar": "سيارة SUV كوبيه كهربائية 100% ببطارية 82.5 كيلوواط ساعة وسرعة قصوى 215 كم/س، بدفع خلفي أو رباعي.",
+      "fr": "SUV coupé 100 % électrique, batterie 82,5 kWh, vitesse maximale 215 km/h, propulsion ou transmission intégrale.",
+      "en": "100% electric coupé SUV, 82.5 kWh battery, 215 km/h top speed, rear- or all-wheel drive."
+    },
+    "imageUrl": null,
+    "sort": 9,
+    "sourceUrl": "https://byd-maroc.com/sealion-7",
+    "sources": [
+      "https://byd-maroc.com/sealion-7",
+      "https://www.wandaloo.com/neuf/byd/sealion-7/",
+      "https://lobservateur.info/article/115854/auto/auto-expo-2025-auto-nejma-lance-le-byd-sealion-7-100-electrique-au-maroc",
+      "https://byd-maroc.com/uploads/pages/fichiers/def280943de2cdb3dc7f36aaa396c537441a86eb.pdf",
+      "https://www.wandaloo.com/neuf/byd/sealion-7/fiche-technique/230-kw-at-rwd-design/21481.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "han",
+    "name": "Han",
+    "powertrain": "EV",
+    "bodyClass": {
+      "ar": "سيدان",
+      "fr": "Berline",
+      "en": "Saloon"
+    },
+    "shape": "sedan",
+    "priceFromMad": 659900,
+    "trims": [
+      {
+        "name": "Executive (AWD)",
+        "priceMad": 659900
+      }
+    ],
+    "specs": {
+      "batteryKwh": 85.4,
+      "batteryType": "Blade (LFP)",
+      "rangeKm": 521,
+      "rangeCycle": "WLTP combined",
+      "rangeUrbanKm": 662,
+      "powerHp": 516,
+      "powerKw": 380,
+      "torqueNm": 700,
+      "zeroTo100": 3.9,
+      "topSpeedKmh": 180,
+      "drive": "AWD",
+      "acKw": 11,
+      "dcKw": 120,
+      "dcTime": "30-80% in 26 min",
+      "lengthMm": 5000,
+      "widthMm": 1910,
+      "heightMm": 1500,
+      "wheelbaseMm": 2920,
+      "bootL": 410,
+      "seats": 5
+    },
+    "specSource": "morocco_official",
+    "specNotes": "From the official PDF except power_hp, seats and all four dimensions (Wandaloo, given in cm, so mm values are rounded to 10 mm; the official PDF shows dimensions only as an image). The official PDF contradicts itself on DC charging: the cover says '30%-80% en 34 minutes', the table says 26 min. Wandaloo lists battery 86.4 kWh and range 400 km, which conflict with the official PDF (85.4 kWh, 521 km).",
+    "highlight": {
+      "ar": "سيدان كبيرة كهربائية 100% بقوة 516 حصاناً ودفع رباعي، تتسارع من 0 إلى 100 كم/س في 3.9 ثانية، وهي الأعلى سعراً في التشكيلة.",
+      "fr": "Grande berline 100 % électrique, 516 ch en transmission intégrale, 0-100 km/h en 3,9 s ; modèle le plus cher de la gamme.",
+      "en": "Large 100% electric saloon, 516 hp all-wheel drive, 0–100 km/h in 3.9 s; the flagship of the range."
+    },
+    "imageUrl": null,
+    "sort": 10,
+    "sourceUrl": "https://byd-maroc.com/han",
+    "sources": [
+      "https://byd-maroc.com/han",
+      "https://byd-maroc.com/configcar/han",
+      "https://www.wandaloo.com/neuf/byd/han/",
+      "https://byd-maroc.com/uploads/pages/fichiers/c34d5deafc9ec818346f570e697eac0f0d7038c6.pdf",
+      "https://www.wandaloo.com/neuf/byd/han/fiche-technique/380-kw-executive/21476.html"
+    ],
+    "verifiedAt": "2026-12-01"
+  }
+]
