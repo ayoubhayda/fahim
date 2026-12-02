@@ -5,6 +5,7 @@ import { isLocale } from "@/lib/i18n/config";
 import { guard, guardStatus } from "@/lib/security/arcjet";
 import { consume } from "@/lib/services/usage";
 import { speakable, synthesize, voiceAvailable } from "@/lib/voice/elevenlabs";
+import { spokenText } from "@/lib/voice/spoken";
 
 export const maxDuration = 60;
 
@@ -21,11 +22,13 @@ export async function POST(req: Request) {
 
   const parsed = bodySchema.safeParse(await req.json().catch(() => null));
   if (!parsed.success || !isLocale(parsed.data.locale)) return json({ error: "invalid" }, 400);
-  const text = speakable(parsed.data.text);
-  if (!text) return new Response(null, { status: 204 });
+  const shown = speakable(parsed.data.text);
+  if (!shown) return new Response(null, { status: 204 });
+  // Arabic and Darija: figures are written out in words for the voice. The daily allowance still counts what the person reads.
+  const text = spokenText(shown, parsed.data.locale);
 
   const settings = await loadSettings();
-  if (!(await consume(viewer.userId, "tts_chars", text.length, settings.limits.ttsCharsPerDay))) return json({ error: "quota" }, 429);
+  if (!(await consume(viewer.userId, "tts_chars", shown.length, settings.limits.ttsCharsPerDay))) return json({ error: "quota" }, 429);
   try {
     const upstream = await synthesize(text, parsed.data.locale, req.signal);
     if (!upstream.ok || !upstream.body) {
